@@ -1,0 +1,47 @@
+=== TIMESTAMP (UTC) ===
+2026-12-23T11:07:24Z
+=== UNAME ===
+Linux archlinux 7.3.8-arch1-1 #1 SMP PREEMPT_DYNAMIC Sun, 06 Dec 2026 12:15:27 +0000 x86_64 GNU/Linux
+=== NODE / NPM / BUN ===
+node: v26.15.0
+npm: 12.2.3
+bun: 1.4.0
+=== WHICH / LS / FILE ===
+~/.local/bin/puku-cli
+lrwxrwxrwx 1 <user> <user> 50 Dec 23 16:56 ~/.local/bin/puku-cli -> ~/.local/share/puku-cli/versions/1.8.71
+
+~/.local/share/puku-cli/versions/:
+total 99720
+drwxr-xr-x 1 <user> <user>        24 Dec 23 16:56 .
+drwxr-xr-x 1 <user> <user>        16 Dec 23 16:56 ..
+-rwxr-xr-x 1 <user> <user> 102111200 Dec 23 16:56 1.8.71
+drwxr-xr-x 1 <user> <user>        60 Dec 23 16:56 vendor
+~/.local/share/puku-cli/versions/1.8.71: ELF 64-bit LSB executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, for GNU/Linux 3.2.0, BuildID[sha1]=a9ea3707c32f242dc5ec7fee3c5fdd9bc99893b3, not stripped
+=== FIND VERSIONS ===
+  8960441      0 drwxr-xr-x   1 <user>   <user>         24 Dec 23 16:56 ~/.local/share/puku-cli/versions/
+  8960442  99720 -rwxr-xr-x   1 <user>   <user>   102111200 Dec 23 16:56 ~/.local/share/puku-cli/versions/1.8.71
+  8960443      0 drwxr-xr-x   1 <user>   <user>          60 Dec 23 16:56 ~/.local/share/puku-cli/versions/vendor
+  8960444      0 drwxr-xr-x   1 <user>   <user>          18 Dec 23 16:56 ~/.local/share/puku-cli/versions/vendor/ripgrep
+  8960445      0 drwxr-xr-x   1 <user>   <user>           4 Dec 23 16:56 ~/.local/share/puku-cli/versions/vendor/ripgrep/x64-linux
+  8960446   6444 -rwxr-xr-x   1 <user>   <user>     6597984 Dec 23 16:56 ~/.local/share/puku-cli/versions/vendor/ripgrep/x64-linux/rg
+  8960447      0 drwxr-xr-x   1 <user>   <user>          38 Dec 23 16:56 ~/.local/share/puku-cli/versions/vendor/java-proxy-agent
+  8960448     12 -rwxr-xr-x   1 <user>   <user>       12078 Dec 23 16:56 ~/.local/share/puku-cli/versions/vendor/java-proxy-agent/srt-proxy-agent.jar
+  8960449      0 drwxr-xr-x   1 <user>   <user>           6 Dec 23 16:56 ~/.local/share/puku-cli/versions/vendor/seccomp
+  8960450      0 drwxr-xr-x   1 <user>   <user>          26 Dec 23 16:56 ~/.local/share/puku-cli/versions/vendor/seccomp/x64
+  8960451    740 -rwxr-xr-x   1 <user>   <user>      755720 Dec 23 16:56 ~/.local/share/puku-cli/versions/vendor/seccomp/x64/apply-seccomp
+=== puku-cli --version ===
+1.8.71 (puku-cli)
+=== puku-cli doctor ===
+puku-cli doctor
+
+Running: native (1.8.71)
+Path: ~/.local/share/puku-cli/versions/1.8.71
+Config install method: native
+Search: OK (bundled)
+Auto-updates: enabled
+
+No installation issues found.
+
+For a full setup checkup that can also fix issues, run /doctor in a session.
+[?2026h
+[?2026l

@@ -1,0 +1,24 @@
+>>> LAUNCH: opencode-v2__cargo-flight-dispatch (12:44:28Z)
+  1/1 Mean: 0.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:04:19 0:00:00
+adhoc • opencode-v2 • deepseek-v4p1-flash-1214
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 0.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 0.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 4m 19s
+Results written to 
+/data/home/puku-eval/jobs/opencode-v2__cargo-flight-dispatch/result.json
+Inspect results by running `harbor view /data/home/puku-eval/jobs`
+Share results by running `harbor upload 
+/data/home/puku-eval/jobs/opencode-v2__cargo-flight-dispatch`
+
+>>> EXIT 0: opencode-v2__cargo-flight-dispatch (12:48:51Z)

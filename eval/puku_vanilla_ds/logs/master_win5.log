@@ -1,0 +1,84 @@
+=== PUKU VANILLA DS START PROXY=172.17.0.1:18787 CONC=1 MULT=0.125 TASKS=25 (2026-12-28T10:16:17Z) ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  5.2G  9.7G  35% /
+/dev/vdb         20G  8.4G   12G  43% /data
+{"ok": true, "target_model": "deepseek-v4p1-flash-1214", "total_usd": 3.738169, "max_total_usd": 8.66}
+>>> SKIP (already complete): puku-cli-vanilla__freight-dispatch-shift
+>>> SKIP (already complete): puku-cli-vanilla__photonic-waveguide-routing
+>>> SKIP (already complete): puku-cli-vanilla__retro-console-soc
+>>> SKIP (already complete): puku-cli-vanilla__music-harmony
+>>> SKIP (already complete): puku-cli-vanilla__rs-archive-clone
+>>> SKIP (already complete): puku-cli-vanilla__batched-eval-parity
+>>> SKIP (already complete): puku-cli-vanilla__bun-sourcemap-leak
+>>> SKIP (already complete): puku-cli-vanilla__cargo-flight-dispatch
+>>> SKIP (already complete): puku-cli-vanilla__embedding-drift-monitor
+>>> SKIP (already complete): puku-cli-vanilla__fin-saccr-rwa
+>>> SKIP (already complete): puku-cli-vanilla__foodstuff-beta-activity
+>>> SKIP (already complete): puku-cli-vanilla__glycan-ms2-elucidation
+>>> SKIP (already complete): puku-cli-vanilla__heat-pump-warranty
+>>> SKIP (already complete): puku-cli-vanilla__interleaved-vigenere
+>>> SKIP (already complete): puku-cli-vanilla__kv-live-surgery
+>>> SKIP (already complete): puku-cli-vanilla__mp-checkpoint-consolidation
+>>> SKIP (already complete): puku-cli-vanilla__mvcc-lsm-compaction
+>>> SKIP (already complete): puku-cli-vanilla__ontology-kg-querying
+
+########################################################
+### PUKU VANILLA DS TASK: production-planning (2026-12-28T10:16:18Z)
+########################################################
+>>> DONE: puku-cli-vanilla__production-planning (rc=0)
+  puku-cli-vanilla__production-planning: reward=0.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 3.813631, 'max_total_usd': 8.66, 'remaining_usd': 4.846369, 'inference_requests': 2601, 'count_tokens_requests': 22, 'error_requests': 49, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  5.2G  9.7G  35% /
+/dev/vdb         20G  8.4G   12G  43% /data
+
+########################################################
+### PUKU VANILLA DS TASK: react-lead-form (2026-12-28T10:23:54Z)
+########################################################
+>>> DONE: puku-cli-vanilla__react-lead-form (rc=0)
+  puku-cli-vanilla__react-lead-form: reward=1.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 3.904913, 'max_total_usd': 8.66, 'remaining_usd': 4.755087, 'inference_requests': 2666, 'count_tokens_requests': 23, 'error_requests': 49, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  5.2G  9.7G  35% /
+/dev/vdb         20G  8.4G   12G  43% /data
+
+########################################################
+### PUKU VANILLA DS TASK: risk-scorer-replay (2026-12-28T10:35:09Z)
+########################################################
+>>> DONE: puku-cli-vanilla__risk-scorer-replay (rc=0)
+  puku-cli-vanilla__risk-scorer-replay: reward=1.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 4.080581, 'max_total_usd': 8.66, 'remaining_usd': 4.579419, 'inference_requests': 2847, 'count_tokens_requests': 23, 'error_requests': 49, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  5.2G  9.7G  35% /
+/dev/vdb         20G  8.4G   12G  43% /data
+
+########################################################
+### PUKU VANILLA DS TASK: session-window-debug (2026-12-28T10:47:01Z)
+########################################################
+>>> DONE: puku-cli-vanilla__session-window-debug (rc=0)
+  puku-cli-vanilla__session-window-debug: reward=0.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 4.139413, 'max_total_usd': 8.66, 'remaining_usd': 4.520587, 'inference_requests': 2880, 'count_tokens_requests': 23, 'error_requests': 49, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  5.2G  9.7G  35% /
+/dev/vdb         20G  8.4G   12G  43% /data
+
+########################################################
+### PUKU VANILLA DS TASK: shadow-relay (2026-12-28T10:54:11Z)
+########################################################
+>>> DONE: puku-cli-vanilla__shadow-relay (rc=0)
+  puku-cli-vanilla__shadow-relay: reward=1.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 4.386675, 'max_total_usd': 8.66, 'remaining_usd': 4.273325, 'inference_requests': 3011, 'count_tokens_requests': 23, 'error_requests': 57, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  5.2G  9.7G  35% /
+/dev/vdb         20G  8.4G   12G  43% /data
+
+########################################################
+### PUKU VANILLA DS TASK: sound-change-cascade (2026-12-28T11:16:56Z)
+########################################################
+>>> DONE: puku-cli-vanilla__sound-change-cascade (rc=0)
+  puku-cli-vanilla__sound-change-cascade: reward=1.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 4.612267, 'max_total_usd': 8.66, 'remaining_usd': 4.047733, 'inference_requests': 3168, 'count_tokens_requests': 23, 'error_requests': 78, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  5.2G  9.7G  35% /
+/dev/vdb         20G  8.4G   12G  43% /data
+=== WINDOW BOUNDARY REACHED (now=1798457582 >= stop=1798457477) at 2026-12-28T11:33:02Z ===

@@ -1,0 +1,34 @@
+{
+    "schema_version": 1,
+    "id": "c2d1ba8f-d222-4330-8667-1586382f5961",
+    "started_at": "2026-12-24T13:16:32.367631",
+    "updated_at": "2026-12-24T13:16:34.292646",
+    "finished_at": "2026-12-24T13:16:34.292646",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 1,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "opencode-v2__deepseek-v4p1-flash-1214__adhoc": {
+                "n_trials": 0,
+                "n_errors": 1,
+                "metrics": [],
+                "pass_at_k": {},
+                "reward_stats": {},
+                "exception_stats": {
+                    "RuntimeError": [
+                        "freecad-platform-drawing__5dQ49Yn"
+                    ]
+                }
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

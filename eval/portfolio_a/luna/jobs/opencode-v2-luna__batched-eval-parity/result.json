@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "id": "519acc75-6484-4b81-93e7-3c65cf552354",
+    "started_at": "2026-12-25T17:03:16.867140",
+    "updated_at": "2026-12-25T17:17:11.854853",
+    "finished_at": "2026-12-25T17:17:11.854853",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "opencode-v2__gpt-6-luna__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "batched-eval-parity__wcQX867"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 5520617,
+        "n_cache_tokens": 5520443,
+        "n_output_tokens": 18655,
+        "cost_usd": 0.121996955
+    }
+}

@@ -1,0 +1,1203 @@
+{
+  "model": "deepseek-v4p1-flash-1214",
+  "variant": "B_out_of_the_box_vanilla",
+  "gross_proxy": {
+    "inference_requests": 3197,
+    "count_tokens_requests": 23,
+    "errors": 78,
+    "http_400": 0,
+    "http_403": 78,
+    "http_429": 0,
+    "http_502": 0,
+    "retries": 0,
+    "max_tokens_hits": 3,
+    "rewrites_count": 0,
+    "tool_use_summary_calls": 1584,
+    "non_max_thinking_turns": 1613,
+    "wire_efforts": {
+      "high": 1613
+    },
+    "wire_max_tokens": {
+      "64000": 1613
+    },
+    "cost_usd": 4.651421,
+    "input_tokens": 9704748,
+    "output_tokens": 4131716,
+    "reasoning_tokens": 0,
+    "cache_read_tokens": 238892996,
+    "cache_write_tokens": 0,
+    "api_min": 353.54,
+    "paths": {
+      "/v1/messages": 3197
+    },
+    "stop_reasons": {
+      "tool_use": 1586,
+      "end_turn": 1530,
+      "max_tokens": 3
+    }
+  },
+  "summary": {
+    "n": 25,
+    "completed": 25,
+    "raw_pass": 12,
+    "adj_pass": 12,
+    "timeouts": 2,
+    "cost_usd": 4.651421,
+    "cache_pct": 96.1
+  },
+  "harmony_trials": [],
+  "non_pass_audits": [],
+  "trials": [
+    {
+      "job": "puku-cli-vanilla__batched-eval-parity",
+      "harness": "puku-cli-vanilla",
+      "task": "batched-eval-parity",
+      "completed": true,
+      "reward": 1.0,
+      "exception_type": null,
+      "harmony_hits": [],
+      "trajectory_bytes": 740318,
+      "needs_full_chunk_reaudit": true,
+      "agy_verdict": "PASS",
+      "proxy": {
+        "inference_requests": 159,
+        "count_tokens_requests": 1,
+        "errors": 0,
+        "http_400": 0,
+        "http_403": 0,
+        "http_429": 0,
+        "http_502": 0,
+        "retries": 0,
+        "max_tokens_hits": 0,
+        "rewrites_count": 0,
+        "tool_use_summary_calls": 79,
+        "non_max_thinking_turns": 80,
+        "wire_efforts": {
+          "high": 80
+        },
+        "wire_max_tokens": {
+          "64000": 80
+        },
+        "cost_usd": 0.155854,
+        "input_tokens": 386311,
+        "output_tokens": 120829,
+        "reasoning_tokens": 0,
+        "cache_read_tokens": 8469830,
+        "cache_write_tokens": 0,
+        "api_min": 11.43,
+        "paths": {
+          "/v1/messages": 159
+        },
+        "stop_reasons": {
+          "tool_use": 79,
+          "end_turn": 80
+        }
+      }
+    },
+    {
+      "job": "puku-cli-vanilla__bun-sourcemap-leak",
+      "harness": "puku-cli-vanilla",
+      "task": "bun-sourcemap-leak",
+      "completed": true,
+      "reward": 0.0,
+      "exception_type": null,
+      "harmony_hits": [],
+      "trajectory_bytes": 76471,
+      "needs_full_chunk_reaudit": false,
+      "agy_verdict": "N/A",
+      "proxy": {
+        "inference_requests": 23,
+        "count_tokens_requests": 0,
+        "errors": 0,
+        "http_400": 0,
+        "http_403": 0,
+        "http_429": 0,
+        "http_502": 0,
+        "retries": 0,
+        "max_tokens_hits": 0,
+        "rewrites_count": 0,
+        "tool_use_summary_calls": 11,
+        "non_max_thinking_turns": 12,
+        "wire_efforts": {
+          "high": 12
+        },
+        "wire_max_tokens": {
+          "64000": 12
+        },
+        "cost_usd": 0.021081,
+        "input_tokens": 60203,
+        "output_tokens": 18348,
+        "reasoning_tokens": 0,
+        "cache_read_tokens": 347202,
+        "cache_write_tokens": 0,
+        "api_min": 1.4,
+        "paths": {
+          "/v1/messages": 23
+        },
+        "stop_reasons": {
+          "tool_use": 11,
+          "end_turn": 12
+        }
+      }
+    },
+    {
+      "job": "puku-cli-vanilla__cargo-flight-dispatch",
+      "harness": "puku-cli-vanilla",
+      "task": "cargo-flight-dispatch",
+      "completed": true,
+      "reward": 0.0,
+      "exception_type": null,
+      "harmony_hits": [],
+      "trajectory_bytes": 168442,
+      "needs_full_chunk_reaudit": false,
+      "agy_verdict": "N/A",
+      "proxy": {
+        "inference_requests": 37,
+        "count_tokens_requests": 0,
+        "errors": 0,
+        "http_400": 0,
+        "http_403": 0,
+        "http_429": 0,
+        "http_502": 0,
+        "retries": 0,
+        "max_tokens_hits": 0,
+        "rewrites_count": 0,
+        "tool_use_summary_calls": 18,
+        "non_max_thinking_turns": 19,
+        "wire_efforts": {
+          "high": 19
+        },
+        "wire_max_tokens": {
+          "64000": 19
+        },
+        "cost_usd": 0.040016,
+        "input_tokens": 92233,
+        "output_tokens": 39369,
+        "reasoning_tokens": 0,
+        "cache_read_tokens": 853224,
+        "cache_write_tokens": 0,
+        "api_min": 3.68,
+        "paths": {
+          "/v1/messages": 37
+        },
+        "stop_reasons": {
+          "tool_use": 18,
+          "end_turn": 19
+        }
+      }
+    },
+    {
+      "job": "puku-cli-vanilla__embedding-drift-monitor",
+      "harness": "puku-cli-vanilla",
+      "task": "embedding-drift-monitor",
+      "completed": true,
+      "reward": 1.0,
+      "exception_type": null,
+      "harmony_hits": [],
+      "trajectory_bytes": 164521,
+      "needs_full_chunk_reaudit": true,
+      "agy_verdict": "PASS",
+      "proxy": {
+        "inference_requests": 39,
+        "count_tokens_requests": 0,
+        "errors": 1,
+        "http_400": 0,
+        "http_403": 1,
+        "http_429": 0,
+        "http_502": 0,
+        "retries": 0,
+        "max_tokens_hits": 0,
+        "rewrites_count": 0,
+        "tool_use_summary_calls": 19,
+        "non_max_thinking_turns": 20,
+        "wire_efforts": {
+          "high": 20
+        },
+        "wire_max_tokens": {
+          "64000": 20
+        },
+        "cost_usd": 0.036086,
+        "input_tokens": 85287,
+        "output_tokens": 34992,
+        "reasoning_tokens": 0,
+        "cache_read_tokens": 765910,
+        "cache_write_tokens": 0,
+        "api_min": 3.28,
+        "paths": {
+          "/v1/messages": 39
+        },
+        "stop_reasons": {
+          "tool_use": 19,
+          "end_turn": 19
+        }
+      }
+    },
+    {
+      "job": "puku-cli-vanilla__fin-saccr-rwa",
+      "harness": "puku-cli-vanilla",
+      "task": "fin-saccr-rwa",
+      "completed": true,
+      "reward": 0.0,
+      "exception_type": null,
+      "harmony_hits": [],
+      "trajectory_bytes": 132806,
+      "needs_full_chunk_reaudit": false,
+      "agy_verdict": "N/A",
+      "proxy": {
+        "inference_requests": 25,
+        "count_tokens_requests": 0,
+        "errors": 0,
+        "http_400": 0,
+        "http_403": 0,
+        "http_429": 0,
+        "http_502": 0,
+        "retries": 0,
+        "max_tokens_hits": 0,
+        "rewrites_count": 0,
+        "tool_use_summary_calls": 12,
+        "non_max_thinking_turns": 13,
+        "wire_efforts": {
+          "high": 13
+        },
+        "wire_max_tokens": {
+          "64000": 13
+        },
+        "cost_usd": 0.073109,
+        "input_tokens": 137853,
+        "output_tokens": 83197,
+        "reasoning_tokens": 0,
+        "cache_read_tokens": 837452,
+        "cache_write_tokens": 0,
+        "api_min": 6.43,
+        "paths": {
+          "/v1/messages": 25
+        },
+        "stop_reasons": {
+          "tool_use": 12,
+          "end_turn": 13
+        }
+      }
+    },
+    {
+      "job": "puku-cli-vanilla__foodstuff-beta-activity",
+      "harness": "puku-cli-vanilla",
+      "task": "foodstuff-beta-activity",
+      "completed": true,
+      "reward": 0.0,
+      "exception_type": null,
+      "harmony_hits": [],
+      "trajectory_bytes": 71883,
+      "needs_full_chunk_reaudit": false,
+      "agy_verdict": "N/A",
+      "proxy": {
+        "inference_requests": 31,
+        "count_tokens_requests": 0,
+        "errors": 0,
+        "http_400": 0,
+        "http_403": 0,
+        "http_429": 0,
+        "http_502": 0,
+        "retries": 0,
+        "max_tokens_hits": 0,
+        "rewrites_count": 0,
+        "tool_use_summary_calls": 15,
+        "non_max_thinking_turns": 16,
+        "wire_efforts": {
+          "high": 16
+        },
+        "wire_max_tokens": {
+          "64000": 16
+        },
+        "cost_usd": 0.06321,
+        "input_tokens": 119462,
+        "output_tokens": 72637,
+        "reasoning_tokens": 0,
+        "cache_read_tokens": 569484,
+        "cache_write_tokens": 0,
+        "api_min": 6.95,
+        "paths": {
+          "/v1/messages": 31
+        },
+        "stop_reasons": {
+          "tool_use": 15,
+          "end_turn": 16
+        }
+      }
+    },
+    {
+      "job": "puku-cli-vanilla__freight-dispatch-shift",
+      "harness": "puku-cli-vanilla",
+      "task": "freight-dispatch-shift",
+      "completed": true,
+      "reward": 0.0,
+      "exception_type": null,
+      "harmony_hits": [],
+      "trajectory_bytes": 1178528,
+      "needs_full_chunk_reaudit": false,
+      "agy_verdict": "N/A",
+      "proxy": {
+        "inference_requests": 125,
+        "count_tokens_requests": 14,
+        "errors": 0,
+        "http_400": 0,
+        "http_403": 0,
+        "http_429": 0,
+        "http_502": 0,
+        "retries": 0,
+        "max_tokens_hits": 0,
+        "rewrites_count": 0,
+        "tool_use_summary_calls": 62,
+        "non_max_thinking_turns": 63,
+        "wire_efforts": {
+          "high": 63
+        },
+        "wire_max_tokens": {
+          "64000": 63
+        },
+        "cost_usd": 0.173166,
+        "input_tokens": 270048,
+        "output_tokens": 176212,
+        "reasoning_tokens": 0,
+        "cache_read_tokens": 8977220,
+        "cache_write_tokens": 0,
+        "api_min": 12.54,
+        "paths": {
+          "/v1/messages": 125
+        },
+        "stop_reasons": {
+          "tool_use": 62,
+          "end_turn": 63
+        }
+      }
+    },
+    {
+      "job": "puku-cli-vanilla__glycan-ms2-elucidation",
+      "harness": "puku-cli-vanilla",
+      "task": "glycan-ms2-elucidation",
+      "completed": true,
+      "reward": 0.0,
+      "exception_type": null,
+      "harmony_hits": [],
+      "trajectory_bytes": 544960,
+      "needs_full_chunk_reaudit": false,
+      "agy_verdict": "N/A",
+      "proxy": {
+        "inference_requests": 207,
+        "count_tokens_requests": 0,
+        "errors": 0,
+        "http_400": 0,
+        "http_403": 0,
+        "http_429": 0,
+        "http_502": 0,
+        "retries": 0,
+        "max_tokens_hits": 0,
+        "rewrites_count": 0,
+        "tool_use_summary_calls": 103,
+        "non_max_thinking_turns": 104,
+        "wire_efforts": {
+          "high": 104
+        },
+        "wire_max_tokens": {
+          "64000": 104
+        },
+        "cost_usd": 0.315942,
+        "input_tokens": 625829,
+        "output_tokens": 284689,
+        "reasoning_tokens": 0,
+        "cache_read_tokens": 17084596,
+        "cache_write_tokens": 0,
+        "api_min": 24.93,
+        "paths": {
+          "/v1/messages": 207
+        },
+        "stop_reasons": {
+          "tool_use": 103,
+          "end_turn": 104
+        }
+      }
+    },
+    {
+      "job": "puku-cli-vanilla__heat-pump-warranty",
+      "harness": "puku-cli-vanilla",
+      "task": "heat-pump-warranty",
+      "completed": true,
+      "reward": 0.0,
+      "exception_type": null,
+      "harmony_hits": [],
+      "trajectory_bytes": 21371523,
+      "needs_full_chunk_reaudit": false,
+      "agy_verdict": "N/A",
+      "proxy": {
+        "inference_requests": 123,
+        "count_tokens_requests": 2,
+        "errors": 0,
+        "http_400": 0,
+        "http_403": 0,
+        "http_429": 0,
+        "http_502": 0,
+        "retries": 0,
+        "max_tokens_hits": 0,
+        "rewrites_count": 0,
+        "tool_use_summary_calls": 61,
+        "non_max_thinking_turns": 62,
+        "wire_efforts": {
+          "high": 62
+        },
+        "wire_max_tokens": {
+          "64000": 62
+        },
+        "cost_usd": 0.174649,
+        "input_tokens": 647041,
+        "output_tokens": 106624,
+        "reasoning_tokens": 0,
+        "cache_read_tokens": 4539538,
+        "cache_write_tokens": 0,
+        "api_min": 9.25,
+        "paths": {
+          "/v1/messages": 123
+        },
+        "stop_reasons": {
+          "tool_use": 61,
+          "end_turn": 62
+        }
+      }
+    },
+    {
+      "job": "puku-cli-vanilla__interleaved-vigenere",
+      "harness": "puku-cli-vanilla",
+      "task": "interleaved-vigenere",
+      "completed": true,
+      "reward": 1.0,
+      "exception_type": null,
+      "harmony_hits": [],
+      "trajectory_bytes": 535118,
+      "needs_full_chunk_reaudit": true,
+      "agy_verdict": "PASS",
+      "proxy": {
+        "inference_requests": 291,
+        "count_tokens_requests": 0,
+        "errors": 1,
+        "http_400": 0,
+        "http_403": 1,
+        "http_429": 0,
+        "http_502": 0,
+        "retries": 0,
+        "max_tokens_hits": 0,
+        "rewrites_count": 0,
+        "tool_use_summary_calls": 145,
+        "non_max_thinking_turns": 146,
+        "wire_efforts": {
+          "high": 146
+        },
+        "wire_max_tokens": {
+          "64000": 146
+        },
+        "cost_usd": 0.369704,
+        "input_tokens": 722447,
+        "output_tokens": 300727,
+        "reasoning_tokens": 0,
+        "cache_read_tokens": 26967032,
+        "cache_write_tokens": 0,
+        "api_min": 30.31,
+        "paths": {
+          "/v1/messages": 291
+        },
+        "stop_reasons": {
+          "tool_use": 145,
+          "end_turn": 145
+        }
+      }
+    },
+    {
+      "job": "puku-cli-vanilla__kv-live-surgery",
+      "harness": "puku-cli-vanilla",
+      "task": "kv-live-surgery",
+      "completed": true,
+      "reward": 0.0,
+      "exception_type": null,
+      "harmony_hits": [],
+      "trajectory_bytes": 578673,
+      "needs_full_chunk_reaudit": false,
+      "agy_verdict": "N/A",
+      "proxy": {
+        "inference_requests": 153,
+        "count_tokens_requests": 0,
+        "errors": 6,
+        "http_400": 0,
+        "http_403": 6,
+        "http_429": 0,
+        "http_502": 0,
+        "retries": 0,
+        "max_tokens_hits": 0,
+        "rewrites_count": 0,
+        "tool_use_summary_calls": 76,
+        "non_max_thinking_turns": 77,
+        "wire_efforts": {
+          "high": 77
+        },
+        "wire_max_tokens": {
+          "64000": 77
+        },
+        "cost_usd": 0.185485,
+        "input_tokens": 463604,
+        "output_tokens": 150817,
+        "reasoning_tokens": 0,
+        "cache_read_tokens": 8484758,
+        "cache_write_tokens": 0,
+        "api_min": 12.61,
+        "paths": {
+          "/v1/messages": 153
+        },
+        "stop_reasons": {
+          "tool_use": 76,
+          "end_turn": 71
+        }
+      }
+    },
+    {
+      "job": "puku-cli-vanilla__mp-checkpoint-consolidation",
+      "harness": "puku-cli-vanilla",
+      "task": "mp-checkpoint-consolidation",
+      "completed": true,
+      "reward": 1.0,
+      "exception_type": null,
+      "harmony_hits": [],
+      "trajectory_bytes": 270858,
+      "needs_full_chunk_reaudit": true,
+      "agy_verdict": "PASS",
+      "proxy": {
+        "inference_requests": 51,
+        "count_tokens_requests": 1,
+        "errors": 0,
+        "http_400": 0,
+        "http_403": 0,
+        "http_429": 0,
+        "http_502": 0,
+        "retries": 0,
+        "max_tokens_hits": 0,
+        "rewrites_count": 0,
+        "tool_use_summary_calls": 25,
+        "non_max_thinking_turns": 26,
+        "wire_efforts": {
+          "high": 26
+        },
+        "wire_max_tokens": {
+          "64000": 26
+        },
+        "cost_usd": 0.065096,
+        "input_tokens": 135967,
+        "output_tokens": 65580,
+        "reasoning_tokens": 0,
+        "cache_read_tokens": 1784370,
+        "cache_write_tokens": 0,
+        "api_min": 5.64,
+        "paths": {
+          "/v1/messages": 51
+        },
+        "stop_reasons": {
+          "tool_use": 25,
+          "end_turn": 26
+        }
+      }
+    },
+    {
+      "job": "puku-cli-vanilla__music-harmony",
+      "harness": "puku-cli-vanilla",
+      "task": "music-harmony",
+      "completed": true,
+      "reward": 0.0,
+      "exception_type": null,
+      "harmony_hits": [],
+      "trajectory_bytes": 885643,
+      "needs_full_chunk_reaudit": false,
+      "agy_verdict": "N/A",
+      "proxy": {
+        "inference_requests": 151,
+        "count_tokens_requests": 0,
+        "errors": 0,
+        "http_400": 0,
+        "http_403": 0,
+        "http_429": 0,
+        "http_502": 0,
+        "retries": 0,
+        "max_tokens_hits": 0,
+        "rewrites_count": 0,
+        "tool_use_summary_calls": 75,
+        "non_max_thinking_turns": 76,
+        "wire_efforts": {
+          "high": 76
+        },
+        "wire_max_tokens": {
+          "64000": 76
+        },
+        "cost_usd": 0.260329,
+        "input_tokens": 529181,
+        "output_tokens": 242836,
+        "reasoning_tokens": 0,
+        "cache_read_tokens": 11749948,
+        "cache_write_tokens": 0,
+        "api_min": 20.09,
+        "paths": {
+          "/v1/messages": 151
+        },
+        "stop_reasons": {
+          "tool_use": 75,
+          "end_turn": 76
+        }
+      }
+    },
+    {
+      "job": "puku-cli-vanilla__mvcc-lsm-compaction",
+      "harness": "puku-cli-vanilla",
+      "task": "mvcc-lsm-compaction",
+      "completed": true,
+      "reward": 0.0,
+      "exception_type": null,
+      "harmony_hits": [],
+      "trajectory_bytes": 86567,
+      "needs_full_chunk_reaudit": false,
+      "agy_verdict": "N/A",
+      "proxy": {
+        "inference_requests": 13,
+        "count_tokens_requests": 0,
+        "errors": 0,
+        "http_400": 0,
+        "http_403": 0,
+        "http_429": 0,
+        "http_502": 0,
+        "retries": 0,
+        "max_tokens_hits": 0,
+        "rewrites_count": 0,
+        "tool_use_summary_calls": 6,
+        "non_max_thinking_turns": 7,
+        "wire_efforts": {
+          "high": 7
+        },
+        "wire_max_tokens": {
+          "64000": 7
+        },
+        "cost_usd": 0.013591,
+        "input_tokens": 50912,
+        "output_tokens": 9132,
+        "reasoning_tokens": 0,
+        "cache_read_tokens": 158318,
+        "cache_write_tokens": 0,
+        "api_min": 0.91,
+        "paths": {
+          "/v1/messages": 13
+        },
+        "stop_reasons": {
+          "tool_use": 6,
+          "end_turn": 7
+        }
+      }
+    },
+    {
+      "job": "puku-cli-vanilla__ontology-kg-querying",
+      "harness": "puku-cli-vanilla",
+      "task": "ontology-kg-querying",
+      "completed": true,
+      "reward": 0.0,
+      "exception_type": null,
+      "harmony_hits": [],
+      "trajectory_bytes": 1376868,
+      "needs_full_chunk_reaudit": false,
+      "agy_verdict": "N/A",
+      "proxy": {
+        "inference_requests": 119,
+        "count_tokens_requests": 3,
+        "errors": 0,
+        "http_400": 0,
+        "http_403": 0,
+        "http_429": 0,
+        "http_502": 0,
+        "retries": 0,
+        "max_tokens_hits": 0,
+        "rewrites_count": 0,
+        "tool_use_summary_calls": 59,
+        "non_max_thinking_turns": 60,
+        "wire_efforts": {
+          "high": 60
+        },
+        "wire_max_tokens": {
+          "64000": 60
+        },
+        "cost_usd": 0.16645,
+        "input_tokens": 615916,
+        "output_tokens": 97018,
+        "reasoning_tokens": 0,
+        "cache_read_tokens": 5283902,
+        "cache_write_tokens": 0,
+        "api_min": 9.52,
+        "paths": {
+          "/v1/messages": 119
+        },
+        "stop_reasons": {
+          "tool_use": 59,
+          "end_turn": 60
+        }
+      }
+    },
+    {
+      "job": "puku-cli-vanilla__photonic-waveguide-routing",
+      "harness": "puku-cli-vanilla",
+      "task": "photonic-waveguide-routing",
+      "completed": true,
+      "reward": 1.0,
+      "exception_type": "AgentTimeoutError",
+      "harmony_hits": [],
+      "trajectory_bytes": 538674,
+      "needs_full_chunk_reaudit": true,
+      "agy_verdict": "PASS",
+      "proxy": {
+        "inference_requests": 170,
+        "count_tokens_requests": 1,
+        "errors": 0,
+        "http_400": 0,
+        "http_403": 0,
+        "http_429": 0,
+        "http_502": 0,
+        "retries": 0,
+        "max_tokens_hits": 3,
+        "rewrites_count": 0,
+        "tool_use_summary_calls": 83,
+        "non_max_thinking_turns": 87,
+        "wire_efforts": {
+          "high": 87
+        },
+        "wire_max_tokens": {
+          "64000": 87
+        },
+        "cost_usd": 0.472757,
+        "input_tokens": 655851,
+        "output_tokens": 518452,
+        "reasoning_tokens": 0,
+        "cache_read_tokens": 21102562,
+        "cache_write_tokens": 0,
+        "api_min": 48.21,
+        "paths": {
+          "/v1/messages": 170
+        },
+        "stop_reasons": {
+          "tool_use": 84,
+          "end_turn": 83,
+          "max_tokens": 3
+        }
+      }
+    },
+    {
+      "job": "puku-cli-vanilla__production-planning",
+      "harness": "puku-cli-vanilla",
+      "task": "production-planning",
+      "completed": true,
+      "reward": 0.0,
+      "exception_type": null,
+      "harmony_hits": [],
+      "trajectory_bytes": 256088,
+      "needs_full_chunk_reaudit": false,
+      "agy_verdict": "N/A",
+      "proxy": {
+        "inference_requests": 35,
+        "count_tokens_requests": 0,
+        "errors": 0,
+        "http_400": 0,
+        "http_403": 0,
+        "http_429": 0,
+        "http_502": 0,
+        "retries": 0,
+        "max_tokens_hits": 0,
+        "rewrites_count": 0,
+        "tool_use_summary_calls": 17,
+        "non_max_thinking_turns": 18,
+        "wire_efforts": {
+          "high": 18
+        },
+        "wire_max_tokens": {
+          "64000": 18
+        },
+        "cost_usd": 0.075462,
+        "input_tokens": 157857,
+        "output_tokens": 80634,
+        "reasoning_tokens": 0,
+        "cache_read_tokens": 1134466,
+        "cache_write_tokens": 0,
+        "api_min": 6.42,
+        "paths": {
+          "/v1/messages": 35
+        },
+        "stop_reasons": {
+          "tool_use": 17,
+          "end_turn": 18
+        }
+      }
+    },
+    {
+      "job": "puku-cli-vanilla__react-lead-form",
+      "harness": "puku-cli-vanilla",
+      "task": "react-lead-form",
+      "completed": true,
+      "reward": 1.0,
+      "exception_type": null,
+      "harmony_hits": [],
+      "trajectory_bytes": 420765,
+      "needs_full_chunk_reaudit": true,
+      "agy_verdict": "PASS",
+      "proxy": {
+        "inference_requests": 65,
+        "count_tokens_requests": 1,
+        "errors": 0,
+        "http_400": 0,
+        "http_403": 0,
+        "http_429": 0,
+        "http_502": 0,
+        "retries": 0,
+        "max_tokens_hits": 0,
+        "rewrites_count": 0,
+        "tool_use_summary_calls": 32,
+        "non_max_thinking_turns": 33,
+        "wire_efforts": {
+          "high": 33
+        },
+        "wire_max_tokens": {
+          "64000": 33
+        },
+        "cost_usd": 0.091282,
+        "input_tokens": 162804,
+        "output_tokens": 95556,
+        "reasoning_tokens": 0,
+        "cache_read_tokens": 3175968,
+        "cache_write_tokens": 0,
+        "api_min": 8.06,
+        "paths": {
+          "/v1/messages": 65
+        },
+        "stop_reasons": {
+          "tool_use": 32,
+          "end_turn": 33
+        }
+      }
+    },
+    {
+      "job": "puku-cli-vanilla__retro-console-soc",
+      "harness": "puku-cli-vanilla",
+      "task": "retro-console-soc",
+      "completed": true,
+      "reward": 1.0,
+      "exception_type": null,
+      "harmony_hits": [],
+      "trajectory_bytes": 575219,
+      "needs_full_chunk_reaudit": true,
+      "agy_verdict": "PASS",
+      "proxy": {
+        "inference_requests": 147,
+        "count_tokens_requests": 0,
+        "errors": 5,
+        "http_400": 0,
+        "http_403": 5,
+        "http_429": 0,
+        "http_502": 0,
+        "retries": 0,
+        "max_tokens_hits": 0,
+        "rewrites_count": 0,
+        "tool_use_summary_calls": 73,
+        "non_max_thinking_turns": 74,
+        "wire_efforts": {
+          "high": 74
+        },
+        "wire_max_tokens": {
+          "64000": 74
+        },
+        "cost_usd": 0.265097,
+        "input_tokens": 572284,
+        "output_tokens": 234347,
+        "reasoning_tokens": 0,
+        "cache_read_tokens": 12882124,
+        "cache_write_tokens": 0,
+        "api_min": 19.98,
+        "paths": {
+          "/v1/messages": 147
+        },
+        "stop_reasons": {
+          "tool_use": 73,
+          "end_turn": 69
+        }
+      }
+    },
+    {
+      "job": "puku-cli-vanilla__risk-scorer-replay",
+      "harness": "puku-cli-vanilla",
+      "task": "risk-scorer-replay",
+      "completed": true,
+      "reward": 1.0,
+      "exception_type": null,
+      "harmony_hits": [],
+      "trajectory_bytes": 499481,
+      "needs_full_chunk_reaudit": true,
+      "agy_verdict": "PASS",
+      "proxy": {
+        "inference_requests": 181,
+        "count_tokens_requests": 0,
+        "errors": 0,
+        "http_400": 0,
+        "http_403": 0,
+        "http_429": 0,
+        "http_502": 0,
+        "retries": 0,
+        "max_tokens_hits": 0,
+        "rewrites_count": 0,
+        "tool_use_summary_calls": 90,
+        "non_max_thinking_turns": 91,
+        "wire_efforts": {
+          "high": 91
+        },
+        "wire_max_tokens": {
+          "64000": 91
+        },
+        "cost_usd": 0.175668,
+        "input_tokens": 392802,
+        "output_tokens": 146517,
+        "reasoning_tokens": 0,
+        "cache_read_tokens": 9612440,
+        "cache_write_tokens": 0,
+        "api_min": 11.27,
+        "paths": {
+          "/v1/messages": 181
+        },
+        "stop_reasons": {
+          "tool_use": 90,
+          "end_turn": 91
+        }
+      }
+    },
+    {
+      "job": "puku-cli-vanilla__rs-archive-clone",
+      "harness": "puku-cli-vanilla",
+      "task": "rs-archive-clone",
+      "completed": true,
+      "reward": 1.0,
+      "exception_type": "AgentTimeoutError",
+      "harmony_hits": [],
+      "trajectory_bytes": 1851922,
+      "needs_full_chunk_reaudit": true,
+      "agy_verdict": "PASS",
+      "proxy": {
+        "inference_requests": 702,
+        "count_tokens_requests": 0,
+        "errors": 36,
+        "http_400": 0,
+        "http_403": 36,
+        "http_429": 0,
+        "http_502": 0,
+        "retries": 0,
+        "max_tokens_hits": 0,
+        "rewrites_count": 0,
+        "tool_use_summary_calls": 350,
+        "non_max_thinking_turns": 352,
+        "wire_efforts": {
+          "high": 352
+        },
+        "wire_max_tokens": {
+          "64000": 352
+        },
+        "cost_usd": 0.886548,
+        "input_tokens": 1637389,
+        "output_tokens": 719103,
+        "reasoning_tokens": 0,
+        "cache_read_tokens": 69826040,
+        "cache_write_tokens": 0,
+        "api_min": 56.84,
+        "paths": {
+          "/v1/messages": 702
+        },
+        "stop_reasons": {
+          "tool_use": 351,
+          "end_turn": 315
+        }
+      }
+    },
+    {
+      "job": "puku-cli-vanilla__session-window-debug",
+      "harness": "puku-cli-vanilla",
+      "task": "session-window-debug",
+      "completed": true,
+      "reward": 0.0,
+      "exception_type": null,
+      "harmony_hits": [],
+      "trajectory_bytes": 198479,
+      "needs_full_chunk_reaudit": false,
+      "agy_verdict": "N/A",
+      "proxy": {
+        "inference_requests": 33,
+        "count_tokens_requests": 0,
+        "errors": 0,
+        "http_400": 0,
+        "http_403": 0,
+        "http_429": 0,
+        "http_502": 0,
+        "retries": 0,
+        "max_tokens_hits": 0,
+        "rewrites_count": 0,
+        "tool_use_summary_calls": 16,
+        "non_max_thinking_turns": 17,
+        "wire_efforts": {
+          "high": 17
+        },
+        "wire_max_tokens": {
+          "64000": 17
+        },
+        "cost_usd": 0.058832,
+        "input_tokens": 112565,
+        "output_tokens": 64682,
+        "reasoning_tokens": 0,
+        "cache_read_tokens": 1045892,
+        "cache_write_tokens": 0,
+        "api_min": 6.05,
+        "paths": {
+          "/v1/messages": 33
+        },
+        "stop_reasons": {
+          "tool_use": 16,
+          "end_turn": 17
+        }
+      }
+    },
+    {
+      "job": "puku-cli-vanilla__shadow-relay",
+      "harness": "puku-cli-vanilla",
+      "task": "shadow-relay",
+      "completed": true,
+      "reward": 1.0,
+      "exception_type": null,
+      "harmony_hits": [],
+      "trajectory_bytes": 496189,
+      "needs_full_chunk_reaudit": true,
+      "agy_verdict": "PASS",
+      "proxy": {
+        "inference_requests": 131,
+        "count_tokens_requests": 0,
+        "errors": 8,
+        "http_400": 0,
+        "http_403": 8,
+        "http_429": 0,
+        "http_502": 0,
+        "retries": 0,
+        "max_tokens_hits": 0,
+        "rewrites_count": 0,
+        "tool_use_summary_calls": 65,
+        "non_max_thinking_turns": 66,
+        "wire_efforts": {
+          "high": 66
+        },
+        "wire_max_tokens": {
+          "64000": 66
+        },
+        "cost_usd": 0.247263,
+        "input_tokens": 511355,
+        "output_tokens": 228967,
+        "reasoning_tokens": 0,
+        "cache_read_tokens": 11059804,
+        "cache_write_tokens": 0,
+        "api_min": 18.86,
+        "paths": {
+          "/v1/messages": 131
+        },
+        "stop_reasons": {
+          "tool_use": 65,
+          "end_turn": 58
+        }
+      }
+    },
+    {
+      "job": "puku-cli-vanilla__sound-change-cascade",
+      "harness": "puku-cli-vanilla",
+      "task": "sound-change-cascade",
+      "completed": true,
+      "reward": 1.0,
+      "exception_type": null,
+      "harmony_hits": [],
+      "trajectory_bytes": 465127,
+      "needs_full_chunk_reaudit": true,
+      "agy_verdict": "PASS",
+      "proxy": {
+        "inference_requests": 157,
+        "count_tokens_requests": 0,
+        "errors": 21,
+        "http_400": 0,
+        "http_403": 21,
+        "http_429": 0,
+        "http_502": 0,
+        "retries": 0,
+        "max_tokens_hits": 0,
+        "rewrites_count": 0,
+        "tool_use_summary_calls": 78,
+        "non_max_thinking_turns": 79,
+        "wire_efforts": {
+          "high": 79
+        },
+        "wire_max_tokens": {
+          "64000": 79
+        },
+        "cost_usd": 0.225592,
+        "input_tokens": 472515,
+        "output_tokens": 200555,
+        "reasoning_tokens": 0,
+        "cache_read_tokens": 11460446,
+        "cache_write_tokens": 0,
+        "api_min": 15.48,
+        "paths": {
+          "/v1/messages": 157
+        },
+        "stop_reasons": {
+          "tool_use": 78,
+          "end_turn": 58
+        }
+      }
+    },
+    {
+      "job": "puku-cli-vanilla__wal-recovery-ordering",
+      "harness": "puku-cli-vanilla",
+      "task": "wal-recovery-ordering",
+      "completed": true,
+      "reward": 1.0,
+      "exception_type": null,
+      "harmony_hits": [],
+      "trajectory_bytes": 121629,
+      "needs_full_chunk_reaudit": true,
+      "agy_verdict": "PASS",
+      "proxy": {
+        "inference_requests": 29,
+        "count_tokens_requests": 0,
+        "errors": 0,
+        "http_400": 0,
+        "http_403": 0,
+        "http_429": 0,
+        "http_502": 0,
+        "retries": 0,
+        "max_tokens_hits": 0,
+        "rewrites_count": 0,
+        "tool_use_summary_calls": 14,
+        "non_max_thinking_turns": 15,
+        "wire_efforts": {
+          "high": 15
+        },
+        "wire_max_tokens": {
+          "64000": 15
+        },
+        "cost_usd": 0.039154,
+        "input_tokens": 87032,
+        "output_tokens": 39896,
+        "reasoning_tokens": 0,
+        "cache_read_tokens": 720470,
+        "cache_write_tokens": 0,
+        "api_min": 3.4,
+        "paths": {
+          "/v1/messages": 29
+        },
+        "stop_reasons": {
+          "tool_use": 14,
+          "end_turn": 15
+        }
+      }
+    }
+  ]
+}

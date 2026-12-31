@@ -1,0 +1,14 @@
+# SHA-256 checksums and exact byte sizes of audited upstream artifacts
+# Generated: 2026-12-23T11:07:36Z
+#
+# Format: <sha256>  <bytes>  <artifact>
+6fb17d7614be1e9d0d2aae9142f09b2228b21e7d2fe46e8758d227603b3de2d9   102111200  upstream:puku-cli-1.8.71/versions/1.8.71
+f401154e2393f9002ac77e419f9ee5521c18f4f8cd3e32293972f493ba06fce7     6597984  upstream:puku-cli-1.8.71/versions/vendor/ripgrep/x64-linux/rg
+a841d66126aadbb584a3dd418770957fb18c6fcbc5a5aed5f0561e7489ff01c5       12078  upstream:puku-cli-1.8.71/versions/vendor/java-proxy-agent/srt-proxy-agent.jar
+64fa7514fa7199584b836159885e59b9ce3684fb8fef7e13de49965b23f54f6b      755720  upstream:puku-cli-1.8.71/versions/vendor/seccomp/x64/apply-seccomp
+9ef9243b0bb0b12b5436200f07b9ea2f8f6db331c358d0d28a30ae9e6133d1fd       45866  upstream:puku-cli-1.8.71/install.sh
+2741acc4f7bda3824b43e60c65a32a74f084f053ea730f9d81705d7261cd241a    14057034  upstream:npm/@puku/puku-cli-1.8.71.tgz
+4ad7afa2b99de529de2fd01e0fcf2b5e6bf8411b0129f424803396102eb97373     9923987  upstream:npm/@puku/puku-cli-1.8.71/package/dist/cli.mjs
+c17ae3d790ed2bf844a4f7a1f35aa4df333a479eda4a6a5821b846c61a0b969d      738894  upstream:npm/@puku-ai/sdk-4.0.7.tgz
+bf8d76163fd418e45a4d340df2cd956c03df065be49b32f24f11aabd2a124003     4054811  upstream:npm/@puku-ai/sandbox-runtime-0.2.7.tgz
+6e37a4f78e9b84e138ea25189114ca457eb500ccb7521706dc42e493e57dbafb       18211  upstream:npm/@puku-ai/chrome-mcp-0.0.2.tgz

@@ -1,0 +1,11 @@
+Skipping image OS validation for hb__b9637fecd71268acc27b36edec9c956e: docker inspect returned 1
+Running command: if ! command -v curl >/dev/null 2>&1 || ! command -v tar >/dev/null 2>&1 || ! command -v ca-certificates >/dev/null 2>&1; then if command -v apt-get >/dev/null 2>&1; then DEBIAN_FRONTEND=noninteractive apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq curl tar ca-certificates bash >/dev/null 2>&1 || true; fi; fi
+Command outputs captured
+Running command: set -euo pipefail; VER=1.8.71; DATA_DIR="${XDG_DATA_HOME:-$HOME/.local/share}/puku-cli/versions"; BIN_DIR="$HOME/.local/bin"; TMP="$(mktemp -d)"; tar -xzf /tmp/puku-cli-install.tar.gz -C "$TMP"; mkdir -p "$DATA_DIR" "$BIN_DIR" "$HOME/.puku-cli"; cp -f "$TMP/puku-cli" "$DATA_DIR/$VER"; chmod 0755 "$DATA_DIR/$VER"; if [ -d "$TMP/vendor" ]; then rm -rf "$DATA_DIR/vendor" && cp -R "$TMP/vendor" "$DATA_DIR/vendor" && chmod -R 0755 "$DATA_DIR/vendor"; fi; ln -sfn "$DATA_DIR/$VER" "$BIN_DIR/puku-cli"; printf '{"installMethod":"native","autoUpdates":false,"autoUpdatesProtectedForNative":true}\n' > "$HOME/.puku-cli/puku-cli.json"; rm -rf "$TMP" /tmp/puku-cli-install.tar.gz; export PATH="$HOME/.local/bin:$PATH"; puku-cli --version
+Command outputs captured
+Running command: mkdir -p /logs/agent/sessions && mkdir -p /logs/agent
+Command outputs captured
+Running command: export PATH="$HOME/.local/bin:$PATH"; { rm -f /tmp/puku-instruction-d3bfa1b7357d4a6db52f89275f2b9eb5.txt 2>/dev/null; puku-cli --verbose --output-format=stream-json --god-mode --model puku-ai-2.8 --effort max --print 2>&1; } </tmp/puku-instruction-d3bfa1b7357d4a6db52f89275f2b9eb5.txt | tee /logs/agent/puku-cli.txt
+Command outputs captured
+Collecting main service artifacts
+Skipping image OS validation for hb__cf708182e6379da0c127f59db75f2b25: docker inspect returned 1

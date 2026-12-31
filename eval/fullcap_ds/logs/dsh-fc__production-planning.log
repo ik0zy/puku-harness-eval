@@ -1,0 +1,24 @@
+>>> LAUNCH: dsh-fc__production-planning (cpus=2 eff_agent_to=3600s outer_to=5400s 2026-12-27T14:45:16Z)
+  1/1 Mean: 0.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:08:23 0:00:00
+adhoc • deepseek-harness • deepseek-v4p1-flash-1214
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 0.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 0.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 8m 23s
+Results written to 
+/data/home/puku-eval/jobs_fullcap_ds/dsh-fc__production-planning/result.json
+Inspect results by running `harbor view /data/home/puku-eval/jobs_fullcap_ds`
+Share results by running `harbor upload 
+/data/home/puku-eval/jobs_fullcap_ds/dsh-fc__production-planning`
+
+>>> EXIT 0: dsh-fc__production-planning (2026-12-27T14:53:44Z)

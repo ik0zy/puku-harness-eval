@@ -1,0 +1,35 @@
+Traceback (most recent call last):
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/single_step.py", line 77, in _run_agent
+    await self._run_agent_phase(
+    ...<5 lines>...
+    )
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 808, in _run_agent_phase
+    await wait_for_real_time(
+    ...<6 lines>...
+    )
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/deadline.py", line 56, in wait_for_real_time
+    result = await aw
+             ^^^^^^^^
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/agents/installed/base.py", line 202, in wrapper
+    return await fn(self, instruction, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/agents/installed/opencode_v2.py", line 421, in run
+    await self.exec_as_agent(
+    ...<8 lines>...
+    )
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/agents/installed/base.py", line 1126, in exec_as_agent
+    return await self._exec(
+           ^^^^^^^^^^^^^^^^^
+        environment, command, env=env, cwd=cwd, timeout_sec=timeout_sec
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/agents/installed/base.py", line 1093, in _exec
+    raise self._classify_exec_error(command, result)
+harbor.agents.installed.base.NonZeroAgentExitCodeError: Command failed (exit 1): set -o pipefail; /root/.harbor/agents/opencode-v2/node_modules/.bin/opencode run --standalone --model='anthropic/deepseek-v4p1-flash-1214#max' --format=json --thinking --auto 2>&1 </tmp/opencode-v2-instruction-12ff8a8937ff421ab4e5eefe0d3225c4.txt | stdbuf -oL tee /logs/agent/opencode-v2.txt
+stdout: {"type":"step_start","timestamp":1798085671897,"sessionID":"ses_d59be0889ffeXdOwbO0xms5L52","part":{"id":"prt_2a641fbd9001AtaHWKgF1zWDAn","sessionID":"ses_d59be0889ffeXdOwbO0xms5L52","messageID":"msg_2a641f978001riO8Rk6oE2m1GS","type":"step-start"}}
+ ... [1181954 chars truncated] ... 08 MUST become topmost via wrap left (or route huge around right). After wrap left","metadata":{"signature":""},"time":{"start":1798087105169,"end":1798087297167}}}
+{"type":"step_finish","timestamp":1798087297196,"sessionID":"ses_d59be0889ffeXdOwbO0xms5L52","part":{"id":"prt_2a65ac8ac0016zOeXG9WvtmhqP","sessionID":"ses_d59be0889ffeXdOwbO0xms5L52","messageID":"msg_2a657d69f001RQgLG28BmX4kyx","type":"step-finish","reason":"length","cost":0.024193439999999997,"tokens":{"input":32167,"output":32000,"reasoning":0,"cache":{"read":56130,"write":0}}}}
+{"type":"error","timestamp":1798087297266,"sessionID":"ses_d59be0889ffeXdOwbO0xms5L52","error":{"type":"output-limit","message":"Response still truncated after two output token limit continuations"}}
+
+stderr: None

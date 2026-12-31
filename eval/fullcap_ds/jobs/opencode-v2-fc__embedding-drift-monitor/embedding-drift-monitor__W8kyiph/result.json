@@ -1,0 +1,148 @@
+{
+    "schema_version": 1,
+    "id": "98526681-2371-480d-acfe-d5ae83edaeda",
+    "task_name": "terminal-bench/embedding-drift-monitor",
+    "trial_name": "embedding-drift-monitor__W8kyiph",
+    "trial_uri": "file:///data/home/puku-eval/jobs_fullcap_ds/opencode-v2-fc__embedding-drift-monitor/embedding-drift-monitor__W8kyiph",
+    "task_id": {
+        "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/embedding-drift-monitor"
+    },
+    "source": null,
+    "task_checksum": "60642180ad999c06dec2d50c0396920684b91dc6ac36038da54c368639644ef2",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/embedding-drift-monitor",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "embedding-drift-monitor__W8kyiph",
+        "trials_dir": "/data/home/puku-eval/jobs_fullcap_ds/opencode-v2-fc__embedding-drift-monitor",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": 0.125,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "opencode_v2_fixed:OpenCodeV2Fixed",
+            "import_path": null,
+            "model_name": "anthropic/deepseek-v4p1-flash-1214",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "version": "2.6.7",
+                "disable_web_search": true,
+                "context_window": 1048576,
+                "max_output_tokens": 384000,
+                "require_signature": false,
+                "base_url": "http://172.17.0.1:18787/run/opencode-v2-fc__embedding-drift-monitor",
+                "reasoning_effort": "max"
+            },
+            "env": {
+                "ANTHROPIC_API_KEY": "dumm****oxy"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "58addab6-fbe3-4c87-8b11-397469bec833",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "opencode-v2",
+        "version": "2.6.7",
+        "model_info": {
+            "name": "deepseek-v4p1-flash-1214",
+            "provider": "anthropic"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 1948939,
+        "n_cache_tokens": 1851332,
+        "n_output_tokens": 71345,
+        "cost_usd": 0.06300204599999999,
+        "model_usage": {
+            "anthropic/deepseek-v4p1-flash-1214": {
+                "n_input_tokens": 1948939,
+                "n_cache_tokens": 1851332,
+                "n_output_tokens": 71345,
+                "cost_usd": 0.06300204599999999
+            }
+        },
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 1.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-12-27T02:29:58.807211Z",
+    "finished_at": "2026-12-27T02:39:24.849373Z",
+    "environment_setup": {
+        "started_at": "2026-12-27T02:29:58.841678Z",
+        "finished_at": "2026-12-27T02:30:28.432103Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-27T02:30:28.432179Z",
+        "finished_at": "2026-12-27T02:30:50.507807Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-27T02:30:50.508195Z",
+        "finished_at": "2026-12-27T02:38:29.617777Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-27T02:38:41.535786Z",
+        "finished_at": "2026-12-27T02:39:24.849352Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

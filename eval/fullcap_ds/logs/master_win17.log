@@ -1,0 +1,135 @@
+=== FULLCAP DS START PROXY=172.17.0.1:18787 CONC=2 MULT=0.125 TASKS=25 HARNESSES=(claude-code-fc opencode-v2-fc dsh-fc pi-fc puku-cli-fc) (2026-12-28T00:13:02Z) ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.7G  8.1G  46% /
+/dev/vdb         20G  8.0G   12G  41% /data
+{"ok": true, "target_model": "deepseek-v4p1-flash-1214", "total_usd": 22.939242, "max_total_usd": 32.0}
+>>> SKIP (already complete): claude-code-fc__batched-eval-parity
+>>> SKIP (already complete): opencode-v2-fc__batched-eval-parity
+>>> SKIP (already complete): dsh-fc__batched-eval-parity
+>>> SKIP (already complete): pi-fc__batched-eval-parity
+>>> SKIP (already complete): puku-cli-fc__batched-eval-parity
+>>> SKIP (already complete): claude-code-fc__bun-sourcemap-leak
+>>> SKIP (already complete): opencode-v2-fc__bun-sourcemap-leak
+>>> SKIP (already complete): dsh-fc__bun-sourcemap-leak
+>>> SKIP (already complete): pi-fc__bun-sourcemap-leak
+>>> SKIP (already complete): puku-cli-fc__bun-sourcemap-leak
+>>> SKIP (already complete): claude-code-fc__cargo-flight-dispatch
+>>> SKIP (already complete): opencode-v2-fc__cargo-flight-dispatch
+>>> SKIP (already complete): dsh-fc__cargo-flight-dispatch
+>>> SKIP (already complete): pi-fc__cargo-flight-dispatch
+>>> SKIP (already complete): puku-cli-fc__cargo-flight-dispatch
+>>> SKIP (already complete): claude-code-fc__embedding-drift-monitor
+>>> SKIP (already complete): opencode-v2-fc__embedding-drift-monitor
+>>> SKIP (already complete): dsh-fc__embedding-drift-monitor
+>>> SKIP (already complete): pi-fc__embedding-drift-monitor
+>>> SKIP (already complete): puku-cli-fc__embedding-drift-monitor
+>>> SKIP (already complete): claude-code-fc__fin-saccr-rwa
+>>> SKIP (already complete): opencode-v2-fc__fin-saccr-rwa
+>>> SKIP (already complete): dsh-fc__fin-saccr-rwa
+>>> SKIP (already complete): pi-fc__fin-saccr-rwa
+>>> SKIP (already complete): puku-cli-fc__fin-saccr-rwa
+>>> SKIP (already complete): claude-code-fc__foodstuff-beta-activity
+>>> SKIP (already complete): opencode-v2-fc__foodstuff-beta-activity
+>>> SKIP (already complete): dsh-fc__foodstuff-beta-activity
+>>> SKIP (already complete): pi-fc__foodstuff-beta-activity
+>>> SKIP (already complete): puku-cli-fc__foodstuff-beta-activity
+>>> SKIP (already complete): claude-code-fc__freight-dispatch-shift
+>>> SKIP (already complete): opencode-v2-fc__freight-dispatch-shift
+>>> SKIP (already complete): dsh-fc__freight-dispatch-shift
+>>> SKIP (already complete): pi-fc__freight-dispatch-shift
+>>> SKIP (already complete): puku-cli-fc__freight-dispatch-shift
+>>> SKIP (already complete): claude-code-fc__glycan-ms2-elucidation
+>>> SKIP (already complete): opencode-v2-fc__glycan-ms2-elucidation
+>>> SKIP (already complete): dsh-fc__glycan-ms2-elucidation
+>>> SKIP (already complete): pi-fc__glycan-ms2-elucidation
+>>> SKIP (already complete): puku-cli-fc__glycan-ms2-elucidation
+>>> SKIP (already complete): claude-code-fc__heat-pump-warranty
+>>> SKIP (already complete): opencode-v2-fc__heat-pump-warranty
+>>> SKIP (already complete): dsh-fc__heat-pump-warranty
+>>> SKIP (already complete): pi-fc__heat-pump-warranty
+>>> SKIP (already complete): puku-cli-fc__heat-pump-warranty
+>>> SKIP (already complete): claude-code-fc__interleaved-vigenere
+>>> SKIP (already complete): opencode-v2-fc__interleaved-vigenere
+>>> SKIP (already complete): dsh-fc__interleaved-vigenere
+>>> SKIP (already complete): pi-fc__interleaved-vigenere
+>>> SKIP (already complete): puku-cli-fc__interleaved-vigenere
+>>> SKIP (already complete): claude-code-fc__kv-live-surgery
+>>> SKIP (already complete): opencode-v2-fc__kv-live-surgery
+>>> SKIP (already complete): dsh-fc__kv-live-surgery
+>>> SKIP (already complete): pi-fc__kv-live-surgery
+>>> SKIP (already complete): puku-cli-fc__kv-live-surgery
+>>> SKIP (already complete): claude-code-fc__mp-checkpoint-consolidation
+>>> SKIP (already complete): opencode-v2-fc__mp-checkpoint-consolidation
+>>> SKIP (already complete): dsh-fc__mp-checkpoint-consolidation
+>>> SKIP (already complete): pi-fc__mp-checkpoint-consolidation
+>>> SKIP (already complete): puku-cli-fc__mp-checkpoint-consolidation
+>>> SKIP (already complete): claude-code-fc__music-harmony
+>>> SKIP (already complete): opencode-v2-fc__music-harmony
+>>> SKIP (already complete): dsh-fc__music-harmony
+>>> SKIP (already complete): pi-fc__music-harmony
+>>> SKIP (already complete): puku-cli-fc__music-harmony
+>>> SKIP (already complete): claude-code-fc__mvcc-lsm-compaction
+>>> SKIP (already complete): opencode-v2-fc__mvcc-lsm-compaction
+>>> SKIP (already complete): dsh-fc__mvcc-lsm-compaction
+>>> SKIP (already complete): pi-fc__mvcc-lsm-compaction
+>>> SKIP (already complete): puku-cli-fc__mvcc-lsm-compaction
+>>> SKIP (already complete): claude-code-fc__ontology-kg-querying
+>>> SKIP (already complete): opencode-v2-fc__ontology-kg-querying
+>>> SKIP (already complete): dsh-fc__ontology-kg-querying
+>>> SKIP (already complete): pi-fc__ontology-kg-querying
+>>> SKIP (already complete): puku-cli-fc__ontology-kg-querying
+>>> SKIP (already complete): claude-code-fc__photonic-waveguide-routing
+>>> SKIP (already complete): opencode-v2-fc__photonic-waveguide-routing
+>>> SKIP (already complete): dsh-fc__photonic-waveguide-routing
+>>> SKIP (already complete): pi-fc__photonic-waveguide-routing
+>>> SKIP (already complete): puku-cli-fc__photonic-waveguide-routing
+>>> SKIP (already complete): claude-code-fc__production-planning
+>>> SKIP (already complete): opencode-v2-fc__production-planning
+>>> SKIP (already complete): dsh-fc__production-planning
+>>> SKIP (already complete): pi-fc__production-planning
+>>> SKIP (already complete): puku-cli-fc__production-planning
+>>> SKIP (already complete): claude-code-fc__react-lead-form
+>>> SKIP (already complete): opencode-v2-fc__react-lead-form
+>>> SKIP (already complete): dsh-fc__react-lead-form
+>>> SKIP (already complete): pi-fc__react-lead-form
+>>> SKIP (already complete): puku-cli-fc__react-lead-form
+>>> SKIP (already complete): claude-code-fc__retro-console-soc
+>>> SKIP (already complete): opencode-v2-fc__retro-console-soc
+>>> SKIP (already complete): dsh-fc__retro-console-soc
+>>> SKIP (already complete): pi-fc__retro-console-soc
+>>> SKIP (already complete): puku-cli-fc__retro-console-soc
+>>> SKIP (already complete): claude-code-fc__risk-scorer-replay
+>>> SKIP (already complete): opencode-v2-fc__risk-scorer-replay
+>>> SKIP (already complete): dsh-fc__risk-scorer-replay
+>>> SKIP (already complete): pi-fc__risk-scorer-replay
+>>> SKIP (already complete): puku-cli-fc__risk-scorer-replay
+>>> SKIP (already complete): claude-code-fc__rs-archive-clone
+>>> SKIP (already complete): opencode-v2-fc__rs-archive-clone
+>>> SKIP (already complete): dsh-fc__rs-archive-clone
+>>> SKIP (already complete): pi-fc__rs-archive-clone
+>>> SKIP (already complete): puku-cli-fc__rs-archive-clone
+>>> SKIP (already complete): claude-code-fc__session-window-debug
+>>> SKIP (already complete): opencode-v2-fc__session-window-debug
+>>> SKIP (already complete): dsh-fc__session-window-debug
+>>> SKIP (already complete): pi-fc__session-window-debug
+>>> SKIP (already complete): puku-cli-fc__session-window-debug
+>>> SKIP (already complete): claude-code-fc__shadow-relay
+>>> SKIP (already complete): opencode-v2-fc__shadow-relay
+
+########################################################
+### FULLCAP DS TASK: shadow-relay (dsh-fc pi-fc puku-cli-fc) conc=1 (2026-12-28T00:13:04Z)
+########################################################
+>>> DONE: dsh-fc__shadow-relay (rc=0)
+>>> DONE: pi-fc__shadow-relay (rc=0)
+>>> DONE: puku-cli-fc__shadow-relay (rc=0)
+=== TASK shadow-relay SUMMARY ===
+  claude-code-fc__shadow-relay: reward=0.0 errors=1 completed=1 exc=AgentTimeoutError
+  opencode-v2-fc__shadow-relay: reward=1.0 errors=0 completed=1 exc=None
+  dsh-fc__shadow-relay: reward=1.0 errors=0 completed=1 exc=None
+  pi-fc__shadow-relay: reward=1.0 errors=0 completed=1 exc=None
+  puku-cli-fc__shadow-relay: reward=1.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 23.826758, 'max_total_usd': 32.0, 'remaining_usd': 8.173242, 'inference_requests': 7853, 'count_tokens_requests': 12, 'error_requests': 4, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  5.2G  9.7G  35% /
+/dev/vdb         20G  8.0G   12G  41% /data
+=== WINDOW BOUNDARY REACHED (now=1798421604 >= stop=1798421282) at 2026-12-28T01:33:24Z ===

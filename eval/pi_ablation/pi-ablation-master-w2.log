@@ -1,0 +1,39 @@
+=== PI ABLATION START (2026-12-25T07:07:54Z) model_api=openai-completions max_output_tokens=32000 pi_version=1.11.0 STOP_BEFORE_EPOCH=1798188720 tasks=25 ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  43% /
+/dev/vdb         20G   18G  2.2G  89% /data
+>>> SKIP (already complete): pi-openai32k__sound-change-cascade
+>>> SKIP (already complete): pi-openai32k__risk-scorer-replay
+>>> SKIP (already complete): pi-openai32k__mp-checkpoint-consolidation
+
+>>> LAUNCH: pi-openai32k__rs-archive-clone (cpus=4 host=4 eff_agent_to=3600s outer_to=6000s 2026-12-25T07:07:54Z)
+>>> RESULT: pi-openai32k__rs-archive-clone rc=0 reward=0.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 1.117389, 'max_total_usd': 15.0, 'remaining_usd': 13.882611, 'total_requests': 437, 'error_requests': 2, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  43% /
+/dev/vdb         20G   18G  2.2G  89% /data
+>>> SKIP (already complete): pi-openai32k__batched-eval-parity
+>>> SKIP (already complete): pi-openai32k__photonic-waveguide-routing
+>>> SKIP (already complete): pi-openai32k__fin-saccr-rwa
+
+>>> LAUNCH: pi-openai32k__kv-live-surgery (cpus=2 host=4 eff_agent_to=3600s outer_to=5400s 2026-12-25T07:10:03Z)
+>>> RESULT: pi-openai32k__kv-live-surgery rc=0 reward=0.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 1.221219, 'max_total_usd': 15.0, 'remaining_usd': 13.778781, 'total_requests': 486, 'error_requests': 10, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  43% /
+/dev/vdb         20G   18G  2.2G  89% /data
+
+>>> LAUNCH: pi-openai32k__interleaved-vigenere (cpus=4 host=4 eff_agent_to=3600s outer_to=5700s 2026-12-25T07:21:43Z)
+>>> RESULT: pi-openai32k__interleaved-vigenere rc=0 reward=0.0 errors=1 completed=1 exc=AgentTimeoutError
+>>> PROXY: {'total_usd': 1.752937, 'max_total_usd': 15.0, 'remaining_usd': 13.247063, 'total_requests': 641, 'error_requests': 11, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  43% /
+/dev/vdb         20G   18G  2.2G  89% /data
+
+>>> LAUNCH: pi-openai32k__retro-console-soc (cpus=2 host=4 eff_agent_to=3600s outer_to=6000s 2026-12-25T08:23:12Z)
+>>> RESULT: pi-openai32k__retro-console-soc rc=0 reward=0.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 2.014273, 'max_total_usd': 15.0, 'remaining_usd': 12.985727, 'total_requests': 694, 'error_requests': 11, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  44% /
+/dev/vdb         20G   18G  2.2G  89% /data
+=== WINDOW BOUNDARY REACHED (now=1798188817 >= stop=1798188720) at 2026-12-25T08:53:37Z ===

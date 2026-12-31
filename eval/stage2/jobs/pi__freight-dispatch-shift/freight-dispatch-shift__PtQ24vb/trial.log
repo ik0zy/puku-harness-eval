@@ -1,0 +1,24 @@
+Skipping image OS validation for hb__59ab4121d9eb17b37d3f38ce0e528704: docker inspect returned 1
+Running command: apt-get update && apt-get install -y curl
+Command outputs captured
+Running command: set -euo pipefail; if ldd --version 2>&1 | grep -qi musl || [ -f /etc/alpine-release ]; then node --version && npm --version; else curl -fsSL https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.2/install.sh | env -u NODE_VERSION METHOD=script bash && export NVM_DIR="$HOME/.nvm" && . "$NVM_DIR/nvm.sh" && nvm install 22 && nvm alias default 22 && npm -v; fi && npm install -g --ignore-scripts @earendil-works/pi-coding-agent@latest && pi --version
+Command outputs captured
+Running command: mkdir -p /tmp/harbor-pi-agent && chmod 700 /tmp/harbor-pi-agent
+Command outputs captured
+Running command: owner="$(stat -c %u:%g /tmp/harbor-pi-agent)" && chown "$owner" /tmp/harbor-pi-agent/models.json && chmod 600 /tmp/harbor-pi-agent/models.json
+Command outputs captured
+Running command: pi_instruction_a8f697b1d5b34798b2f331674a8a32f3="$PI_INSTRUCTION_A8F697B1D5B34798B2F331674A8A32F3"; unset PI_INSTRUCTION_A8F697B1D5B34798B2F331674A8A32F3; . ~/.nvm/nvm.sh; mkdir -p /logs/agent/pi/sessions && { status=$(exec 3>&1; { printf "%s" "$pi_instruction_a8f697b1d5b34798b2f331674a8a32f3" | PI_CODING_AGENT_DIR=/tmp/harbor-pi-agent pi --print --mode json --session-dir /logs/agent/pi/sessions --provider harbor-endpoint --model deepseek-v4p1-flash-1214 --thinking max 3>&- 2>&1; echo "$?" >&3; } | node -e 'const fs = require("node:fs");
+const lines = require("node:readline").createInterface({
+    input: process.stdin, crlfDelay: Infinity,
+});
+lines.on("line", line => {
+    let type;
+    try { type = JSON.parse(line)?.type; } catch { /* plain-text diagnostic */ }
+    if (type !== "message_update" && type !== "tool_execution_update") {
+        fs.writeFileSync(1, line + "\n");
+    }
+});' 3>&- > /logs/agent/pi.txt) || status=$?; if [ "$status" != 0 ]; then tail -c 8192 /logs/agent/pi.txt >&2; exit "${status:-1}"; fi; }
+Command outputs captured
+Wrote Pi trajectory to /data/home/puku-eval/jobs/pi__freight-dispatch-shift/freight-dispatch-shift__PtQ24vb/agent/trajectory.json
+Collecting main service artifacts
+Skipping image OS validation for hb__8775057ce3eb9d6b4ef27ff7772259ad: docker inspect returned 1

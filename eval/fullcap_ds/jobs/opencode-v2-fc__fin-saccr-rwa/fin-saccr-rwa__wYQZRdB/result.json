@@ -1,0 +1,148 @@
+{
+    "schema_version": 1,
+    "id": "19889465-df4c-4281-83cd-dffc12f8a8f5",
+    "task_name": "terminal-bench/fin-saccr-rwa",
+    "trial_name": "fin-saccr-rwa__wYQZRdB",
+    "trial_uri": "file:///data/home/puku-eval/jobs_fullcap_ds/opencode-v2-fc__fin-saccr-rwa/fin-saccr-rwa__wYQZRdB",
+    "task_id": {
+        "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/fin-saccr-rwa"
+    },
+    "source": null,
+    "task_checksum": "fecdc930afd53798f170a9f385e0fc7dab0be381ffdcc7c25714676ab9812990",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/fin-saccr-rwa",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "fin-saccr-rwa__wYQZRdB",
+        "trials_dir": "/data/home/puku-eval/jobs_fullcap_ds/opencode-v2-fc__fin-saccr-rwa",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": 0.125,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "opencode_v2_fixed:OpenCodeV2Fixed",
+            "import_path": null,
+            "model_name": "anthropic/deepseek-v4p1-flash-1214",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "version": "2.6.7",
+                "disable_web_search": true,
+                "context_window": 1048576,
+                "max_output_tokens": 384000,
+                "require_signature": false,
+                "base_url": "http://172.17.0.1:18787/run/opencode-v2-fc__fin-saccr-rwa",
+                "reasoning_effort": "max"
+            },
+            "env": {
+                "ANTHROPIC_API_KEY": "dumm****oxy"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "d5f825bc-252e-4a4c-8d92-4d3091e50a4f",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "opencode-v2",
+        "version": "2.6.7",
+        "model_info": {
+            "name": "deepseek-v4p1-flash-1214",
+            "provider": "anthropic"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 12825241,
+        "n_cache_tokens": 12567922,
+        "n_output_tokens": 114126,
+        "cost_usd": 0.14477721600000004,
+        "model_usage": {
+            "anthropic/deepseek-v4p1-flash-1214": {
+                "n_input_tokens": 12825241,
+                "n_cache_tokens": 12567922,
+                "n_output_tokens": 114126,
+                "cost_usd": 0.14477721600000004
+            }
+        },
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 1.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-12-27T02:56:10.025369Z",
+    "finished_at": "2026-12-27T03:11:05.672990Z",
+    "environment_setup": {
+        "started_at": "2026-12-27T02:56:10.039172Z",
+        "finished_at": "2026-12-27T02:56:17.762970Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-27T02:56:17.763069Z",
+        "finished_at": "2026-12-27T02:56:53.454373Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-27T02:56:53.454730Z",
+        "finished_at": "2026-12-27T03:10:16.869116Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-27T03:10:29.622190Z",
+        "finished_at": "2026-12-27T03:11:05.672967Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

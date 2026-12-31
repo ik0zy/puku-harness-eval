@@ -1,0 +1,14 @@
+=== PI ABLATION START (2026-12-25T05:06:56Z) model_api=openai-completions max_output_tokens=32000 pi_version=1.11.0 STOP_BEFORE_EPOCH=0 tasks=1 ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  43% /
+/dev/vdb         20G   18G  2.4G  88% /data
+
+>>> LAUNCH: pi-openai32k__sound-change-cascade (cpus=2 host=4 eff_agent_to=3600s outer_to=5400s 2026-12-25T05:06:57Z)
+>>> RESULT: pi-openai32k__sound-change-cascade rc=0 reward=0.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 0.344403, 'max_total_usd': 15.0, 'remaining_usd': 14.655597, 'total_requests': 99, 'error_requests': 0, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  43% /
+/dev/vdb         20G   18G  2.4G  88% /data
+
+=== PI ABLATION COMPLETE (2026-12-25T05:41:56Z) ===
+{"total_usd": 0.344403, "max_total_usd": 15.0, "remaining_usd": 14.655597, "total_requests": 99, "error_requests": 0, "blocked_budget": 0, "by_tag": {"pi-openai32k__sound-change-cascade": {"requests": 98, "errors": 0, "cost_usd": 0.344388, "input_tokens": 6197350, "output_tokens": 387179, "cache_read_tokens": 5561376, "cache_write_tokens": 0, "elapsed_ms": 1995735.6}, "smoke__openai": {"requests": 1, "errors": 0, "cost_usd": 1.5e-05, "input_tokens": 41, "output_tokens": 15, "cache_read_tokens": 0, "cache_write_tokens": 0, "elapsed_ms": 473.9}}}

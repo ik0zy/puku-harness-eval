@@ -1,0 +1,141 @@
+{
+    "schema_version": 1,
+    "id": "d7592be2-db13-4b57-96a8-84ef3a3f9db7",
+    "task_name": "terminal-bench/foodstuff-beta-activity",
+    "trial_name": "foodstuff-beta-activity__SFqvr29",
+    "trial_uri": "file:///data/home/puku-eval/jobs_fullcap_ds/puku-cli-fc__foodstuff-beta-activity/foodstuff-beta-activity__SFqvr29",
+    "task_id": {
+        "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/foodstuff-beta-activity"
+    },
+    "source": null,
+    "task_checksum": "0dac68447e08b2a2199366943231e9f6dda9381edd6d725b6b731383717d1433",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/foodstuff-beta-activity",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "foodstuff-beta-activity__SFqvr29",
+        "trials_dir": "/data/home/puku-eval/jobs_fullcap_ds/puku-cli-fc__foodstuff-beta-activity",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": 0.125,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "puku_harbor_agent:PukuCliAgent",
+            "import_path": null,
+            "model_name": "anthropic/deepseek-v4p1-flash-1214",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "reasoning_effort": "max",
+                "disable_tool_use_summaries": true,
+                "max_output_tokens": 64000,
+                "context_window": "500k",
+                "disable_web_search": true,
+                "puku_tarball": "/data/home/puku-eval/puku-cli_1.8.71_linux_amd64.tar.gz",
+                "base_url": "http://172.17.0.1:18787/run/puku-cli-fc__foodstuff-beta-activity"
+            },
+            "env": {
+                "PUKU_AI_API_KEY": "dumm****oxy"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "41954884-6dcd-4cb9-9086-107eb6b3da5a",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "puku-cli",
+        "version": "1.8.71",
+        "model_info": {
+            "name": "deepseek-v4p1-flash-1214",
+            "provider": "anthropic"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 187323,
+        "n_cache_tokens": 1675076,
+        "n_output_tokens": 124803,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-12-27T04:32:24.456481Z",
+    "finished_at": "2026-12-27T04:42:38.605440Z",
+    "environment_setup": {
+        "started_at": "2026-12-27T04:32:24.467695Z",
+        "finished_at": "2026-12-27T04:32:25.822065Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-27T04:32:25.822131Z",
+        "finished_at": "2026-12-27T04:32:27.018218Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-27T04:32:27.018511Z",
+        "finished_at": "2026-12-27T04:42:06.206592Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-27T04:42:17.752755Z",
+        "finished_at": "2026-12-27T04:42:38.605418Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

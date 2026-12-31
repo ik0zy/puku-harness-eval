@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "id": "63898e7b-4744-4abd-a71f-9787c0d1d407",
+    "started_at": "2026-12-25T17:33:15.031932",
+    "updated_at": "2026-12-25T17:40:06.894287",
+    "finished_at": "2026-12-25T17:40:06.894287",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "pi__gpt-6-luna__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "bun-sourcemap-leak__hWvUyQb"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 788415,
+        "n_cache_tokens": 731997,
+        "n_output_tokens": 47464,
+        "cost_usd": null
+    }
+}

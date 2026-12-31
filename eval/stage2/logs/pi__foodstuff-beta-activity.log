@@ -1,0 +1,24 @@
+>>> LAUNCH: pi__foodstuff-beta-activity (17:08:58Z)
+  1/1 Mean: 0.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:08:12 0:00:00
+adhoc • pi • deepseek-v4p1-flash-1214
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 0.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 0.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 8m 12s
+Results written to 
+/data/home/puku-eval/jobs/pi__foodstuff-beta-activity/result.json
+Inspect results by running `harbor view /data/home/puku-eval/jobs`
+Share results by running `harbor upload 
+/data/home/puku-eval/jobs/pi__foodstuff-beta-activity`
+
+>>> EXIT 0: pi__foodstuff-beta-activity (17:17:14Z)

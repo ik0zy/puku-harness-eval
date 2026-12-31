@@ -1,0 +1,137 @@
+{
+    "schema_version": 1,
+    "id": "f7cbfbcf-0c65-44dc-b0b3-6858378b3d84",
+    "task_name": "terminal-bench/mvcc-lsm-compaction",
+    "trial_name": "mvcc-lsm-compaction__nbJ42AY",
+    "trial_uri": "file:///data/home/puku-eval/jobs/puku-cli__mvcc-lsm-compaction/mvcc-lsm-compaction__nbJ42AY",
+    "task_id": {
+        "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/mvcc-lsm-compaction"
+    },
+    "source": null,
+    "task_checksum": "b0da784fca527f85cbb50913bd8a7ade26d74bfe81c9a6c2c64e2a1dcf35365b",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/mvcc-lsm-compaction",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "mvcc-lsm-compaction__nbJ42AY",
+        "trials_dir": "/data/home/puku-eval/jobs/puku-cli__mvcc-lsm-compaction",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": 0.125,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "puku_harbor_agent:PukuCliAgent",
+            "import_path": null,
+            "model_name": "anthropic/deepseek-v4p1-flash-1214",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "reasoning_effort": "max",
+                "base_url": "http://172.17.0.1:18787/run/puku-cli__mvcc-lsm-compaction",
+                "puku_tarball": "/data/home/puku-eval/puku-cli_1.8.71_linux_amd64.tar.gz"
+            },
+            "env": {
+                "PUKU_AI_API_KEY": "dumm****oxy"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "329d6b35-eb28-4b31-8ab0-84a7461455ce",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "puku-cli",
+        "version": "1.8.71",
+        "model_info": {
+            "name": "deepseek-v4p1-flash-1214",
+            "provider": "anthropic"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 43809,
+        "n_cache_tokens": 176174,
+        "n_output_tokens": 6523,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 1.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-12-24T07:47:53.311073Z",
+    "finished_at": "2026-12-24T07:56:48.247621Z",
+    "environment_setup": {
+        "started_at": "2026-12-24T07:47:53.336124Z",
+        "finished_at": "2026-12-24T07:47:58.987974Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-24T07:47:58.988059Z",
+        "finished_at": "2026-12-24T07:48:07.721193Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-24T07:48:07.721509Z",
+        "finished_at": "2026-12-24T07:48:59.644650Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-24T07:49:12.156220Z",
+        "finished_at": "2026-12-24T07:56:48.247593Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

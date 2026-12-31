@@ -1,0 +1,143 @@
+{
+    "schema_version": 1,
+    "id": "0e8c6fa5-fcdb-49ef-8532-9d595285e28f",
+    "task_name": "terminal-bench/react-lead-form",
+    "trial_name": "react-lead-form__GucEkyr",
+    "trial_uri": "file:///data/home/puku-eval/jobs/opencode-v2__react-lead-form/react-lead-form__GucEkyr",
+    "task_id": {
+        "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/react-lead-form"
+    },
+    "source": null,
+    "task_checksum": "0e99e296cc9a46ef9cdf83ff0df132278328ea044fb21a2e6f19fbbc8e9ce520",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/react-lead-form",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "react-lead-form__GucEkyr",
+        "trials_dir": "/data/home/puku-eval/jobs/opencode-v2__react-lead-form",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": 0.125,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "opencode_v2_fixed:OpenCodeV2Fixed",
+            "import_path": null,
+            "model_name": "anthropic/deepseek-v4p1-flash-1214",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "base_url": "http://172.17.0.1:18787/run/opencode-v2__react-lead-form/v1",
+                "reasoning_effort": "max"
+            },
+            "env": {
+                "ANTHROPIC_API_KEY": "dumm****oxy"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "93c3fb76-c940-4285-8aae-57ddc2e39966",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "opencode-v2",
+        "version": "2.6.7",
+        "model_info": {
+            "name": "deepseek-v4p1-flash-1214",
+            "provider": "anthropic"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 1493843,
+        "n_cache_tokens": 1391990,
+        "n_output_tokens": 91331,
+        "cost_usd": 0.07425252,
+        "model_usage": {
+            "anthropic/deepseek-v4p1-flash-1214": {
+                "n_input_tokens": 1493843,
+                "n_cache_tokens": 1391990,
+                "n_output_tokens": 91331,
+                "cost_usd": 0.07425252
+            }
+        },
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 1.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-12-24T05:18:22.867472Z",
+    "finished_at": "2026-12-24T05:29:23.986526Z",
+    "environment_setup": {
+        "started_at": "2026-12-24T05:18:22.886237Z",
+        "finished_at": "2026-12-24T05:18:28.704610Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-24T05:18:28.704696Z",
+        "finished_at": "2026-12-24T05:18:47.499032Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-24T05:18:47.499434Z",
+        "finished_at": "2026-12-24T05:27:04.855383Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-24T05:27:16.370535Z",
+        "finished_at": "2026-12-24T05:29:23.986503Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

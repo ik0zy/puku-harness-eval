@@ -1,0 +1,32 @@
+>>> LAUNCH: puku-cli-vanilla__rs-archive-clone (cpus=4 eff_agent_to=3600s outer_to=6000s 2026-12-28T06:24:12Z)
+  1/1 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1:01:49 0:00:00
+adhoc • puku-cli • deepseek-v4p1-flash-1214
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          1 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     1 │
+└────────┴───────┘
+
+┏━━━━━━━━━━━━━━━━━━━┳━━━━━━━┓
+┃ Exception         ┃ Count ┃
+┡━━━━━━━━━━━━━━━━━━━╇━━━━━━━┩
+│ AgentTimeoutError │     1 │
+└───────────────────┴───────┘
+
+Job Info
+Total runtime: 1h 1m 50s
+Results written to 
+/data/home/puku-eval/jobs_puku_vanilla_ds/puku-cli-vanilla__rs-archive-clone/res
+ult.json
+Inspect results by running `harbor view 
+/data/home/puku-eval/jobs_puku_vanilla_ds`
+Share results by running `harbor upload 
+/data/home/puku-eval/jobs_puku_vanilla_ds/puku-cli-vanilla__rs-archive-clone`
+
+>>> EXIT 0: puku-cli-vanilla__rs-archive-clone (2026-12-28T07:26:07Z)

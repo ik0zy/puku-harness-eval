@@ -1,0 +1,25 @@
+>>> LAUNCH: puku-cli-fc__foodstuff-beta-activity (cpus=2 eff_agent_to=3600s outer_to=5400s 2026-12-27T04:32:22Z)
+  1/1 Mean: 0.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:10:14 0:00:00
+adhoc • puku-cli • deepseek-v4p1-flash-1214
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 0.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 0.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 10m 14s
+Results written to 
+/data/home/puku-eval/jobs_fullcap_ds/puku-cli-fc__foodstuff-beta-activity/result
+.json
+Inspect results by running `harbor view /data/home/puku-eval/jobs_fullcap_ds`
+Share results by running `harbor upload 
+/data/home/puku-eval/jobs_fullcap_ds/puku-cli-fc__foodstuff-beta-activity`
+
+>>> EXIT 0: puku-cli-fc__foodstuff-beta-activity (2026-12-27T04:42:39Z)

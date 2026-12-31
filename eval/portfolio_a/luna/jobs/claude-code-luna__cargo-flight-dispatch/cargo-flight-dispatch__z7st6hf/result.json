@@ -1,0 +1,148 @@
+{
+    "schema_version": 1,
+    "id": "7a928d3c-6e22-4bbb-a0c6-0258ab6e6019",
+    "task_name": "terminal-bench/cargo-flight-dispatch",
+    "trial_name": "cargo-flight-dispatch__z7st6hf",
+    "trial_uri": "file:///data/home/puku-eval/jobs_portfolio_a_luna/claude-code-luna__cargo-flight-dispatch/cargo-flight-dispatch__z7st6hf",
+    "task_id": {
+        "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/cargo-flight-dispatch"
+    },
+    "source": null,
+    "task_checksum": "4e2d153ded54d1488bfef42b05574e3e2b813a40e04ff3e7bc561385e305ae8e",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/cargo-flight-dispatch",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "cargo-flight-dispatch__z7st6hf",
+        "trials_dir": "/data/home/puku-eval/jobs_portfolio_a_luna/claude-code-luna__cargo-flight-dispatch",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": 0.125,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "claude-code",
+            "import_path": null,
+            "model_name": "anthropic/gpt-6-luna",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "version": "2.1.358",
+                "disable_web_search": true,
+                "base_url": "http://172.17.0.1:18788/run/claude-code-luna__cargo-flight-dispatch",
+                "reasoning_effort": "max"
+            },
+            "env": {
+                "ANTHROPIC_API_KEY": "dumm****oxy",
+                "CLAUDE_CODE_DISABLE_UNKNOWN_MODEL_WINDOW_ENFORCEMENT": "1"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "ccb35ae0-5d0c-4720-ab31-29d4063a1b07",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "claude-code",
+        "version": "2.1.358",
+        "model_info": {
+            "name": "gpt-6-luna",
+            "provider": "anthropic"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 1068734,
+        "n_cache_tokens": 904657,
+        "n_output_tokens": 119859,
+        "cost_usd": null,
+        "model_usage": {
+            "gpt-6-luna": {
+                "n_input_tokens": 1068734,
+                "n_cache_tokens": 904657,
+                "n_output_tokens": 119859,
+                "cost_usd": null
+            }
+        },
+        "rollout_details": null,
+        "metadata": {
+            "cost_source": "unknown"
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-12-25T17:40:11.696314Z",
+    "finished_at": "2026-12-25T17:52:36.601682Z",
+    "environment_setup": {
+        "started_at": "2026-12-25T17:40:11.708826Z",
+        "finished_at": "2026-12-25T17:40:18.299815Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-25T17:40:18.299883Z",
+        "finished_at": "2026-12-25T17:41:10.790223Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-25T17:41:10.790578Z",
+        "finished_at": "2026-12-25T17:51:58.866320Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-25T17:52:11.453578Z",
+        "finished_at": "2026-12-25T17:52:36.601661Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

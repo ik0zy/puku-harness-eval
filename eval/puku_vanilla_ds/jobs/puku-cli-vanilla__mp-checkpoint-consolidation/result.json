@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "id": "c9f58337-0205-4300-85af-1199a29916f7",
+    "started_at": "2026-12-28T09:43:36.994879",
+    "updated_at": "2026-12-28T09:53:36.845631",
+    "finished_at": "2026-12-28T09:53:36.845631",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "puku-cli__deepseek-v4p1-flash-1214__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 1.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "1.0": [
+                            "mp-checkpoint-consolidation__UZvE3Bq"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 126231,
+        "n_cache_tokens": 1776690,
+        "n_output_tokens": 65091,
+        "cost_usd": null
+    }
+}

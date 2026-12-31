@@ -1,0 +1,81 @@
+{
+  "name": "@puku-ai/sdk",
+  "version": "4.0.7",
+  "description": "PukuAI client SDK",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json",
+    "./vendor/*": {
+      "types": "./dist/vendor/*.d.ts",
+      "import": "./dist/vendor/*.js",
+      "require": "./dist/vendor/*.cjs",
+      "default": "./dist/vendor/*.js"
+    },
+    "./*": {
+      "types": "./dist/vendor/*.d.ts",
+      "import": "./dist/vendor/*.js",
+      "require": "./dist/vendor/*.cjs",
+      "default": "./dist/vendor/*.js"
+    }
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "private": false,
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/puku-ai/puku-ai-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/puku-ai/puku-ai-sdk/issues"
+  },
+  "homepage": "https://github.com/puku-ai/puku-ai-sdk#readme",
+  "dependencies": {
+    "json-schema-to-ts": "^3.1.1",
+    "standardwebhooks": "^1.0.0"
+  },
+  "peerDependencies": {
+    "zod": "^3.25.0 || ^4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "zod": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "build": "bun run scripts/build.ts",
+    "smoke": "node scripts/smoke-offline.mjs",
+    "smoke:brand": "node scripts/smoke-puku-brand.mjs",
+    "smoke:live": "bun run build && node --experimental-vm-modules scripts/smoke.mjs",
+    "integration": "bun run build && node scripts/integration.mjs",
+    "parity": "node tests/parity/run-all.mjs",
+    "test": "jest --config jest.config.cjs",
+    "type-check": "tsc --noEmit",
+    "prepack": "bun run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "bun-types": "^1.1.0",
+    "typescript": "^5.6.0",
+    "zod": "^4.0.0"
+  }
+}

@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "id": "ab356450-0f23-4fac-b542-300e2b931daf",
+    "started_at": "2026-12-25T17:40:11.612174",
+    "updated_at": "2026-12-25T17:47:37.875262",
+    "finished_at": "2026-12-25T17:47:37.875262",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "opencode-v2__gpt-6-luna__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "cargo-flight-dispatch__djqH3tP"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 1220304,
+        "n_cache_tokens": 1220238,
+        "n_output_tokens": 15560,
+        "cost_usd": 0.053264229999999996
+    }
+}

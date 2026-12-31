@@ -1,0 +1,26 @@
+=== PUKU VANILLA DS START PROXY=172.17.0.1:18787 CONC=1 MULT=0.125 TASKS=25 (2026-12-28T04:18:57Z) ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  5.2G  9.7G  35% /
+/dev/vdb         20G  8.1G   12G  42% /data
+{"ok": true, "target_model": "deepseek-v4p1-flash-1214", "total_usd": 0.0, "max_total_usd": 8.66}
+
+########################################################
+### PUKU VANILLA DS TASK: freight-dispatch-shift (2026-12-28T04:18:57Z)
+########################################################
+>>> DONE: puku-cli-vanilla__freight-dispatch-shift (rc=0)
+  puku-cli-vanilla__freight-dispatch-shift: reward=0.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 0.173166, 'max_total_usd': 8.66, 'remaining_usd': 8.486834, 'inference_requests': 125, 'count_tokens_requests': 14, 'error_requests': 0, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  5.2G  9.7G  35% /
+/dev/vdb         20G  8.1G   12G  42% /data
+
+########################################################
+### PUKU VANILLA DS TASK: photonic-waveguide-routing (2026-12-28T04:33:29Z)
+########################################################
+>>> DONE: puku-cli-vanilla__photonic-waveguide-routing (rc=0)
+  puku-cli-vanilla__photonic-waveguide-routing: reward=1.0 errors=1 completed=1 exc=AgentTimeoutError
+>>> PROXY: {'total_usd': 0.645923, 'max_total_usd': 8.66, 'remaining_usd': 8.014077, 'inference_requests': 295, 'count_tokens_requests': 15, 'error_requests': 0, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  5.2G  9.7G  35% /
+/dev/vdb         20G  8.1G   12G  42% /data
+=== WINDOW BOUNDARY REACHED (now=1798436135 >= stop=1798436037) at 2026-12-28T05:35:35Z ===

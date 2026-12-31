@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "id": "e5c585a6-3333-4083-9271-b4aee4b46f24",
+    "started_at": "2026-12-25T18:19:08.794925",
+    "updated_at": "2026-12-25T18:28:52.121590",
+    "finished_at": "2026-12-25T18:28:52.121590",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "pi__gpt-6-luna__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "foodstuff-beta-activity__JWZEFJx"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 2182537,
+        "n_cache_tokens": 2034141,
+        "n_output_tokens": 73170,
+        "cost_usd": null
+    }
+}

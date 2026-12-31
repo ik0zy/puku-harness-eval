@@ -1,0 +1,31 @@
+>>> LAUNCH: puku-cli-fc__sound-change-cascade (cpus=2 eff_agent_to=3600s outer_to=5400s 2026-12-28T02:30:31Z)
+  1/1 Mean: 0.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1:00:53 0:00:00
+adhoc • puku-cli • deepseek-v4p1-flash-1214
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          1 │ 0.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 0.0    │     1 │
+└────────┴───────┘
+
+┏━━━━━━━━━━━━━━━━━━━┳━━━━━━━┓
+┃ Exception         ┃ Count ┃
+┡━━━━━━━━━━━━━━━━━━━╇━━━━━━━┩
+│ AgentTimeoutError │     1 │
+└───────────────────┴───────┘
+
+Job Info
+Total runtime: 1h 0m 53s
+Results written to 
+/data/home/puku-eval/jobs_fullcap_ds/puku-cli-fc__sound-change-cascade/result.js
+on
+Inspect results by running `harbor view /data/home/puku-eval/jobs_fullcap_ds`
+Share results by running `harbor upload 
+/data/home/puku-eval/jobs_fullcap_ds/puku-cli-fc__sound-change-cascade`
+
+>>> EXIT 0: puku-cli-fc__sound-change-cascade (2026-12-28T03:31:30Z)

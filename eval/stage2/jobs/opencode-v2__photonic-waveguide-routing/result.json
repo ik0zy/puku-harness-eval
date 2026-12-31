@@ -1,0 +1,44 @@
+{
+    "schema_version": 1,
+    "id": "1574d24f-059c-4756-b98d-37fe432ef14d",
+    "started_at": "2026-12-24T04:14:07.208311",
+    "updated_at": "2026-12-24T04:42:11.972731",
+    "finished_at": "2026-12-24T04:42:11.972731",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 1,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "opencode-v2__deepseek-v4p1-flash-1214__adhoc": {
+                "n_trials": 1,
+                "n_errors": 1,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "photonic-waveguide-routing__XgR3mpg"
+                        ]
+                    }
+                },
+                "exception_stats": {
+                    "NonZeroAgentExitCodeError": [
+                        "photonic-waveguide-routing__XgR3mpg"
+                    ]
+                }
+            }
+        },
+        "n_input_tokens": 1094868,
+        "n_cache_tokens": 818322,
+        "n_output_tokens": 273222,
+        "cost_usd": 0.20787006599999996
+    }
+}

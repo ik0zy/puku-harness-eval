@@ -1,0 +1,27 @@
+>>> LAUNCH: opencode-v2-luna__foodstuff-beta-activity (cpus=2 eff_agent_to=3600s outer_to=5400s 2026-12-25T18:19:05Z)
+  1/1 Mean: 0.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:06:08 0:00:00
+adhoc • opencode-v2 • gpt-6-luna
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 0.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 0.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 6m 8s
+Results written to 
+/data/home/puku-eval/jobs_portfolio_a_luna/opencode-v2-luna__foodstuff-beta-acti
+vity/result.json
+Inspect results by running `harbor view 
+/data/home/puku-eval/jobs_portfolio_a_luna`
+Share results by running `harbor upload 
+/data/home/puku-eval/jobs_portfolio_a_luna/opencode-v2-luna__foodstuff-beta-acti
+vity`
+
+>>> EXIT 0: opencode-v2-luna__foodstuff-beta-activity (2026-12-25T18:25:18Z)

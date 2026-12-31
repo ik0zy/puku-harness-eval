@@ -1,0 +1,24 @@
+>>> LAUNCH: pi-openai32k__fin-saccr-rwa (06:42:33Z)
+  1/1 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:22:46 0:00:00
+adhoc • pi • deepseek-v4p1-flash-1214
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 22m 46s
+Results written to 
+/data/home/puku-eval/jobs_pi_ablation/pi-openai32k__fin-saccr-rwa/result.json
+Inspect results by running `harbor view /data/home/puku-eval/jobs_pi_ablation`
+Share results by running `harbor upload 
+/data/home/puku-eval/jobs_pi_ablation/pi-openai32k__fin-saccr-rwa`
+
+>>> EXIT 0: pi-openai32k__fin-saccr-rwa (07:05:29Z)

@@ -1,0 +1,145 @@
+{
+    "schema_version": 1,
+    "id": "7c9e82ee-9d14-4cc6-bb1b-9107536f43e7",
+    "task_name": "terminal-bench/embedding-drift-monitor",
+    "trial_name": "embedding-drift-monitor__QJutHM3",
+    "trial_uri": "file:///data/home/puku-eval/jobs_portfolio_a_luna/opencode-v2-luna__embedding-drift-monitor/embedding-drift-monitor__QJutHM3",
+    "task_id": {
+        "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/embedding-drift-monitor"
+    },
+    "source": null,
+    "task_checksum": "60642180ad999c06dec2d50c0396920684b91dc6ac36038da54c368639644ef2",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/embedding-drift-monitor",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "embedding-drift-monitor__QJutHM3",
+        "trials_dir": "/data/home/puku-eval/jobs_portfolio_a_luna/opencode-v2-luna__embedding-drift-monitor",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": 0.125,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "opencode_v2_fixed:OpenCodeV2Fixed",
+            "import_path": null,
+            "model_name": "openai/gpt-6-luna",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "version": "2.6.7",
+                "disable_web_search": true,
+                "base_url": "http://172.17.0.1:18788/run/opencode-v2-luna__embedding-drift-monitor/v1",
+                "reasoning_effort": "max"
+            },
+            "env": {
+                "OPENAI_API_KEY": "dumm****oxy"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "629b0cbe-da69-4f2d-be13-ba5c055418bc",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "opencode-v2",
+        "version": "2.6.7",
+        "model_info": {
+            "name": "gpt-6-luna",
+            "provider": "openai"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 623289,
+        "n_cache_tokens": 623232,
+        "n_output_tokens": 12202,
+        "cost_usd": 0.03734277,
+        "model_usage": {
+            "openai/gpt-6-luna": {
+                "n_input_tokens": 623289,
+                "n_cache_tokens": 623232,
+                "n_output_tokens": 12202,
+                "cost_usd": 0.03734277
+            }
+        },
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-12-25T17:52:41.213463Z",
+    "finished_at": "2026-12-25T18:01:56.570894Z",
+    "environment_setup": {
+        "started_at": "2026-12-25T17:52:41.239019Z",
+        "finished_at": "2026-12-25T17:53:05.528157Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-25T17:53:05.528230Z",
+        "finished_at": "2026-12-25T17:53:22.707437Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-25T17:53:22.707920Z",
+        "finished_at": "2026-12-25T18:00:19.393156Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-25T18:00:30.677875Z",
+        "finished_at": "2026-12-25T18:01:56.570873Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

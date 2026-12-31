@@ -1,0 +1,26 @@
+>>> LAUNCH: pi-luna__cargo-flight-dispatch (cpus=2 eff_agent_to=3600s outer_to=5400s 2026-12-25T17:40:09Z)
+  1/1 Mean: 0.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:08:20 0:00:00
+adhoc • pi • gpt-6-luna
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 0.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 0.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 8m 20s
+Results written to 
+/data/home/puku-eval/jobs_portfolio_a_luna/pi-luna__cargo-flight-dispatch/result
+.json
+Inspect results by running `harbor view 
+/data/home/puku-eval/jobs_portfolio_a_luna`
+Share results by running `harbor upload 
+/data/home/puku-eval/jobs_portfolio_a_luna/pi-luna__cargo-flight-dispatch`
+
+>>> EXIT 0: pi-luna__cargo-flight-dispatch (2026-12-25T17:48:33Z)

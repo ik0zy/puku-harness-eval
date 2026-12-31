@@ -1,0 +1,44 @@
+=== PI ABLATION START (2026-12-25T08:57:48Z) model_api=openai-completions max_output_tokens=32000 pi_version=1.11.0 STOP_BEFORE_EPOCH=1798194145 tasks=25 ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  44% /
+/dev/vdb         20G   18G  2.2G  89% /data
+>>> SKIP (already complete): pi-openai32k__sound-change-cascade
+>>> SKIP (already complete): pi-openai32k__risk-scorer-replay
+>>> SKIP (already complete): pi-openai32k__mp-checkpoint-consolidation
+>>> SKIP (already complete): pi-openai32k__rs-archive-clone
+>>> SKIP (already complete): pi-openai32k__batched-eval-parity
+>>> SKIP (already complete): pi-openai32k__photonic-waveguide-routing
+>>> SKIP (already complete): pi-openai32k__fin-saccr-rwa
+>>> SKIP (already complete): pi-openai32k__kv-live-surgery
+>>> SKIP (already complete): pi-openai32k__interleaved-vigenere
+>>> SKIP (already complete): pi-openai32k__retro-console-soc
+
+>>> LAUNCH: pi-openai32k__freight-dispatch-shift (cpus=2 host=4 eff_agent_to=3600s outer_to=5400s 2026-12-25T08:57:49Z)
+>>> RESULT: pi-openai32k__freight-dispatch-shift rc=0 reward=0.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 2.036094, 'max_total_usd': 15.0, 'remaining_usd': 12.963906, 'total_requests': 700, 'error_requests': 11, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  44% /
+/dev/vdb         20G   18G  2.2G  89% /data
+
+>>> LAUNCH: pi-openai32k__heat-pump-warranty (cpus=2 host=4 eff_agent_to=3600s outer_to=5400s 2026-12-25T09:03:00Z)
+>>> RESULT: pi-openai32k__heat-pump-warranty rc=0 reward=0.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 2.094959, 'max_total_usd': 15.0, 'remaining_usd': 12.905041, 'total_requests': 725, 'error_requests': 11, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  44% /
+/dev/vdb         20G   18G  2.2G  89% /data
+>>> CPU CLAMP: shadow-relay requests cpus=8 > host=4 -> --override-cpus 4
+
+>>> LAUNCH: pi-openai32k__shadow-relay (cpus=8 host=4 eff_agent_to=3600s outer_to=5400s 2026-12-25T09:10:59Z)
+>>> RESULT: pi-openai32k__shadow-relay rc=0 reward=0.0 errors=1 completed=1 exc=AgentTimeoutError
+>>> PROXY: {'total_usd': 2.44992, 'max_total_usd': 15.0, 'remaining_usd': 12.55008, 'total_requests': 882, 'error_requests': 12, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  44% /
+/dev/vdb         20G   18G  2.2G  90% /data
+
+>>> LAUNCH: pi-openai32k__production-planning (cpus=2 host=4 eff_agent_to=3600s outer_to=5400s 2026-12-25T10:12:39Z)
+>>> RESULT: pi-openai32k__production-planning rc=0 reward=1.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 2.565909, 'max_total_usd': 15.0, 'remaining_usd': 12.434091, 'total_requests': 916, 'error_requests': 12, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  44% /
+/dev/vdb         20G   18G  2.2G  90% /data
+=== WINDOW BOUNDARY REACHED (now=1798194221 >= stop=1798194145) at 2026-12-25T10:23:41Z ===

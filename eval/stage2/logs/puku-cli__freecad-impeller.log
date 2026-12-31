@@ -1,0 +1,1021 @@
+>>> LAUNCH: puku-cli__freecad-impeller (20:14:29Z)
+Failed to download logs to /data/home/puku-eval/jobs/puku-cli__freecad-impeller/freecad-impeller__VxSbqTa/agent: Could not resolve container for compose service 'main' in project 'freecad-impeller__vxsbqta__env'.
+Traceback (most recent call last):
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 621, in run
+    await self._prepare()
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 664, in _prepare
+    await self._setup_agent_environment()
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 1954, in _setup_agent_environment
+    await self._start_agent_environment()
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 1960, in _start_agent_environment
+    await asyncio.wait_for(
+    ...<4 lines>...
+    )
+  File "/usr/lib/python3.13/asyncio/tasks.py", line 507, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker.py", line 1198, in start
+    await self._run_docker_compose_command(["build"])
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker.py", line 898, in _run_docker_compose_command
+    raise RuntimeError(
+    ...<5 lines>...
+    )
+RuntimeError: Docker compose command failed for environment freecad-impeller. Command: docker compose --project-name freecad-impeller__vxsbqta__env --project-directory /data/home/puku-eval/terminal-bench-4.1/tasks/freecad-impeller/environment -f /data/tmp/tmp367714x4/freecad-impeller__VxSbqTa__env-docker-compose-resources.json -f /data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f /data/tmp/tmpodom07r6/docker-compose-environment.json -f /data/tmp/tmpl4ka2k0u/docker-compose-mounts.json build. Return code: 1. Stdout:  Image freecad-impeller__vxsbqta__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 638B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 1.12kB done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/mambaorg/micromamba:1.5@sha256:e3797091302382ea841498bc93a7b0a50f7c1448333d5e946d2d1608d0c5f43d
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/6] FROM docker.io/mambaorg/micromamba:1.5@sha256:e3797091302382ea841498bc93a7b0a50f7c1448333d5e946d2d1608d0c5f43d
+#5 resolve docker.io/mambaorg/micromamba:1.5@sha256:e3797091302382ea841498bc93a7b0a50f7c1448333d5e946d2d1608d0c5f43d done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 62.69kB done
+#6 DONE 0.0s
+
+#7 [2/6] COPY conda-*.lock /tmp/
+#7 CACHED
+
+#8 [3/6] RUN case "$(uname -m)" in       x86_64) lock=/tmp/conda-linux-64.lock ;;       aarch64) lock=/tmp/conda-linux-aarch64.lock ;;       *) exit 1 ;;     esac  && micromamba install -y -n base -f "$lock"  && micromamba clean --all --yes  && rm /tmp/conda-*.lock
+#8 0.236 Transaction
+#8 0.236 
+#8 0.236   Prefix: /opt/conda
+#8 0.236 
+#8 0.236   Updating specs:
+#8 0.236 
+#8 0.236    - conda-forge/noarch::python_abi==3.11=9_cp311[md5=18e91a03be08122180f208723e42a52e]
+#8 0.236    - conda-forge/noarch::tzdata==2026c=h151e31d_0[md5=fcb489df604d100968b737f2cb6076c6]
+#8 0.236    - conda-forge/noarch::ca-certificates==2026.7.22=hbd8a1cb_0[md5=0f51e2391ade309db462a55611263e9c]
+#8 0.236    - conda-forge/noarch::font-ttf-dejavu-sans-mono==2.37=hab24e00_0[md5=0c96522c6bdaed4b1566d11387caaf45]
+#8 0.236    - conda-forge/noarch::font-ttf-inconsolata==3.000=h77eed37_0[md5=34893075a5c9e55cdafac56607368fc6]
+#8 0.236    - conda-forge/noarch::font-ttf-source-code-pro==2.038=h77eed37_0[md5=4d59c254e01d9cde7957100457e2d5fb]
+#8 0.236    - conda-forge/noarch::font-ttf-ubuntu==0.83=h77eed37_3[md5=49023d73832ef61042f6a237cb2687e7]
+#8 0.236    - conda-forge/noarch::fonts-conda-forge==1=hc364b38_1[md5=a7970cd949a077b7cb9696379d338681]
+#8 0.236    - conda-forge/noarch::fonts-conda-ecosystem==1=0[md5=fee5683a3f04bd15cbd8318b096a27ab]
+#8 0.236    - conda-forge/linux-64::libzlib==1.3.2=h25fd6f3_3[md5=0de0122d9570a8ab637c6b73db268389]
+#8 0.236    - conda-forge/linux-64::libgomp==16.2.0=he0feb66_6[md5=266eca65f6becf3a46fa238ed82eada5]
+#8 0.236    - conda-forge/linux-64::nlohmann_json==3.12.0=h54a6638_2[md5=fe93be7dd9209e6ae673962e3031ff51]
+#8 0.236    - conda-forge/linux-64::utfcpp==4.09=ha770c72_0[md5=99884244028fe76046e3914f90d4ad05]
+#8 0.236    - conda-forge/linux-64::eigen-abi==3.4.0.100=h3bcb7cf_2[md5=aca8e2d59adae20b4715ab372b8d9b9f]
+#8 0.236    - conda-forge/linux-64::xorg-util-macros==1.20.2=ha770c72_2[md5=ba0568f1707be84a5d0be61a50d0590c]
+#8 0.236    - conda-forge/linux-64::libglvnd==1.7.0=ha4b6fd6_5[md5=cfcf11edcfd4acf0094771a9c3b8587f]
+#8 0.236    - conda-forge/linux-64::zstd==1.5.7=hb78ec9c_7[md5=aa459086047c0e5e27023ab19f8cb86a]
+#8 0.236    - conda-forge/linux-64::zlib==1.3.2=h25fd6f3_3[md5=6acb86426229f96f93e5468d1df3a5e8]
+#8 0.236    - conda-forge/linux-64::_openmp_mutex==4.5=20_gnu[md5=a9f577daf3de00bca7c3c76c0ecbd1de]
+#8 0.236    - conda-forge/linux-64::libopengl==1.7.0=ha4b6fd6_5[md5=d207a2e9bae9da476bc0a603215d5167]
+#8 0.236    - conda-forge/linux-64::ld_impl_linux-64==2.46.1=default_hbd61a6d_102[md5=449500f2c089da11c40f5c21312e3e07]
+#8 0.236    - conda-forge/linux-64::libgcc==16.2.0=ha9f2e26_6[md5=93be17b7bcbaeb2d6c1a0ab8f845be29]
+#8 0.236    - conda-forge/linux-64::yaml==0.2.5=hebe6cf0_3[md5=e741576fb8f89821ac7c1c537322a33d]
+#8 0.236    - conda-forge/linux-64::xorg-libxdmcp==1.1.5=h7cc23a3_2[md5=eabfc45786244de252090cf8d55128a8]
+#8 0.236    - conda-forge/linux-64::xorg-libxau==1.0.12=h7cc23a3_2[md5=da33efee1a93603d92e06d4a2b68def6]
+#8 0.236    - conda-forge/linux-64::xorg-libice==1.1.2=h280c20c_0[md5=85c9442aec283b4e464fa9ecc484a2f3]
+#8 0.236    - conda-forge/linux-64::libpciaccess==0.19=hb03c661_1[md5=35fa2b34bbced424e6976d30f5fde576]
+#8 0.236    - conda-forge/linux-64::x264==1!164.3095=h7cc23a3_3[md5=45246ea280bd334e4413ec0125ce6797]
+#8 0.236    - conda-forge/linux-64::xorg-compositeproto==0.4.2=hb9d3cd8_1002[md5=317d35860cab6c16d91a81f67303023d]
+#8 0.236    - conda-forge/linux-64::xorg-kbproto==1.0.7=hb9d3cd8_1003[md5=e87bfacb110d85e1eb6099c9ed8e7236]
+#8 0.236    - conda-forge/linux-64::xorg-recordproto==1.14.2=hb9d3cd8_1003[md5=1d600d113f3e22a7eddd7e7d574be3fa]
+#8 0.236    - conda-forge/linux-64::xorg-inputproto==2.3.2=hb9d3cd8_1003[md5=32623b33f2047dbc9ae2f2e8fd3880e9]
+#8 0.236    - conda-forge/linux-64::libtasn1==4.21.0=hb03c661_1[md5=e9268f0d59cc7559d0e910b402cd437a]
+#8 0.236    - conda-forge/linux-64::libffi==3.4.6=h2dba641_1[md5=ede4673863426c0883c0063d853bbd85]
+#8 0.236    - conda-forge/linux-64::xorg-xproto==7.0.31=hb9d3cd8_1008[md5=a63f5b66876bb1ec734ab4bdc4d11e86]
+#8 0.236    - conda-forge/linux-64::xorg-damageproto==1.2.1=hb9d3cd8_1003[md5=5135d24c55235da88c2fe48a8662927a]
+#8 0.236    - conda-forge/linux-64::xorg-xextproto==7.3.0=hb9d3cd8_1004[md5=bc4cd53a083b6720d61a1519a1900878]
+#8 0.236    - conda-forge/linux-64::xorg-renderproto==0.11.1=hb9d3cd8_1003[md5=bf90782559bce8447609933a7d45995a]
+#8 0.236    - conda-forge/linux-64::xorg-randrproto==1.5.0=hb9d3cd8_1002[md5=b9485267c7eb6b8601b378e06a9e44d3]
+#8 0.236    - conda-forge/linux-64::libcap==2.78=h084b8d7_1[md5=5db514adf5f843126ff846d1510f22a4]
+#8 0.236    - conda-forge/linux-64::giflib==6.1.3=hebe6cf0_2[md5=07bdd65afe03df3fb5dbcaa8257c64a3]
+#8 0.236    - conda-forge/linux-64::fribidi==1.0.17=h7cc23a3_0[md5=f9d5302bca196ee87e62f393f2626562]
+#8 0.236    - conda-forge/linux-64::xorg-xf86vidmodeproto==2.3.1=hb9d3cd8_1005[md5=1c08f67e3406550eef135e17263f8154]
+#8 0.236    - conda-forge/linux-64::tk==8.6.13=noxft_hd72426e_102[md5=a0116df4f4ed05c303811a837d5b39d8]
+#8 0.236    - conda-forge/linux-64::c-ares==1.34.8=hebe6cf0_2[md5=3ad2b403be8fc5612b9159e2ce621f69]
+#8 0.236    - conda-forge/linux-64::libev==4.33=h280c20c_3[md5=7bc31538d6e3fb349e897353969237ec]
+#8 0.236    - conda-forge/linux-64::libwebp-base==1.6.0=hd42ef1d_1[md5=9332b53d0ea93c5d39e33be03a0c611a]
+#8 0.236    - conda-forge/linux-64::libjpeg-turbo==3.2.0=hb03c661_1[md5=898d1c9793eaa52efc4727bd84d2e39a]
+#8 0.236    - conda-forge/linux-64::libdeflate==1.25=hd45a770_1[md5=40f9b31aa9cf007789867df0decd0492]
+#8 0.236    - conda-forge/linux-64::libpng==1.6.58=h922cc85_1[md5=fcf71c8d979148873f6f8ad4cfc73d86]
+#8 0.237    - conda-forge/linux-64::alsa-lib==1.2.16.1=h7cc23a3_1[md5=7094e0d8d14de0eff6d83f0d2f1f661e]
+#8 0.237    - conda-forge/linux-64::libopus==1.6.1=hebe6cf0_1[md5=8a1d977c3d77666406a40c0ab648ff52]
+#8 0.237    - conda-forge/linux-64::libogg==1.3.5=hd0c01bc_1[md5=68e52064ed3897463c0e958ab5c8f91b]
+#8 0.237    - conda-forge/linux-64::libiconv==1.18=h0cb94f2_3[md5=f92233bf33e24a25668bb2119e2c51f9]
+#8 0.237    - conda-forge/linux-64::keyutils==1.6.3=h7cc23a3_1[md5=ba55d1b89fd7775e67de8291029b4059]
+#8 0.237    - conda-forge/linux-64::pthread-stubs==0.4=h7cc23a3_1004[md5=bb66b610707b811e3c65181a6431e7a8]
+#8 0.237    - conda-forge/linux-64::libuv==1.52.1=h280c20c_1[md5=01c4ed87826af55996768af6dbc936b4]
+#8 0.237    - conda-forge/linux-64::openssl==3.6.4=h781a0a9_0[md5=16e3034a330cc625f2c685edec60cf4e]
+#8 0.237    - conda-forge/linux-64::ncurses==6.6=hdb14827_1[md5=ee6c0cd80a60961a1f48aa3e0b91f986]
+#8 0.237    - conda-forge/linux-64::libxcrypt==4.4.38=h280c20c_0[md5=f7a7ff5a6ab331e037abd34f379a631d]
+#8 0.237    - conda-forge/linux-64::libuuid==2.42.4=hcfc3c73_0[md5=54a948337e66706380ff24d6b5fde63f]
+#8 0.237    - conda-forge/linux-64::libsqlite==3.53.4=h0737f62_1[md5=17b328272d5caa0994678529be5b86ab]
+#8 0.237    - conda-forge/linux-64::liblzma==5.8.3=hb03c661_1[md5=1390b7c5ac0b1d8e447bc5efa6d3c8c2]
+#8 0.237    - conda-forge/linux-64::bzip2==1.0.8=hda65f42_10[md5=e675fabcf81499adc7edf58124fb1e01]
+#8 0.237    - conda-forge/linux-64::libgfortran5==16.2.0=h6b99dfc_6[md5=dff8d8bfa662c90d55dd0db5233c4e5b]
+#8 0.237    - conda-forge/linux-64::libnsl==2.0.1=hb9d3cd8_1[md5=d864d34357c3b65a4b731f78c0801dc4]
+#8 0.237    - conda-forge/linux-64::libstdcxx==16.2.0=h934c35e_6[md5=93375d892bd8e996e584c929c1223445]
+#8 0.237    - conda-forge/linux-64::libgcc-ng==16.2.0=h69a702a_6[md5=d3ea2d14e5740281891f104e1e269854]
+#8 0.237    - conda-forge/linux-64::libdrm==2.4.129=h7cc23a3_0[md5=64cc91512b6278c315349dc13c53f680]
+#8 0.237    - conda-forge/linux-64::xorg-fixesproto==5.0=hb9d3cd8_1003[md5=19fe37721037acc0a1ed76b8cf937359]
+#8 0.237    - conda-forge/linux-64::libsystemd0==262=h26e0ef7_0[md5=23d0d39067b6cabf9ed9139064df500e]
+#8 0.237    - conda-forge/linux-64::libfreetype6==2.14.3=h5e6c136_2[md5=b72a266a9317036fd0464cb98b027cd0]
+#8 0.237    - conda-forge/linux-64::libgettextpo==0.25.1=h0e23cf9_2[md5=de2346aa9d78288e6924b01a2db091c1]
+#8 0.237    - conda-forge/linux-64::gettext-tools==0.25.1=h0e23cf9_2[md5=34cbda88de5f6fb5b1b967510b9c1df3]
+#8 0.237    - conda-forge/linux-64::libevent==2.1.12=h5348a74_2[md5=2e699c6e151045b2cfea34b53ed69439]
+#8 0.237    - conda-forge/linux-64::libssh2==1.11.1=h6154650_1[md5=5c526561e1d2a2e071941174eae84557]
+#8 0.237    - conda-forge/linux-64::libedit==3.1.20250104=pl5321h373387f_1[md5=50708d3b951d0f8e2d7f2df5b5edc040]
+#8 0.237    - conda-forge/linux-64::readline==8.3=hd6e31c0_1[md5=69c01c781e7c8190bbdaf79e3848c5ca]
+#8 0.237    - conda-forge/linux-64::perl==5.44.0=0_h7cc23a3_perl5[md5=94e2dc76c67d3c9407f849dc7adb9360]
+#8 0.237    - conda-forge/linux-64::xorg-libsm==1.2.6=h0d788c3_1[md5=aa7459ed9ad086ba11dda843d764b33d]
+#8 0.237    - conda-forge/linux-64::xz-tools==5.8.3=hb03c661_1[md5=10d693a2db6e8339e4eebcb3a3dae88d]
+#8 0.237    - conda-forge/linux-64::xz-gpl-tools==5.8.3=ha02ee65_1[md5=137db930adb0b3c5407485e0e1a50cfa]
+#8 0.237    - conda-forge/linux-64::liblzma-devel==5.8.3=hb03c661_1[md5=6d83d6a332c19424e9e66b69b180ec11]
+#8 0.237    - conda-forge/linux-64::libzip==1.11.4=h6008cf6_0[md5=05adf41813469e50f2103db6eba38edb]
+#8 0.237    - conda-forge/linux-64::libgfortran==16.2.0=h69a702a_6[md5=1c8764918545f14e13e813e792ffdbe3]
+#8 0.237    - conda-forge/linux-64::graphite2==1.3.15=h54a6638_1[md5=f9fe2984587fa8235a6af6004760cd18]
+#8 0.237    - conda-forge/linux-64::mpg123==1.32.9=h8142553_0[md5=0dae03fd088c1ca13a8f6c9e5508e36c]
+#8 0.237    - conda-forge/linux-64::opencl-headers==2025.06.13=hecca717_0[md5=c930c8052d780caa41216af7de472226]
+#8 0.237    - conda-forge/linux-64::eigen==3.4.0=h54a6638_2[md5=00f77958419a22c6a41568c6decd4719]
+#8 0.237    - conda-forge/linux-64::x265==3.5=h73f68a7_4[md5=5b049cd7e2149701a5e4e7dc90f00075]
+#8 0.237    - conda-forge/linux-64::gmp==6.3.0=hfd2156b_3[md5=576e32739f323438bf69ab006c21be7b]
+#8 0.237    - conda-forge/linux-64::snappy==1.2.2=h34e00bb_2[md5=2b7e31ffbd476eecf33b3b833692339c]
+#8 0.237    - conda-forge/linux-64::pixman==0.46.4=h54a6638_3[md5=0ee5bb30034b081a1386c1e2c98ab0a7]
+#8 0.237    - conda-forge/linux-64::libglu==9.0.3=h5888daf_1[md5=8422fcc9e5e172c91e99aef703b3ce65]
+#8 0.237    - conda-forge/linux-64::libaec==1.1.5=h088129d_0[md5=86f7414544ae606282352fa1e116b41f]
+#8 0.237    - conda-forge/linux-64::libflac==1.5.0=he200343_1[md5=47595b9d53054907a00d95e4d47af1d6]
+#8 0.237    - conda-forge/linux-64::rapidjson==1.1.0.post20250205=h54a6638_0[md5=faad3215cbf35faa42a37a77d44374c9]
+#8 0.237    - conda-forge/linux-64::imath==3.2.2=hde8ca8f_0[md5=c427448c6f3972c76e8a4474e0fe367b]
+#8 0.237    - conda-forge/linux-64::nspr==4.40=h29cc59b_0[md5=4ebda462e16da6e6164cb82b9d58fcea]
+#8 0.237    - conda-forge/linux-64::double-conversion==3.3.1=h5888daf_0[md5=bfd56492d8346d669010eccafe0ba058]
+#8 0.237    - conda-forge/linux-64::lerc==4.2.0=hdb68285_0[md5=fb9d356b1a57d6d54768be7ebd5fce09]
+#8 0.237    - conda-forge/linux-64::libvorbis==1.3.7=h54a6638_2[md5=b4ecbefe517ed0157c37f8182768271c]
+#8 0.237    - conda-forge/linux-64::libasprintf==0.25.1=h0e23cf9_2[md5=708966b4a89392fe7b7d348f41501ffc]
+#8 0.237    - conda-forge/linux-64::libnghttp2==1.68.1=h74cf4be_1[md5=75d211f04ac87506f1f43420712a69fe]
+#8 0.237    - conda-forge/linux-64::libstdcxx-ng==16.2.0=hdf11a46_6[md5=32765fce0a013a6614dc1ac624ec81e6]
+#8 0.237    - conda-forge/linux-64::libunistring==0.9.10=h7f98852_0[md5=7245a044b4a1980ed83196176b78b73a]
+#8 0.237    - conda-forge/linux-64::nettle==3.9.1=h7ab15ed_0[md5=2bf1915cc107738811368afcb0993a59]
+#8 0.237    - conda-forge/linux-64::dav1d==1.2.1=hd590300_0[md5=418c6ca5929a611cbd69204907a83995]
+#8 0.237    - conda-forge/linux-64::jxrlib==1.1=hd590300_3[md5=5aeabe88534ea4169d4c49998f293d6c]
+#8 0.237    - conda-forge/linux-64::lame==3.100=h166bdaf_1003[md5=a8832b479f93521a9e7b5b743803be51]
+#8 0.237    - conda-forge/linux-64::gl2ps==1.4.2=hae5d5c5_1[md5=00e642ec191a19bf806a3915800e9524]
+#8 0.237    - conda-forge/linux-64::libxcb==1.15=h0b41bf4_0[md5=33277193f5b92bad9fdd230eb700929c]
+#8 0.237    - conda-forge/linux-64::pcre2==10.43=hcad00b1_0[md5=8292dea9e022d9610a11fce5e0896ed8]
+#8 0.237    - conda-forge/linux-64::p11-kit==0.24.1=hc5aa10d_0[md5=56ee94e34b71742bbdfa832c974e47a8]
+#8 0.237    - conda-forge/linux-64::libexpat==2.5.0=hcb278e6_1[md5=6305a3dd2752c76335295da4e581f2fd]
+#8 0.237    - conda-forge/linux-64::libfreetype==2.14.3=ha770c72_2[md5=f8054e759d0ddddaf34a5c8fedc900a1]
+#8 0.237    - conda-forge/linux-64::libgettextpo-devel==0.25.1=h0e23cf9_2[md5=e98641c8a9e77ee9825c3064d96df89d]
+#8 0.237    - conda-forge/linux-64::sqlite==3.53.4=h6e79ffa_1[md5=237875bda674b2da7ca68765ffb22645]
+#8 0.237    - conda-forge/linux-64::xz==5.8.3=ha02ee65_1[md5=36a079606b3aaf9d726211825f182452]
+#8 0.237    - conda-forge/linux-64::libopenblas==0.3.34=pthreads_hf13c14d_2[md5=7e19fcd73d7f0997d3cb3326d2586a86]
+#8 0.237    - conda-forge/linux-64::ocl-icd==2.3.4=hb03c661_1[md5=c2871ba95727fd1382c05db66048b64c]
+#8 0.237    - conda-forge/linux-64::nss==3.118=h445c969_0[md5=567fbeed956c200c1db5782a424e58ee]
+#8 0.237    - conda-forge/linux-64::libtiff==4.7.2=hcc2c06a_1[md5=0907d876f460ebc941ae590338b6102f]
+#8 0.237    - conda-forge/linux-64::libtheora==1.1.1=h4ab18f5_1006[md5=553281a034e9cf8693c9df49f6c78ea1]
+#8 0.237    - conda-forge/linux-64::libasprintf-devel==0.25.1=h0e23cf9_2[md5=c0dd9a89527063ff9b238987c428eb2d]
+#8 0.237    - conda-forge/linux-64::libabseil==20240116.2=cxx17_he02047a_1[md5=c48fc56ec03229f294176923c3265c05]
+#8 0.237    - conda-forge/linux-64::svt-av1==2.1.0=hac33072_0[md5=2a08edb7cd75e56623f2712292a97325]
+#8 0.237    - conda-forge/linux-64::openh264==2.4.1=h59595ed_0[md5=3dfcf61b8e78af08110f5229f79580af]
+#8 0.237    - conda-forge/linux-64::libvpx==1.14.1=hac33072_0[md5=cde393f461e0c169d9ffb2fc70f81c33]
+#8 0.237    - conda-forge/linux-64::aom==3.9.1=hac33072_0[md5=346722a0be40f6edc53f12640d301338]
+#8 0.238    - conda-forge/linux-64::qhull==2020.2=h434a139_5[md5=353823361b1d27eb3960efb076dfcaf6]
+#8 0.238    - conda-forge/linux-64::mysql-common==8.0.33=hf1915f5_6[md5=80bf3b277c120dd294b51d404b931a75]
+#8 0.238    - conda-forge/linux-64::hdf4==4.2.15=h2a13503_7[md5=bd77f8da987968ec3927990495dc22e4]
+#8 0.238    - conda-forge/linux-64::lz4-c==1.9.4=hcb278e6_0[md5=318b08df404f9c9be5712aaa5a6f0bb0]
+#8 0.238    - conda-forge/linux-64::jsoncpp==1.9.5=h4bd325d_1[md5=ae7f50dd1e78c7e78b5d2cf7062e559d]
+#8 0.238    - conda-forge/linux-64::pugixml==1.14=h59595ed_0[md5=2c97dd90633508b422c11bd3018206ab]
+#8 0.238    - conda-forge/linux-64::krb5==1.21.3=h659f571_0[md5=3f43953b7d3fb3aaa1d0d0723d91e368]
+#8 0.238    - conda-forge/linux-64::icu==73.2=h59595ed_0[md5=cc47e1facc155f91abd89b11e48e72ff]
+#8 0.238    - conda-forge/linux-64::libidn2==2.3.8=hfac485b_1[md5=842a81de672ddcf476337c8bde3cad33]
+#8 0.238    - conda-forge/linux-64::libsndfile==1.2.2=hc7d488a_2[md5=067590f061c9f6ea7e61e3b2112ed6b3]
+#8 0.238    - conda-forge/linux-64::xcb-util-wm==0.4.1=h8ee46fc_1[md5=90108a432fb5c6150ccfee3f03388656]
+#8 0.238    - conda-forge/linux-64::xcb-util-keysyms==0.4.0=h8ee46fc_1[md5=632413adcd8bc16b515cab87a2932913]
+#8 0.238    - conda-forge/linux-64::xcb-util==0.4.0=hd590300_1[md5=9bfac7ccd94d54fd21a0501296d60424]
+#8 0.238    - conda-forge/linux-64::xorg-libx11==1.8.9=h8ee46fc_0[md5=077b6e8ad6a3ddb741fce2496dd01bec]
+#8 0.238    - conda-forge/linux-64::xcb-util-renderutil==0.3.9=hd590300_1[md5=e995b155d938b6779da6ace6c6b13816]
+#8 0.238    - conda-forge/linux-64::libglib==2.80.2=hf974151_0[md5=72724f6a78ecb15559396966226d5838]
+#8 0.238    - conda-forge/linux-64::expat==2.5.0=hcb278e6_1[md5=8b9b5aca60558d02ddaa09d599e55920]
+#8 0.238    - conda-forge/linux-64::freetype==2.14.3=ha770c72_2[md5=2d0ea23b23603e07ca47f23f949f67b6]
+#8 0.238    - conda-forge/linux-64::python==3.11.8=hab00c5b_0_cpython[md5=2fdc314ee058eda0114738a9309d3683]
+#8 0.238    - conda-forge/linux-64::libblas==3.11.0=11_h4a7cf45_openblas[md5=b8cce1486f3c62f33291d6318c193d0d]
+#8 0.238    - conda-forge/linux-64::lcms2==2.19.1=h9073bf1_3[md5=596464faa06e0b656b35416188ef9bba]
+#8 0.238    - conda-forge/linux-64::openjpeg==2.5.4=heb1ab33_2[md5=a3f3ac7a68d01c198e276dbb99e62032]
+#8 0.238    - conda-forge/linux-64::openjph==0.31.0=h8d634f6_0[md5=49ca947333c62d5985a88cbdd8f59468]
+#8 0.238    - conda-forge/linux-64::libwebp==1.6.0=hb3daedd_2[md5=404f362d420d9c5199103aadf5867fc2]
+#8 0.238    - conda-forge/linux-64::gettext==0.25.1=h0e23cf9_2[md5=9b6567ae3ec9c82e453d1a1c289746c9]
+#8 0.238    - conda-forge/linux-64::libprotobuf==4.25.3=hd5b35b9_1[md5=06def97690ef90781a91b786cb48a0a9]
+#8 0.238    - conda-forge/linux-64::mysql-libs==8.0.33=hca2cd23_6[md5=e87530d1b12dd7f4e0f856dc07358d60]
+#8 0.238    - conda-forge/linux-64::blosc==1.21.6=hef167b5_0[md5=54fe76ab3d0189acaef95156874db7f9]
+#8 0.238    - conda-forge/linux-64::libpq==16.12=hc183893_0[md5=b5fd3629c2b84ad66f4df615279ddb90]
+#8 0.238    - conda-forge/linux-64::libcups==2.3.3=hb8b1518_5[md5=d4a250da4737ee127fb1fa6452a9002e]
+#8 0.238    - conda-forge/linux-64::libcurl==8.18.0=h4e3cde8_0[md5=0a5563efed19ca4461cf927419b6eb73]
+#8 0.238    - conda-forge/linux-64::libboost==1.82.0=h6fcfa73_6[md5=05c40141d4184953616797d5c3d7947f]
+#8 0.238    - conda-forge/linux-64::libxml2==2.12.7=h4c95cb1_3[md5=0ac9aff6010a7751961c8e4b863a40e7]
+#8 0.238    - conda-forge/linux-64::nodejs==22.6.0=h6d9b948_0[md5=7f0af8a2662c74fd0843f1d5a2bfd898]
+#8 0.238    - conda-forge/linux-64::gnutls==3.7.9=hb077bed_0[md5=33eded89024f21659b1975886a4acf70]
+#8 0.238    - conda-forge/linux-64::xcb-util-image==0.4.0=h8ee46fc_1[md5=9d7bcddf49cbf727730af10e71022c73]
+#8 0.238    - conda-forge/linux-64::xkeyboard-config==2.42=h4ab18f5_0[md5=b193af204da1bfb8c13882d131a14bd2]
+#8 0.238    - conda-forge/linux-64::xorg-libxt==1.3.0=hd590300_1[md5=ae92aab42726eb29d16488924f7312cb]
+#8 0.238    - conda-forge/linux-64::libspnav==1.1=h4ab18f5_2[md5=e2b57c40774ddd61f112d66d8323b157]
+#8 0.238    - conda-forge/linux-64::xorg-libxfixes==5.0.3=h7f98852_1004[md5=e9a21aa4d5e3e5f1aed71e8cefd46b6a]
+#8 0.238    - conda-forge/linux-64::xorg-libxext==1.3.4=h0b41bf4_2[md5=82b6df12252e6f32402b96dacc656fec]
+#8 0.238    - conda-forge/linux-64::xorg-libxrender==0.9.11=hd590300_0[md5=ed67c36f215b310412b2af935bf3e530]
+#8 0.238    - conda-forge/linux-64::atk-1.0==2.38.0=h04ea711_2[md5=f730d54ba9cd543666d7220c9f7ed563]
+#8 0.238    - conda-forge/linux-64::gdk-pixbuf==2.42.12=hb9ae30d_0[md5=201db6c2d9a3c5e46573ac4cb2e92f4f]
+#8 0.238    - conda-forge/linux-64::gts==0.7.6=h977cf35_4[md5=4d8df0b0db060d33c9a702ada998a8fe]
+#8 0.238    - conda-forge/linux-64::glib-tools==2.80.2=hb6ce0ca_0[md5=a965aeaf060289528a3fbe09326edae2]
+#8 0.238    - conda-forge/linux-64::dbus==1.13.6=h5008d03_3[md5=ecfff944ba3960ecb334b9a2663d708d]
+#8 0.238    - conda-forge/linux-64::fontconfig==2.14.2=h14ed4e7_0[md5=0f69b688f52ff6da70bccb7ff7001d1d]
+#8 0.238    - conda-forge/linux-64::libcblas==3.11.0=11_h0358290_openblas[md5=73a248c30811075059b5aeda766c2624]
+#8 0.238    - conda-forge/linux-64::liblapack==3.11.0=11_h47877c9_openblas[md5=5622a13917855ce4b953b9e655cf9262]
+#8 0.238    - conda-forge/linux-64::openexr==3.4.15=ha9edf89_0[md5=c9800c3c6d231e777ca98ac9024cb5cc]
+#8 0.238    - conda-forge/linux-64::hdf5==1.14.3=nompi_h2d575fe_109[md5=e7a7a6e6f70553a31e6e79c65768d089]
+#8 0.238    - conda-forge/linux-64::proj==9.3.1=h1d62c97_0[md5=44ec51d0857d9be26158bb85caa74fdb]
+#8 0.238    - conda-forge/linux-64::curl==8.18.0=h4e3cde8_0[md5=261410cab40c7142adce3a09e24cae41]
+#8 0.238    - conda-forge/linux-64::xerces-c==3.2.5=hac6953d_0[md5=63b80ca78d29380fe69e69412dcbe4ac]
+#8 0.238    - conda-forge/linux-64::libllvm15==15.0.7=hb3ce162_4[md5=8a35df3cbc0c8b12cc8af9473ae75eef]
+#8 0.238    - conda-forge/linux-64::libhwloc==2.11.2=default_he43201b_1000[md5=36247217c4e1018085bd9db41eb3526a]
+#8 0.238    - conda-forge/linux-64::libxslt==1.1.39=h76b75d6_0[md5=e71f31f8cfb0a91439f2086fc8aa0461]
+#8 0.238    - conda-forge/linux-64::libxkbcommon==1.7.0=h662e7e4_0[md5=b32c0da42b1f24a98577bb3d7fc0b995]
+#8 0.238    - conda-forge/linux-64::xorg-libxcomposite==0.4.6=h0b41bf4_1[md5=ada6777364a0ea2407a1894e54779cc4]
+#8 0.238    - conda-forge/linux-64::libva==2.21.0=h4ab18f5_2[md5=109300f4eeeb8a61498283565106b474]
+#8 0.238    - conda-forge/linux-64::xorg-libxmu==1.1.3=h4ab18f5_1[md5=4d6c9925cdcda27e9d022e40eb3eac05]
+#8 0.238    - conda-forge/linux-64::xorg-libxi==1.7.10=h4bc722e_1[md5=749baebe7e2ff3360630e069175e528b]
+#8 0.238    - conda-forge/linux-64::glew==2.1.0=h9c3ff4c_2[md5=fb05eb5c47590b247658243d27fc32f1]
+#8 0.238    - conda-forge/linux-64::xorg-libxdamage==1.1.5=h7f98852_1[md5=bebd3814ec2355fab6a474b07ed73093]
+#8 0.238    - conda-forge/linux-64::fltk==1.3.9=hea138e6_0[md5=ddcdbcc4fb8918767d6145239c1965bd]
+#8 0.238    - conda-forge/linux-64::xorg-libxrandr==1.5.2=h7f98852_1[md5=5b0f7da25a4556c9619c3e4b4a98ab07]
+#8 0.238    - conda-forge/linux-64::pulseaudio-client==16.1=hb77b528_5[md5=ac902ff3c1c6d750dd0dfc93a974ab74]
+#8 0.238    - conda-forge/linux-64::libgd==2.3.3=h119a65a_9[md5=cfebc557e54905dadc355c0e9f003004]
+#8 0.238    - conda-forge/linux-64::cairo==1.18.0=h3faef2a_0[md5=f907bb958910dc404647326ca80c263e]
+#8 0.238    - conda-forge/linux-64::flann==1.9.2=h776a335_3[md5=ba80b547621ef03339157ebd25cef8bc]
+#8 0.238    - conda-forge/linux-64::libnetcdf==4.9.2=nompi_h135f659_114[md5=a908e463c710bd6b10a9eaa89fdf003c]
+#8 0.238    - conda-forge/linux-64::git==2.44.0=pl5321h709897a_0[md5=6817894081347566c0f097216bb36faa]
+#8 0.238    - conda-forge/linux-64::libclang13==15.0.7=default_h5d6823c_5[md5=2d694a9ffdcc30e89dea34a8dcdab6ae]
+#8 0.238    - conda-forge/linux-64::tbb==2022.1.0=h4ce085d_0[md5=f0afd0c7509f6c1b8d77ee64d7ba64b8]
+#8 0.238    - conda-forge/linux-64::freeglut==3.2.2=hac7e632_2[md5=6e553df297f6e64668efb54302e0f139]
+#8 0.238    - conda-forge/linux-64::xorg-libxtst==1.2.5=h4bc722e_0[md5=185159d666308204eca00295599b0a5c]
+#8 0.238    - conda-forge/linux-64::coin3d==4.0.2=ha2d195d_1[md5=606b0eb4f9997419b0214fca086035b8]
+#8 0.238    - conda-forge/linux-64::harfbuzz==9.0.0=hfac3d4d_0[md5=c7b47c64af53e8ecee01d101eeab2342]
+#8 0.238    - conda-forge/linux-64::libclang==15.0.7=default_h127d8a8_5[md5=09b94dd3a7e304df5b83176239347920]
+#8 0.238    - conda-forge/linux-64::libopenvino==2024.2.0=h2da1b83_1[md5=9511859bf5221238a2d3fb5322af01d5]
+#8 0.238    - conda-forge/linux-64::tbb-devel==2022.1.0=h1f99690_0[md5=c74ce0b7a1d2e7a38409b0b0a6cd2df8]
+#8 0.238    - conda-forge/linux-64::jasper==4.2.9=he3c4edf_0[md5=5455c1a77c2aa337f04d94ff0ef413c3]
+#8 0.238    - conda-forge/linux-64::libass==0.17.1=h8fe9dca_1[md5=c306fd9cc90c0585171167d09135a827]
+#8 0.238    - conda-forge/linux-64::pango==1.54.0=h4c5309f_1[md5=7df02e445367703cd87a574046e3a6f0]
+#8 0.238    - conda-forge/linux-64::libopenvino-tensorflow-lite-frontend==2024.2.0=he02047a_1[md5=e7f91b35e3aa7abe880fc9192a761fc0]
+#8 0.238    - conda-forge/linux-64::libopenvino-tensorflow-frontend==2024.2.0=h39126c6_1[md5=11acf52cac790edcf087b89e83834f7d]
+#8 0.238    - conda-forge/linux-64::libopenvino-pytorch-frontend==2024.2.0=he02047a_1[md5=ac43b516c128411f84f1e19c875998f1]
+#8 0.238    - conda-forge/linux-64::libopenvino-paddle-frontend==2024.2.0=h07e8aee_1[md5=7b3680d3fd00e1f91d5faf9c97c7ae78]
+#8 0.238    - conda-forge/linux-64::libopenvino-onnx-frontend==2024.2.0=h07e8aee_1[md5=9b0a13989b35302e47da13842683804d]
+#8 0.238    - conda-forge/linux-64::libopenvino-ir-frontend==2024.2.0=h5c03a75_1[md5=89addf0fc0f489fa0c076f1c8c0d62bf]
+#8 0.238    - conda-forge/linux-64::libopenvino-intel-npu-plugin==2024.2.0=he02047a_1[md5=5c2d064181e686cf5cfac6f1a1ee4e91]
+#8 0.238    - conda-forge/linux-64::libopenvino-intel-gpu-plugin==2024.2.0=h2da1b83_1[md5=a9712fae44d01d906e228c49235e3b89]
+#8 0.238    - conda-forge/linux-64::libopenvino-intel-cpu-plugin==2024.2.0=h2da1b83_1[md5=9e49f87d8f99dc9724f52b3fac904106]
+#8 0.238    - conda-forge/linux-64::libopenvino-hetero-plugin==2024.2.0=h5c03a75_1[md5=95d2d3baaa1e456ef65c713a5d99b815]
+#8 0.238    - conda-forge/linux-64::libopenvino-auto-plugin==2024.2.0=hb045406_1[md5=f1e2a8ded23cef03804c4edb2edfb986]
+#8 0.238    - conda-forge/linux-64::libopenvino-auto-batch-plugin==2024.2.0=hb045406_1[md5=70d82a64e6d07f4d6e07cae6b0bd4bd1]
+#8 0.238    - conda-forge/linux-64::libraw==0.22.2=h074291d_0[md5=a11f92bd6dd6721cce01564c7c9fdb25]
+#8 0.238    - conda-forge/linux-64::librsvg==2.58.1=hadf69e7_0[md5=73fc255d740d23da4f554b58dc4909fd]
+#8 0.238    - conda-forge/linux-64::gtk2==2.24.33=h280cfa0_4[md5=410f86e58e880dcc7b0e910a8e89c05c]
+#8 0.238    - conda-forge/linux-64::ffmpeg==6.1.1=gpl_h853fe30_113[md5=802f1dc6254553bdb53765d6f8f34147]
+#8 0.238    - conda-forge/linux-64::freeimage==3.18.0=hd1b7436_25[md5=75a0f76fd746271305b8769ce860632e]
+#8 0.238    - conda-forge/linux-64::graphviz==9.0.0=h78e8752_1[md5=a3f4cd4a512ec5db35ffbf25ba11f537]
+#8 0.238    - conda-forge/noarch::packaging==26.3=pyhc364b38_0[md5=936687ed80f295a1f5dbcf8bd34c252c]
+#8 0.238    - conda-forge/noarch::setuptools==84.0.0=pyh332efcf_0[md5=62ac906f1cd582c6c264c95625cb9d6f]
+#8 0.238    - conda-forge/noarch::wheel==0.48.0=pyhd8ed1ab_0[md5=9a2124517bfd5d792e0f7b86eefdfeb8]
+#8 0.238    - conda-forge/noarch::pip==26.2.1=pyh8b19718_0[md5=77b6cf3b0689d9fc68561df0db9b856d]
+#8 0.238    - conda-forge/noarch::idna==3.20=pyh5ded981_0[md5=ee73be987f9de9ea5c2fdaeefa7b6491]
+#8 0.238    - conda-forge/noarch::aiohappyeyeballs==2.7.1=pyhd8ed1ab_0[md5=e51e09bf3b91c62b7461a9f94e92c2c9]
+#8 0.238    - conda-forge/noarch::attrs==26.1.0=pyhcf101f3_0[md5=c6b0543676ecb1fb2d7643941fe375f2]
+#8 0.238    - conda-forge/noarch::typing_extensions==4.16.0=pyhcf101f3_0[md5=c70ad746c22219b9700931707482992c]
+#8 0.238    - conda-forge/noarch::loguru==0.7.3=pyh707e725_0[md5=49647ac1de4d1e4b49124aedf3934e02]
+#8 0.238    - conda-forge/noarch::six==1.17.0=pyhe01879c_1[md5=3339e3b65d58accf4ca4fb8748ab16b3]
+#8 0.238    - conda-forge/noarch::ply==3.11=pyhd8ed1ab_3[md5=fd5062942bfa1b0bd5e0d2a4397b099e]
+#8 0.238    - conda-forge/linux-64::propcache==0.5.2=py311h3778330_0[md5=a7465a61562f01c2efd02d6af7b21ee7]
+#8 0.238    - conda-forge/linux-64::multidict==6.7.1=py311h3778330_0[md5=657ac3fca589a3da15a287868a146524]
+#8 0.238    - conda-forge/linux-64::frozenlist==1.8.0=py311h52bc045_0[md5=6f0bb7a70fe713df47cabcc72bfbcd8e]
+#8 0.238    - conda-forge/linux-64::msgpack-python==1.2.2=py311h4c6fd42_2[md5=980466a8d71ee28ab17b2ec628111746]
+#8 0.238    - conda-forge/linux-64::pyyaml==6.0.3=py311h3778330_1[md5=a24add9a3bababee946f3bc1c829acfe]
+#8 0.238    - conda-forge/linux-64::glib==2.80.2=hf974151_0[md5=d427988dc3dbd0a4c136f52db356cc6a]
+#8 0.238    - conda-forge/linux-64::numpy==2.4.6=py311h2e04523_0[md5=5d4e35d7097b88c8b1455ef9f6ddf511]
+#8 0.238    - conda-forge/linux-64::yarl==1.24.5=py311h3778330_0[md5=63c08dc16a8ef875ba32bbc2494f1108]
+#8 0.238    - conda-forge/linux-64::gstreamer==1.22.9=h98fc4e7_0[md5=bcc7157b06fce7f5e055402a8135dfd8]
+#8 0.238    - conda-forge/linux-64::scipy==1.17.1=py311hbe70eeb_1[md5=089de2ee37e4e19885c985a4fe4aaf14]
+#8 0.238    - conda-forge/linux-64::gst-plugins-base==1.22.9=h8e1006c_0[md5=614b81f8ed66c56b640faee7076ad14a]
+#8 0.238    - conda-forge/linux-64::qt-main==5.15.8=h5810be5_19[md5=54866f708d43002a514d0b9b0f84bc11]
+#8 0.238    - conda-forge/linux-64::soqt==1.6.2=h154535a_2[md5=07c7285a664b4d8949caad7b53216d3c]
+#8 0.238    - conda-forge/linux-64::pyside2==5.15.8=py311h1cd374f_4[md5=546deaa8261367cf12d7354d85208d58]
+#8 0.238    - conda-forge/linux-64::qt-webengine==5.15.8=h7517aa4_5[md5=29b8e388564c4eb5c1d2c74d0c23d739]
+#8 0.238    - conda-forge/linux-64::pivy==0.6.8=py311h4dd048b_2[md5=6ede59abd7c3dfb69fcdde9b0a9d6e4a]
+#8 0.238    - conda-forge/linux-64::qt==5.15.8=hf11cfaa_0[md5=07b16a5678dd6c4de2c7b0c6dac23a73]
+#8 0.238    - conda-forge/noarch::aiosignal==1.4.0=pyhd8ed1ab_0[md5=421a865222cd0c9d83ff08bc78bf3a61]
+#8 0.238    - conda-forge/linux-64::aiohttp==3.14.3=py311h55b9665_0[md5=4cd9ca8498df95c75519a46c4bd0d13b]
+#8 0.238    - conda-forge/noarch::wslink==2.5.7=pyhd8ed1ab_0[md5=410dee7cbee308f33b01645f16f11efc]
+#8 0.238    - conda-forge/linux-64::vtk-base==9.2.6=qt_py311h1234567_223[md5=a56641ba949edbff7853fa87e76f8bd1]
+#8 0.238    - conda-forge/linux-64::vtk-io-ffmpeg==9.2.6=qt_py311h1234567_223[md5=213bbd7ae56f6de0ba0cbadf79817efc]
+#8 0.238    - conda-forge/linux-64::vtk==9.2.6=qt_py311h1234567_223[md5=d99987ec1cb6acf093ef21198a885a92]
+#8 0.238    - conda-forge/linux-64::pcl==1.13.1=h4836831_3[md5=da2eee03660ac2726576c17a52b13570]
+#8 0.238    - conda-forge/linux-64::occt==7.7.2=all_h4c9f3c6_201[md5=c3433e65219e92395cba0cc048a45746]
+#8 0.238    - conda-forge/linux-64::gmsh==4.12.2=h6b98cf8_0[md5=fe4f54ab589df77b84fecc3b7991fed6]
+#8 0.238    - conda-forge/linux-64::smesh==9.9.0.0=h31ffc25_8[md5=f721cf0b74daad630e4f97e68f5102de]
+#8 0.238    - conda-forge/linux-64::freecad==0.21.2=py311h94c7332_1[md5=8a28d876a414b6111d126bc383487bac]
+#8 0.238 
+#8 0.238 
+#8 0.238   Package                                            Version  Build                  Channel         Size
+#8 0.238 ───────────────────────────────────────────────────────────────────────────────────────────────────────────
+#8 0.238   Install:
+#8 0.238 ───────────────────────────────────────────────────────────────────────────────────────────────────────────
+#8 0.238 
+#8 0.238   + python_abi                                          3.11  9_cp311                conda-forge         
+#8 0.238   + tzdata                                             2026c  h151e31d_0             conda-forge         
+#8 0.238   + ca-certificates                                2026.7.22  hbd8a1cb_0             conda-forge         
+#8 0.238   + font-ttf-dejavu-sans-mono                           2.37  hab24e00_0             conda-forge         
+#8 0.238   + font-ttf-inconsolata                               3.000  h77eed37_0             conda-forge         
+#8 0.238   + font-ttf-source-code-pro                           2.038  h77eed37_0             conda-forge         
+#8 0.238   + font-ttf-ubuntu                                     0.83  h77eed37_3             conda-forge         
+#8 0.238   + fonts-conda-forge                                      1  hc364b38_1             conda-forge         
+#8 0.238   + fonts-conda-ecosystem                                  1  0                      conda-forge         
+#8 0.238   + libzlib                                            1.3.2  h25fd6f3_3             conda-forge         
+#8 0.238   + libgomp                                           16.2.0  he0feb66_6             conda-forge         
+#8 0.238   + nlohmann_json                                     3.12.0  h54a6638_2             conda-forge         
+#8 0.238   + utfcpp                                              4.09  ha770c72_0             conda-forge         
+#8 0.238   + eigen-abi                                      3.4.0.100  h3bcb7cf_2             conda-forge         
+#8 0.238   + xorg-util-macros                                  1.20.2  ha770c72_2             conda-forge         
+#8 0.238   + libglvnd                                           1.7.0  ha4b6fd6_5             conda-forge         
+#8 0.238   + zstd                                               1.5.7  hb78ec9c_7             conda-forge         
+#8 0.238   + zlib                                               1.3.2  h25fd6f3_3             conda-forge         
+#8 0.238   + _openmp_mutex                                        4.5  20_gnu                 conda-forge         
+#8 0.238   + libopengl                                          1.7.0  ha4b6fd6_5             conda-forge         
+#8 0.238   + ld_impl_linux-64                                  2.46.1  default_hbd61a6d_102   conda-forge         
+#8 0.238   + libgcc                                            16.2.0  ha9f2e26_6             conda-forge         
+#8 0.238   + yaml                                               0.2.5  hebe6cf0_3             conda-forge         
+#8 0.238   + xorg-libxdmcp                                      1.1.5  h7cc23a3_2             conda-forge         
+#8 0.238   + xorg-libxau                                       1.0.12  h7cc23a3_2             conda-forge         
+#8 0.238   + xorg-libice                                        1.1.2  h280c20c_0             conda-forge         
+#8 0.238   + libpciaccess                                        0.19  hb03c661_1             conda-forge         
+#8 0.238   + x264                                          1!164.3095  h7cc23a3_3             conda-forge         
+#8 0.238   + xorg-compositeproto                                0.4.2  hb9d3cd8_1002          conda-forge         
+#8 0.238   + xorg-kbproto                                       1.0.7  hb9d3cd8_1003          conda-forge         
+#8 0.238   + xorg-recordproto                                  1.14.2  hb9d3cd8_1003          conda-forge         
+#8 0.238   + xorg-inputproto                                    2.3.2  hb9d3cd8_1003          conda-forge         
+#8 0.238   + libtasn1                                          4.21.0  hb03c661_1             conda-forge         
+#8 0.238   + libffi                                             3.4.6  h2dba641_1             conda-forge         
+#8 0.238   + xorg-xproto                                       7.0.31  hb9d3cd8_1008          conda-forge         
+#8 0.238   + xorg-damageproto                                   1.2.1  hb9d3cd8_1003          conda-forge         
+#8 0.238   + xorg-xextproto                                     7.3.0  hb9d3cd8_1004          conda-forge         
+#8 0.238   + xorg-renderproto                                  0.11.1  hb9d3cd8_1003          conda-forge         
+#8 0.238   + xorg-randrproto                                    1.5.0  hb9d3cd8_1002          conda-forge         
+#8 0.238   + libcap                                              2.78  h084b8d7_1             conda-forge         
+#8 0.238   + giflib                                             6.1.3  hebe6cf0_2             conda-forge         
+#8 0.238   + fribidi                                           1.0.17  h7cc23a3_0             conda-forge         
+#8 0.238   + xorg-xf86vidmodeproto                              2.3.1  hb9d3cd8_1005          conda-forge         
+#8 0.238   + tk                                                8.6.13  noxft_hd72426e_102     conda-forge         
+#8 0.238   + c-ares                                            1.34.8  hebe6cf0_2             conda-forge         
+#8 0.238   + libev                                               4.33  h280c20c_3             conda-forge         
+#8 0.238   + libwebp-base                                       1.6.0  hd42ef1d_1             conda-forge         
+#8 0.238   + libjpeg-turbo                                      3.2.0  hb03c661_1             conda-forge         
+#8 0.238   + libdeflate                                          1.25  hd45a770_1             conda-forge         
+#8 0.238   + libpng                                            1.6.58  h922cc85_1             conda-forge         
+#8 0.238   + alsa-lib                                        1.2.16.1  h7cc23a3_1             conda-forge         
+#8 0.238   + libopus                                            1.6.1  hebe6cf0_1             conda-forge         
+#8 0.238   + libogg                                             1.3.5  hd0c01bc_1             conda-forge         
+#8 0.238   + libiconv                                            1.18  h0cb94f2_3             conda-forge         
+#8 0.238   + keyutils                                           1.6.3  h7cc23a3_1             conda-forge         
+#8 0.238   + pthread-stubs                                        0.4  h7cc23a3_1004          conda-forge         
+#8 0.238   + libuv                                             1.52.1  h280c20c_1             conda-forge         
+#8 0.238   + openssl                                            3.6.4  h781a0a9_0             conda-forge         
+#8 0.238   + ncurses                                              6.6  hdb14827_1             conda-forge         
+#8 0.238   + libxcrypt                                         4.4.38  h280c20c_0             conda-forge         
+#8 0.238   + libuuid                                           2.42.4  hcfc3c73_0             conda-forge         
+#8 0.238   + libsqlite                                         3.53.4  h0737f62_1             conda-forge         
+#8 0.238   + liblzma                                            5.8.3  hb03c661_1             conda-forge         
+#8 0.238   + bzip2                                              1.0.8  hda65f42_10            conda-forge         
+#8 0.238   + libgfortran5                                      16.2.0  h6b99dfc_6             conda-forge         
+#8 0.238   + libnsl                                             2.0.1  hb9d3cd8_1             conda-forge         
+#8 0.238   + libstdcxx                                         16.2.0  h934c35e_6             conda-forge         
+#8 0.238   + libgcc-ng                                         16.2.0  h69a702a_6             conda-forge         
+#8 0.238   + libdrm                                           2.4.129  h7cc23a3_0             conda-forge         
+#8 0.238   + xorg-fixesproto                                      5.0  hb9d3cd8_1003          conda-forge         
+#8 0.238   + libsystemd0                                          262  h26e0ef7_0             conda-forge         
+#8 0.238   + libfreetype6                                      2.14.3  h5e6c136_2             conda-forge         
+#8 0.238   + libgettextpo                                      0.25.1  h0e23cf9_2             conda-forge         
+#8 0.238   + gettext-tools                                     0.25.1  h0e23cf9_2             conda-forge         
+#8 0.238   + libevent                                          2.1.12  h5348a74_2             conda-forge         
+#8 0.238   + libssh2                                           1.11.1  h6154650_1             conda-forge         
+#8 0.238   + libedit                                     3.1.20250104  pl5321h373387f_1       conda-forge         
+#8 0.238   + readline                                             8.3  hd6e31c0_1             conda-forge         
+#8 0.238   + perl                                              5.44.0  0_h7cc23a3_perl5       conda-forge         
+#8 0.238   + xorg-libsm                                         1.2.6  h0d788c3_1             conda-forge         
+#8 0.238   + xz-tools                                           5.8.3  hb03c661_1             conda-forge         
+#8 0.238   + xz-gpl-tools                                       5.8.3  ha02ee65_1             conda-forge         
+#8 0.238   + liblzma-devel                                      5.8.3  hb03c661_1             conda-forge         
+#8 0.238   + libzip                                            1.11.4  h6008cf6_0             conda-forge         
+#8 0.238   + libgfortran                                       16.2.0  h69a702a_6             conda-forge         
+#8 0.238   + graphite2                                         1.3.15  h54a6638_1             conda-forge         
+#8 0.238   + mpg123                                            1.32.9  h8142553_0             conda-forge         
+#8 0.238   + opencl-headers                                2025.06.13  hecca717_0             conda-forge         
+#8 0.238   + eigen                                              3.4.0  h54a6638_2             conda-forge         
+#8 0.238   + x265                                                 3.5  h73f68a7_4             conda-forge         
+#8 0.238   + gmp                                                6.3.0  hfd2156b_3             conda-forge         
+#8 0.238   + snappy                                             1.2.2  h34e00bb_2             conda-forge         
+#8 0.238   + pixman                                            0.46.4  h54a6638_3             conda-forge         
+#8 0.238   + libglu                                             9.0.3  h5888daf_1             conda-forge         
+#8 0.238   + libaec                                             1.1.5  h088129d_0             conda-forge         
+#8 0.238   + libflac                                            1.5.0  he200343_1             conda-forge         
+#8 0.238   + rapidjson                             1.1.0.post20250205  h54a6638_0             conda-forge         
+#8 0.238   + imath                                              3.2.2  hde8ca8f_0             conda-forge         
+#8 0.238   + nspr                                                4.40  h29cc59b_0             conda-forge         
+#8 0.238   + double-conversion                                  3.3.1  h5888daf_0             conda-forge         
+#8 0.238   + lerc                                               4.2.0  hdb68285_0             conda-forge         
+#8 0.238   + libvorbis                                          1.3.7  h54a6638_2             conda-forge         
+#8 0.238   + libasprintf                                       0.25.1  h0e23cf9_2             conda-forge         
+#8 0.238   + libnghttp2                                        1.68.1  h74cf4be_1             conda-forge         
+#8 0.238   + libstdcxx-ng                                      16.2.0  hdf11a46_6             conda-forge         
+#8 0.238   + libunistring                                      0.9.10  h7f98852_0             conda-forge         
+#8 0.238   + nettle                                             3.9.1  h7ab15ed_0             conda-forge         
+#8 0.238   + dav1d                                              1.2.1  hd590300_0             conda-forge         
+#8 0.238   + jxrlib                                               1.1  hd590300_3             conda-forge         
+#8 0.238   + lame                                               3.100  h166bdaf_1003          conda-forge         
+#8 0.238   + gl2ps                                              1.4.2  hae5d5c5_1             conda-forge         
+#8 0.238   + libxcb                                              1.15  h0b41bf4_0             conda-forge         
+#8 0.238   + pcre2                                              10.43  hcad00b1_0             conda-forge         
+#8 0.238   + p11-kit                                           0.24.1  hc5aa10d_0             conda-forge         
+#8 0.238   + libexpat                                           2.5.0  hcb278e6_1             conda-forge         
+#8 0.238   + libfreetype                                       2.14.3  ha770c72_2             conda-forge         
+#8 0.238   + libgettextpo-devel                                0.25.1  h0e23cf9_2             conda-forge         
+#8 0.238   + sqlite                                            3.53.4  h6e79ffa_1             conda-forge         
+#8 0.238   + xz                                                 5.8.3  ha02ee65_1             conda-forge         
+#8 0.238   + libopenblas                                       0.3.34  pthreads_hf13c14d_2    conda-forge         
+#8 0.238   + ocl-icd                                            2.3.4  hb03c661_1             conda-forge         
+#8 0.238   + nss                                                3.118  h445c969_0             conda-forge         
+#8 0.238   + libtiff                                            4.7.2  hcc2c06a_1             conda-forge         
+#8 0.238   + libtheora                                          1.1.1  h4ab18f5_1006          conda-forge         
+#8 0.238   + libasprintf-devel                                 0.25.1  h0e23cf9_2             conda-forge         
+#8 0.238   + libabseil                                     20240116.2  cxx17_he02047a_1       conda-forge         
+#8 0.238   + svt-av1                                            2.1.0  hac33072_0             conda-forge         
+#8 0.238   + openh264                                           2.4.1  h59595ed_0             conda-forge         
+#8 0.238   + libvpx                                            1.14.1  hac33072_0             conda-forge         
+#8 0.238   + aom                                                3.9.1  hac33072_0             conda-forge         
+#8 0.238   + qhull                                             2020.2  h434a139_5             conda-forge         
+#8 0.238   + mysql-common                                      8.0.33  hf1915f5_6             conda-forge         
+#8 0.238   + hdf4                                              4.2.15  h2a13503_7             conda-forge         
+#8 0.238   + lz4-c                                              1.9.4  hcb278e6_0             conda-forge         
+#8 0.238   + jsoncpp                                            1.9.5  h4bd325d_1             conda-forge         
+#8 0.238   + pugixml                                             1.14  h59595ed_0             conda-forge         
+#8 0.238   + krb5                                              1.21.3  h659f571_0             conda-forge         
+#8 0.238   + icu                                                 73.2  h59595ed_0             conda-forge         
+#8 0.238   + libidn2                                            2.3.8  hfac485b_1             conda-forge         
+#8 0.238   + libsndfile                                         1.2.2  hc7d488a_2             conda-forge         
+#8 0.238   + xcb-util-wm                                        0.4.1  h8ee46fc_1             conda-forge         
+#8 0.238   + xcb-util-keysyms                                   0.4.0  h8ee46fc_1             conda-forge         
+#8 0.238   + xcb-util                                           0.4.0  hd590300_1             conda-forge         
+#8 0.238   + xorg-libx11                                        1.8.9  h8ee46fc_0             conda-forge         
+#8 0.238   + xcb-util-renderutil                                0.3.9  hd590300_1             conda-forge         
+#8 0.238   + libglib                                           2.80.2  hf974151_0             conda-forge         
+#8 0.238   + expat                                              2.5.0  hcb278e6_1             conda-forge         
+#8 0.238   + freetype                                          2.14.3  ha770c72_2             conda-forge         
+#8 0.238   + python                                            3.11.8  hab00c5b_0_cpython     conda-forge         
+#8 0.238   + libblas                                           3.11.0  11_h4a7cf45_openblas   conda-forge         
+#8 0.238   + lcms2                                             2.19.1  h9073bf1_3             conda-forge         
+#8 0.238   + openjpeg                                           2.5.4  heb1ab33_2             conda-forge         
+#8 0.238   + openjph                                           0.31.0  h8d634f6_0             conda-forge         
+#8 0.238   + libwebp                                            1.6.0  hb3daedd_2             conda-forge         
+#8 0.238   + gettext                                           0.25.1  h0e23cf9_2             conda-forge         
+#8 0.238   + libprotobuf                                       4.25.3  hd5b35b9_1             conda-forge         
+#8 0.238   + mysql-libs                                        8.0.33  hca2cd23_6             conda-forge         
+#8 0.238   + blosc                                             1.21.6  hef167b5_0             conda-forge         
+#8 0.238   + libpq                                              16.12  hc183893_0             conda-forge         
+#8 0.238   + libcups                                            2.3.3  hb8b1518_5             conda-forge         
+#8 0.238   + libcurl                                           8.18.0  h4e3cde8_0             conda-forge         
+#8 0.238   + libboost                                          1.82.0  h6fcfa73_6             conda-forge         
+#8 0.238   + libxml2                                           2.12.7  h4c95cb1_3             conda-forge         
+#8 0.238   + nodejs                                            22.6.0  h6d9b948_0             conda-forge         
+#8 0.238   + gnutls                                             3.7.9  hb077bed_0             conda-forge         
+#8 0.238   + xcb-util-image                                     0.4.0  h8ee46fc_1             conda-forge         
+#8 0.238   + xkeyboard-config                                    2.42  h4ab18f5_0             conda-forge         
+#8 0.238   + xorg-libxt                                         1.3.0  hd590300_1             conda-forge         
+#8 0.238   + libspnav                                             1.1  h4ab18f5_2             conda-forge         
+#8 0.238   + xorg-libxfixes                                     5.0.3  h7f98852_1004          conda-forge         
+#8 0.238   + xorg-libxext                                       1.3.4  h0b41bf4_2             conda-forge         
+#8 0.238   + xorg-libxrender                                   0.9.11  hd590300_0             conda-forge         
+#8 0.238   + atk-1.0                                           2.38.0  h04ea711_2             conda-forge         
+#8 0.238   + gdk-pixbuf                                       2.42.12  hb9ae30d_0             conda-forge         
+#8 0.238   + gts                                                0.7.6  h977cf35_4             conda-forge         
+#8 0.238   + glib-tools                                        2.80.2  hb6ce0ca_0             conda-forge         
+#8 0.238   + dbus                                              1.13.6  h5008d03_3             conda-forge         
+#8 0.238   + fontconfig                                        2.14.2  h14ed4e7_0             conda-forge         
+#8 0.238   + libcblas                                          3.11.0  11_h0358290_openblas   conda-forge         
+#8 0.238   + liblapack                                         3.11.0  11_h47877c9_openblas   conda-forge         
+#8 0.238   + openexr                                           3.4.15  ha9edf89_0             conda-forge         
+#8 0.238   + hdf5                                              1.14.3  nompi_h2d575fe_109     conda-forge         
+#8 0.238   + proj                                               9.3.1  h1d62c97_0             conda-forge         
+#8 0.238   + curl                                              8.18.0  h4e3cde8_0             conda-forge         
+#8 0.238   + xerces-c                                           3.2.5  hac6953d_0             conda-forge         
+#8 0.238   + libllvm15                                         15.0.7  hb3ce162_4             conda-forge         
+#8 0.238   + libhwloc                                          2.11.2  default_he43201b_1000  conda-forge         
+#8 0.238   + libxslt                                           1.1.39  h76b75d6_0             conda-forge         
+#8 0.238   + libxkbcommon                                       1.7.0  h662e7e4_0             conda-forge         
+#8 0.238   + xorg-libxcomposite                                 0.4.6  h0b41bf4_1             conda-forge         
+#8 0.238   + libva                                             2.21.0  h4ab18f5_2             conda-forge         
+#8 0.238   + xorg-libxmu                                        1.1.3  h4ab18f5_1             conda-forge         
+#8 0.238   + xorg-libxi                                        1.7.10  h4bc722e_1             conda-forge         
+#8 0.238   + glew                                               2.1.0  h9c3ff4c_2             conda-forge         
+#8 0.238   + xorg-libxdamage                                    1.1.5  h7f98852_1             conda-forge         
+#8 0.238   + fltk                                               1.3.9  hea138e6_0             conda-forge         
+#8 0.238   + xorg-libxrandr                                     1.5.2  h7f98852_1             conda-forge         
+#8 0.238   + pulseaudio-client                                   16.1  hb77b528_5             conda-forge         
+#8 0.238   + libgd                                              2.3.3  h119a65a_9             conda-forge         
+#8 0.238   + cairo                                             1.18.0  h3faef2a_0             conda-forge         
+#8 0.238   + flann                                              1.9.2  h776a335_3             conda-forge         
+#8 0.238   + libnetcdf                                          4.9.2  nompi_h135f659_114     conda-forge         
+#8 0.238   + git                                               2.44.0  pl5321h709897a_0       conda-forge         
+#8 0.238   + libclang13                                        15.0.7  default_h5d6823c_5     conda-forge         
+#8 0.238   + tbb                                             2022.1.0  h4ce085d_0             conda-forge         
+#8 0.238   + freeglut                                           3.2.2  hac7e632_2             conda-forge         
+#8 0.238   + xorg-libxtst                                       1.2.5  h4bc722e_0             conda-forge         
+#8 0.238   + coin3d                                             4.0.2  ha2d195d_1             conda-forge         
+#8 0.238   + harfbuzz                                           9.0.0  hfac3d4d_0             conda-forge         
+#8 0.238   + libclang                                          15.0.7  default_h127d8a8_5     conda-forge         
+#8 0.238   + libopenvino                                     2024.2.0  h2da1b83_1             conda-forge         
+#8 0.238   + tbb-devel                                       2022.1.0  h1f99690_0             conda-forge         
+#8 0.238   + jasper                                             4.2.9  he3c4edf_0             conda-forge         
+#8 0.238   + libass                                            0.17.1  h8fe9dca_1             conda-forge         
+#8 0.238   + pango                                             1.54.0  h4c5309f_1             conda-forge         
+#8 0.238   + libopenvino-tensorflow-lite-frontend            2024.2.0  he02047a_1             conda-forge         
+#8 0.238   + libopenvino-tensorflow-frontend                 2024.2.0  h39126c6_1             conda-forge         
+#8 0.238   + libopenvino-pytorch-frontend                    2024.2.0  he02047a_1             conda-forge         
+#8 0.238   + libopenvino-paddle-frontend                     2024.2.0  h07e8aee_1             conda-forge         
+#8 0.238   + libopenvino-onnx-frontend                       2024.2.0  h07e8aee_1             conda-forge         
+#8 0.238   + libopenvino-ir-frontend                         2024.2.0  h5c03a75_1             conda-forge         
+#8 0.238   + libopenvino-intel-npu-plugin                    2024.2.0  he02047a_1             conda-forge         
+#8 0.238   + libopenvino-intel-gpu-plugin                    2024.2.0  h2da1b83_1             conda-forge         
+#8 0.238   + libopenvino-intel-cpu-plugin                    2024.2.0  h2da1b83_1             conda-forge         
+#8 0.238   + libopenvino-hetero-plugin                       2024.2.0  h5c03a75_1             conda-forge         
+#8 0.238   + libopenvino-auto-plugin                         2024.2.0  hb045406_1             conda-forge         
+#8 0.238   + libopenvino-auto-batch-plugin                   2024.2.0  hb045406_1             conda-forge         
+#8 0.238   + libraw                                            0.22.2  h074291d_0             conda-forge         
+#8 0.238   + librsvg                                           2.58.1  hadf69e7_0             conda-forge         
+#8 0.238   + gtk2                                             2.24.33  h280cfa0_4             conda-forge         
+#8 0.238   + ffmpeg                                             6.1.1  gpl_h853fe30_113       conda-forge         
+#8 0.238   + freeimage                                         3.18.0  hd1b7436_25            conda-forge         
+#8 0.238   + graphviz                                           9.0.0  h78e8752_1             conda-forge         
+#8 0.238   + packaging                                           26.3  pyhc364b38_0           conda-forge         
+#8 0.238   + setuptools                                        84.0.0  pyh332efcf_0           conda-forge         
+#8 0.238   + wheel                                             0.48.0  pyhd8ed1ab_0           conda-forge         
+#8 0.238   + pip                                               26.2.1  pyh8b19718_0           conda-forge         
+#8 0.238   + idna                                                3.20  pyh5ded981_0           conda-forge         
+#8 0.238   + aiohappyeyeballs                                   2.7.1  pyhd8ed1ab_0           conda-forge         
+#8 0.238   + attrs                                             26.1.0  pyhcf101f3_0           conda-forge         
+#8 0.238   + typing_extensions                                 4.16.0  pyhcf101f3_0           conda-forge         
+#8 0.238   + loguru                                             0.7.3  pyh707e725_0           conda-forge         
+#8 0.238   + six                                               1.17.0  pyhe01879c_1           conda-forge         
+#8 0.238   + ply                                                 3.11  pyhd8ed1ab_3           conda-forge         
+#8 0.238   + propcache                                          0.5.2  py311h3778330_0        conda-forge         
+#8 0.238   + multidict                                          6.7.1  py311h3778330_0        conda-forge         
+#8 0.238   + frozenlist                                         1.8.0  py311h52bc045_0        conda-forge         
+#8 0.238   + msgpack-python                                     1.2.2  py311h4c6fd42_2        conda-forge         
+#8 0.238   + pyyaml                                             6.0.3  py311h3778330_1        conda-forge         
+#8 0.238   + glib                                              2.80.2  hf974151_0             conda-forge         
+#8 0.238   + numpy                                              2.4.6  py311h2e04523_0        conda-forge         
+#8 0.238   + yarl                                              1.24.5  py311h3778330_0        conda-forge         
+#8 0.238   + gstreamer                                         1.22.9  h98fc4e7_0             conda-forge         
+#8 0.238   + scipy                                             1.17.1  py311hbe70eeb_1        conda-forge         
+#8 0.238   + gst-plugins-base                                  1.22.9  h8e1006c_0             conda-forge         
+#8 0.238   + qt-main                                           5.15.8  h5810be5_19            conda-forge         
+#8 0.238   + soqt                                               1.6.2  h154535a_2             conda-forge         
+#8 0.238   + pyside2                                           5.15.8  py311h1cd374f_4        conda-forge         
+#8 0.238   + qt-webengine                                      5.15.8  h7517aa4_5             conda-forge         
+#8 0.238   + pivy                                               0.6.8  py311h4dd048b_2        conda-forge         
+#8 0.238   + qt                                                5.15.8  hf11cfaa_0             conda-forge         
+#8 0.238   + aiosignal                                          1.4.0  pyhd8ed1ab_0           conda-forge         
+#8 0.238   + aiohttp                                           3.14.3  py311h55b9665_0        conda-forge         
+#8 0.238   + wslink                                             2.5.7  pyhd8ed1ab_0           conda-forge         
+#8 0.238   + vtk-base                                           9.2.6  qt_py311h1234567_223   conda-forge         
+#8 0.238   + vtk-io-ffmpeg                                      9.2.6  qt_py311h1234567_223   conda-forge         
+#8 0.238   + vtk                                                9.2.6  qt_py311h1234567_223   conda-forge         
+#8 0.238   + pcl                                               1.13.1  h4836831_3             conda-forge         
+#8 0.238   + occt                                               7.7.2  all_h4c9f3c6_201       conda-forge         
+#8 0.238   + gmsh                                              4.12.2  h6b98cf8_0             conda-forge         
+#8 0.238   + smesh                                            9.9.0.0  h31ffc25_8             conda-forge         
+#8 0.238   + freecad                                           0.21.2  py311h94c7332_1        conda-forge         
+#8 0.238 
+#8 0.238   Summary:
+#8 0.238 
+#8 0.238   Install: 272 packages
+#8 0.238 
+#8 0.238   Total download: 0 B
+#8 0.238 
+#8 0.238 ───────────────────────────────────────────────────────────────────────────────────────────────────────────
+#8 0.238 
+#8 0.238 
+#8 0.238 
+#8 0.238 Transaction starting
+#8 6.324 
+#8 6.750 
+#8 6.852 
+#8 10.01 
+#8 10.01 Transaction finished
+#8 10.01 
+#8 10.01 To activate this environment, use:
+#8 10.01 
+#8 10.01     micromamba activate base
+#8 10.01 
+#8 10.01 Or to execute a single command in this environment, use:
+#8 10.01 
+#8 10.01     micromamba run -n base mycommand
+#8 10.01 
+#8 10.03 Collect information..
+#8 10.03 Cleaning index cache..
+#8 10.03 Cleaning lock files..
+#8 10.03   Package file                                                       Size
+#8 10.03 ───────────────────────────────────────────────────────────────────────────
+#8 10.03   /opt/conda/pkgs
+#8 10.03 ───────────────────────────────────────────────────────────────────────────
+#8 10.03 
+#8 10.03   _openmp_mutex-4.5-20_gnu.conda                                     29kB
+#8 10.03   aiohappyeyeballs-2.7.1-pyhd8ed1ab_0.conda                          25kB
+#8 10.03   aiohttp-3.14.3-py311h55b9665_0.conda                                1MB
+#8 10.03   aiosignal-1.4.0-pyhd8ed1ab_0.conda                                 14kB
+#8 10.03   alsa-lib-1.2.16.1-h7cc23a3_1.conda                                595kB
+#8 10.03   aom-3.9.1-hac33072_0.conda                                          3MB
+#8 10.03   atk-1.0-2.38.0-h04ea711_2.conda                                   356kB
+#8 10.03   attrs-26.1.0-pyhcf101f3_0.conda                                    65kB
+#8 10.03   blosc-1.21.6-hef167b5_0.conda                                      49kB
+#8 10.03   bzip2-1.0.8-hda65f42_10.conda                                     258kB
+#8 10.03   c-ares-1.34.8-hebe6cf0_2.conda                                    229kB
+#8 10.03   ca-certificates-2026.7.22-hbd8a1cb_0.conda                        132kB
+#8 10.03   cairo-1.18.0-h3faef2a_0.conda                                     982kB
+#8 10.03   coin3d-4.0.2-ha2d195d_1.conda                                       3MB
+#8 10.03   curl-8.18.0-h4e3cde8_0.conda                                      190kB
+#8 10.03   dav1d-1.2.1-hd590300_0.conda                                      760kB
+#8 10.03   dbus-1.13.6-h5008d03_3.tar.bz2                                    619kB
+#8 10.03   double-conversion-3.3.1-h5888daf_0.conda                           70kB
+#8 10.03   eigen-3.4.0-h54a6638_2.conda                                        1MB
+#8 10.03   eigen-abi-3.4.0.100-h3bcb7cf_2.conda                               13kB
+#8 10.03   expat-2.5.0-hcb278e6_1.conda                                      137kB
+#8 10.03   ffmpeg-6.1.1-gpl_h853fe30_113.conda                                10MB
+#8 10.03   flann-1.9.2-h776a335_3.conda                                        2MB
+#8 10.03   fltk-1.3.9-hea138e6_0.conda                                         2MB
+#8 10.03   font-ttf-dejavu-sans-mono-2.37-hab24e00_0.tar.bz2                 397kB
+#8 10.03   font-ttf-inconsolata-3.000-h77eed37_0.tar.bz2                      97kB
+#8 10.03   font-ttf-source-code-pro-2.038-h77eed37_0.tar.bz2                 701kB
+#8 10.03   font-ttf-ubuntu-0.83-h77eed37_3.conda                               2MB
+#8 10.03   fontconfig-2.14.2-h14ed4e7_0.conda                                272kB
+#8 10.03   fonts-conda-ecosystem-1-0.tar.bz2                                   4kB
+#8 10.03   fonts-conda-forge-1-hc364b38_1.conda                                4kB
+#8 10.03   freecad-0.21.2-py311h94c7332_1.conda                               77MB
+#8 10.03   freeglut-3.2.2-hac7e632_2.conda                                   143kB
+#8 10.03   freeimage-3.18.0-hd1b7436_25.conda                                470kB
+#8 10.03   freetype-2.14.3-ha770c72_2.conda                                  175kB
+#8 10.03   fribidi-1.0.17-h7cc23a3_0.conda                                    64kB
+#8 10.03   frozenlist-1.8.0-py311h52bc045_0.conda                             54kB
+#8 10.03   gdk-pixbuf-2.42.12-hb9ae30d_0.conda                               528kB
+#8 10.03   gettext-0.25.1-h0e23cf9_2.conda                                   553kB
+#8 10.03   gettext-tools-0.25.1-h0e23cf9_2.conda                               4MB
+#8 10.03   giflib-6.1.3-hebe6cf0_2.conda                                      86kB
+#8 10.03   git-2.44.0-pl5321h709897a_0.conda                                  11MB
+#8 10.03   gl2ps-1.4.2-hae5d5c5_1.conda                                       74kB
+#8 10.03   glew-2.1.0-h9c3ff4c_2.tar.bz2                                     663kB
+#8 10.03   glib-2.80.2-hf974151_0.conda                                      600kB
+#8 10.03   glib-tools-2.80.2-hb6ce0ca_0.conda                                114kB
+#8 10.03   gmp-6.3.0-hfd2156b_3.conda                                        493kB
+#8 10.03   gmsh-4.12.2-h6b98cf8_0.conda                                        8MB
+#8 10.03   gnutls-3.7.9-hb077bed_0.conda                                       2MB
+#8 10.03   graphite2-1.3.15-h54a6638_1.conda                                 103kB
+#8 10.03   graphviz-9.0.0-h78e8752_1.conda                                     2MB
+#8 10.03   gst-plugins-base-1.22.9-h8e1006c_0.conda                            3MB
+#8 10.03   gstreamer-1.22.9-h98fc4e7_0.conda                                   2MB
+#8 10.03   gtk2-2.24.33-h280cfa0_4.conda                                       6MB
+#8 10.03   gts-0.7.6-h977cf35_4.conda                                        318kB
+#8 10.03   harfbuzz-9.0.0-hfac3d4d_0.conda                                     2MB
+#8 10.03   hdf4-4.2.15-h2a13503_7.conda                                      757kB
+#8 10.03   hdf5-1.14.3-nompi_h2d575fe_109.conda                                4MB
+#8 10.03   icu-73.2-h59595ed_0.conda                                          12MB
+#8 10.03   idna-3.20-pyh5ded981_0.conda                                      179kB
+#8 10.03   imath-3.2.2-hde8ca8f_0.conda                                      160kB
+#8 10.03   jasper-4.2.9-he3c4edf_0.conda                                     683kB
+#8 10.03   jsoncpp-1.9.5-h4bd325d_1.tar.bz2                                  195kB
+#8 10.03   jxrlib-1.1-hd590300_3.conda                                       239kB
+#8 10.03   keyutils-1.6.3-h7cc23a3_1.conda                                   135kB
+#8 10.03   krb5-1.21.3-h659f571_0.conda                                        1MB
+#8 10.03   lame-3.100-h166bdaf_1003.tar.bz2                                  508kB
+#8 10.03   lcms2-2.19.1-h9073bf1_3.conda                                     254kB
+#8 10.03   ld_impl_linux-64-2.46.1-default_hbd61a6d_102.conda                745kB
+#8 10.03   lerc-4.2.0-hdb68285_0.conda                                       271kB
+#8 10.03   libabseil-20240116.2-cxx17_he02047a_1.conda                         1MB
+#8 10.03   libaec-1.1.5-h088129d_0.conda                                      37kB
+#8 10.03   libasprintf-0.25.1-h0e23cf9_2.conda                                53kB
+#8 10.03   libasprintf-devel-0.25.1-h0e23cf9_2.conda                          36kB
+#8 10.03   libass-0.17.1-h8fe9dca_1.conda                                    127kB
+#8 10.03   libblas-3.11.0-11_h4a7cf45_openblas.conda                          18kB
+#8 10.03   libboost-1.82.0-h6fcfa73_6.conda                                    3MB
+#8 10.03   libcap-2.78-h084b8d7_1.conda                                      124kB
+#8 10.03   libcblas-3.11.0-11_h0358290_openblas.conda                         18kB
+#8 10.03   libclang-15.0.7-default_h127d8a8_5.conda                          133kB
+#8 10.03   libclang13-15.0.7-default_h5d6823c_5.conda                         10MB
+#8 10.03   libcups-2.3.3-hb8b1518_5.conda                                      5MB
+#8 10.03   libcurl-8.18.0-h4e3cde8_0.conda                                   463kB
+#8 10.03   libdeflate-1.25-hd45a770_1.conda                                   74kB
+#8 10.03   libdrm-2.4.129-h7cc23a3_0.conda                                   313kB
+#8 10.03   libedit-3.1.20250104-pl5321h373387f_1.conda                       135kB
+#8 10.03   libev-4.33-h280c20c_3.conda                                        43kB
+#8 10.03   libevent-2.1.12-h5348a74_2.conda                                  431kB
+#8 10.03   libexpat-2.5.0-hcb278e6_1.conda                                    78kB
+#8 10.03   libffi-3.4.6-h2dba641_1.conda                                      57kB
+#8 10.03   libflac-1.5.0-he200343_1.conda                                    425kB
+#8 10.03   libfreetype-2.14.3-ha770c72_2.conda                                 8kB
+#8 10.03   libfreetype6-2.14.3-h5e6c136_2.conda                              388kB
+#8 10.03   libgcc-16.2.0-ha9f2e26_6.conda                                      1MB
+#8 10.03   libgcc-ng-16.2.0-h69a702a_6.conda                                  28kB
+#8 10.03   libgd-2.3.3-h119a65a_9.conda                                      224kB
+#8 10.03   libgettextpo-0.25.1-h0e23cf9_2.conda                              187kB
+#8 10.03   libgettextpo-devel-0.25.1-h0e23cf9_2.conda                         38kB
+#8 10.03   libgfortran-16.2.0-h69a702a_6.conda                                28kB
+#8 10.03   libgfortran5-16.2.0-h6b99dfc_6.conda                                3MB
+#8 10.03   libglib-2.80.2-hf974151_0.conda                                     4MB
+#8 10.03   libglu-9.0.3-h5888daf_1.conda                                     325kB
+#8 10.03   libglvnd-1.7.0-ha4b6fd6_5.conda                                   134kB
+#8 10.03   libgomp-16.2.0-he0feb66_6.conda                                   640kB
+#8 10.03   libhwloc-2.11.2-default_he43201b_1000.conda                         2MB
+#8 10.03   libiconv-1.18-h0cb94f2_3.conda                                    789kB
+#8 10.03   libidn2-2.3.8-hfac485b_1.conda                                    139kB
+#8 10.03   libjpeg-turbo-3.2.0-hb03c661_1.conda                              650kB
+#8 10.03   liblapack-3.11.0-11_h47877c9_openblas.conda                        18kB
+#8 10.03   libllvm15-15.0.7-hb3ce162_4.conda                                  33MB
+#8 10.03   liblzma-5.8.3-hb03c661_1.conda                                    113kB
+#8 10.03   liblzma-devel-5.8.3-hb03c661_1.conda                              492kB
+#8 10.03   libnetcdf-4.9.2-nompi_h135f659_114.conda                          849kB
+#8 10.03   libnghttp2-1.68.1-h74cf4be_1.conda                                650kB
+#8 10.03   libnsl-2.0.1-hb9d3cd8_1.conda                                      34kB
+#8 10.03   libogg-1.3.5-hd0c01bc_1.conda                                     218kB
+#8 10.03   libopenblas-0.3.34-pthreads_hf13c14d_2.conda                        7MB
+#8 10.03   libopengl-1.7.0-ha4b6fd6_5.conda                                   51kB
+#8 10.03   libopenvino-2024.2.0-h2da1b83_1.conda                               5MB
+#8 10.03   libopenvino-auto-batch-plugin-2024.2.0-hb045406_1.conda           110kB
+#8 10.03   libopenvino-auto-plugin-2024.2.0-hb045406_1.conda                 232kB
+#8 10.03   libopenvino-hetero-plugin-2024.2.0-h5c03a75_1.conda               192kB
+#8 10.03   libopenvino-intel-cpu-plugin-2024.2.0-h2da1b83_1.conda             11MB
+#8 10.03   libopenvino-intel-gpu-plugin-2024.2.0-h2da1b83_1.conda              9MB
+#8 10.03   libopenvino-intel-npu-plugin-2024.2.0-he02047a_1.conda            344kB
+#8 10.03   libopenvino-ir-frontend-2024.2.0-h5c03a75_1.conda                 199kB
+#8 10.03   libopenvino-onnx-frontend-2024.2.0-h07e8aee_1.conda                 2MB
+#8 10.03   libopenvino-paddle-frontend-2024.2.0-h07e8aee_1.conda             688kB
+#8 10.03   libopenvino-pytorch-frontend-2024.2.0-he02047a_1.conda              1MB
+#8 10.03   libopenvino-tensorflow-frontend-2024.2.0-h39126c6_1.conda           1MB
+#8 10.03   libopenvino-tensorflow-lite-frontend-2024.2.0-he02047a_1.conda    475kB
+#8 10.03   libopus-1.6.1-hebe6cf0_1.conda                                    330kB
+#8 10.03   libpciaccess-0.19-hb03c661_1.conda                                 30kB
+#8 10.03   libpng-1.6.58-h922cc85_1.conda                                    317kB
+#8 10.03   libpq-16.12-hc183893_0.conda                                        3MB
+#8 10.03   libprotobuf-4.25.3-hd5b35b9_1.conda                                 3MB
+#8 10.03   libraw-0.22.2-h074291d_0.conda                                    743kB
+#8 10.03   librsvg-2.58.1-hadf69e7_0.conda                                     6MB
+#8 10.03   libsndfile-1.2.2-hc7d488a_2.conda                                 356kB
+#8 10.03   libspnav-1.1-h4ab18f5_2.conda                                      93kB
+#8 10.03   libsqlite-3.53.4-h0737f62_1.conda                                 969kB
+#8 10.03   libssh2-1.11.1-h6154650_1.conda                                   306kB
+#8 10.03   libstdcxx-16.2.0-h934c35e_6.conda                                   7MB
+#8 10.03   libstdcxx-ng-16.2.0-hdf11a46_6.conda                               29kB
+#8 10.03   libsystemd0-262-h26e0ef7_0.conda                                  573kB
+#8 10.03   libtasn1-4.21.0-hb03c661_1.conda                                  119kB
+#8 10.03   libtheora-1.1.1-h4ab18f5_1006.conda                               329kB
+#8 10.03   libtiff-4.7.2-hcc2c06a_1.conda                                    460kB
+#8 10.03   libunistring-0.9.10-h7f98852_0.tar.bz2                              1MB
+#8 10.03   libuuid-2.42.4-hcfc3c73_0.conda                                    34kB
+#8 10.03   libuv-1.52.1-h280c20c_1.conda                                     420kB
+#8 10.03   libva-2.21.0-h4ab18f5_2.conda                                     190kB
+#8 10.03   libvorbis-1.3.7-h54a6638_2.conda                                  286kB
+#8 10.03   libvpx-1.14.1-hac33072_0.conda                                      1MB
+#8 10.03   libwebp-1.6.0-hb3daedd_2.conda                                     93kB
+#8 10.03   libwebp-base-1.6.0-hd42ef1d_1.conda                               428kB
+#8 10.03   libxcb-1.15-h0b41bf4_0.conda                                      384kB
+#8 10.03   libxcrypt-4.4.38-h280c20c_0.conda                                 102kB
+#8 10.03   libxkbcommon-1.7.0-h662e7e4_0.conda                               594kB
+#8 10.03   libxml2-2.12.7-h4c95cb1_3.conda                                   706kB
+#8 10.03   libxslt-1.1.39-h76b75d6_0.conda                                   254kB
+#8 10.03   libzip-1.11.4-h6008cf6_0.conda                                    113kB
+#8 10.03   libzlib-1.3.2-h25fd6f3_3.conda                                     64kB
+#8 10.03   loguru-0.7.3-pyh707e725_0.conda                                    60kB
+#8 10.03   lz4-c-1.9.4-hcb278e6_0.conda                                      143kB
+#8 10.03   mpg123-1.32.9-h8142553_0.conda                                    487kB
+#8 10.03   msgpack-python-1.2.2-py311h4c6fd42_2.conda                        114kB
+#8 10.03   multidict-6.7.1-py311h3778330_0.conda                             101kB
+#8 10.03   mysql-common-8.0.33-hf1915f5_6.conda                              753kB
+#8 10.03   mysql-libs-8.0.33-hca2cd23_6.conda                                  2MB
+#8 10.03   ncurses-6.6-hdb14827_1.conda                                      911kB
+#8 10.03   nettle-3.9.1-h7ab15ed_0.conda                                       1MB
+#8 10.03   nlohmann_json-3.12.0-h54a6638_2.conda                             136kB
+#8 10.03   nodejs-22.6.0-h6d9b948_0.conda                                     21MB
+#8 10.03   nspr-4.40-h29cc59b_0.conda                                        231kB
+#8 10.03   nss-3.118-h445c969_0.conda                                          2MB
+#8 10.03   numpy-2.4.6-py311h2e04523_0.conda                                   9MB
+#8 10.03   occt-7.7.2-all_h4c9f3c6_201.conda                                  28MB
+#8 10.03   ocl-icd-2.3.4-hb03c661_1.conda                                    110kB
+#8 10.03   opencl-headers-2025.06.13-hecca717_0.conda                         56kB
+#8 10.03   openexr-3.4.15-ha9edf89_0.conda                                     1MB
+#8 10.03   openh264-2.4.1-h59595ed_0.conda                                   735kB
+#8 10.03   openjpeg-2.5.4-heb1ab33_2.conda                                   391kB
+#8 10.03   openjph-0.31.0-h8d634f6_0.conda                                   295kB
+#8 10.03   openssl-3.6.4-h781a0a9_0.conda                                      3MB
+#8 10.03   p11-kit-0.24.1-hc5aa10d_0.tar.bz2                                   5MB
+#8 10.03   packaging-26.3-pyhc364b38_0.conda                                 116kB
+#8 10.03   pango-1.54.0-h4c5309f_1.conda                                     447kB
+#8 10.03   pcl-1.13.1-h4836831_3.conda                                        20MB
+#8 10.03   pcre2-10.43-hcad00b1_0.conda                                      951kB
+#8 10.03   perl-5.44.0-0_h7cc23a3_perl5.conda                                 12MB
+#8 10.03   pip-26.2.1-pyh8b19718_0.conda                                       1MB
+#8 10.03   pivy-0.6.8-py311h4dd048b_2.tar.bz2                                  3MB
+#8 10.03   pixman-0.46.4-h54a6638_3.conda                                    377kB
+#8 10.03   ply-3.11-pyhd8ed1ab_3.conda                                        49kB
+#8 10.03   proj-9.3.1-h1d62c97_0.conda                                         3MB
+#8 10.03   propcache-0.5.2-py311h3778330_0.conda                              51kB
+#8 10.03   pthread-stubs-0.4-h7cc23a3_1004.conda                              10kB
+#8 10.03   pugixml-1.14-h59595ed_0.conda                                     115kB
+#8 10.03   pulseaudio-client-16.1-hb77b528_5.conda                           755kB
+#8 10.03   pyside2-5.15.8-py311h1cd374f_4.conda                               13MB
+#8 10.03   python-3.11.8-hab00c5b_0_cpython.conda                             31MB
+#8 10.03   python_abi-3.11-9_cp311.conda                                       7kB
+#8 10.03   pyyaml-6.0.3-py311h3778330_1.conda                                206kB
+#8 10.03   qhull-2020.2-h434a139_5.conda                                     553kB
+#8 10.03   qt-5.15.8-hf11cfaa_0.conda                                         17kB
+#8 10.03   qt-main-5.15.8-h5810be5_19.conda                                   61MB
+#8 10.03   qt-webengine-5.15.8-h7517aa4_5.conda                               58MB
+#8 10.03   rapidjson-1.1.0.post20250205-h54a6638_0.conda                     156kB
+#8 10.03   readline-8.3-hd6e31c0_1.conda                                     349kB
+#8 10.03   scipy-1.17.1-py311hbe70eeb_1.conda                                 17MB
+#8 10.03   setuptools-84.0.0-pyh332efcf_0.conda                              524kB
+#8 10.03   six-1.17.0-pyhe01879c_1.conda                                      18kB
+#8 10.03   smesh-9.9.0.0-h31ffc25_8.conda                                      5MB
+#8 10.03   snappy-1.2.2-h34e00bb_2.conda                                      46kB
+#8 10.03   soqt-1.6.2-h154535a_2.conda                                       315kB
+#8 10.03   sqlite-3.53.4-h6e79ffa_1.conda                                    206kB
+#8 10.03   svt-av1-2.1.0-hac33072_0.conda                                      3MB
+#8 10.03   tbb-2022.1.0-h4ce085d_0.conda                                     180kB
+#8 10.03   tbb-devel-2022.1.0-h1f99690_0.conda                                 1MB
+#8 10.03   tk-8.6.13-noxft_hd72426e_102.conda                                  3MB
+#8 10.03   typing_extensions-4.16.0-pyhcf101f3_0.conda                        53kB
+#8 10.03   tzdata-2026c-h151e31d_0.conda                                     119kB
+#8 10.03   utfcpp-4.09-ha770c72_0.conda                                       14kB
+#8 10.03   vtk-9.2.6-qt_py311h1234567_223.conda                               20kB
+#8 10.03   vtk-base-9.2.6-qt_py311h1234567_223.conda                          42MB
+#8 10.03   vtk-io-ffmpeg-9.2.6-qt_py311h1234567_223.conda                     78kB
+#8 10.03   wheel-0.48.0-pyhd8ed1ab_0.conda                                    35kB
+#8 10.03   wslink-2.5.7-pyhd8ed1ab_0.conda                                    37kB
+#8 10.03   x264-1!164.3095-h7cc23a3_3.conda                                  707kB
+#8 10.03   x265-3.5-h73f68a7_4.conda                                           2MB
+#8 10.03   xcb-util-0.4.0-hd590300_1.conda                                    20kB
+#8 10.03   xcb-util-image-0.4.0-h8ee46fc_1.conda                              24kB
+#8 10.03   xcb-util-keysyms-0.4.0-h8ee46fc_1.conda                            14kB
+#8 10.03   xcb-util-renderutil-0.3.9-hd590300_1.conda                         17kB
+#8 10.03   xcb-util-wm-0.4.1-h8ee46fc_1.conda                                 52kB
+#8 10.03   xerces-c-3.2.5-hac6953d_0.conda                                     2MB
+#8 10.03   xkeyboard-config-2.42-h4ab18f5_0.conda                            389kB
+#8 10.03   xorg-compositeproto-0.4.2-hb9d3cd8_1002.conda                      15kB
+#8 10.03   xorg-damageproto-1.2.1-hb9d3cd8_1003.conda                         28kB
+#8 10.03   xorg-fixesproto-5.0-hb9d3cd8_1003.conda                            11kB
+#8 10.03   xorg-inputproto-2.3.2-hb9d3cd8_1003.conda                          22kB
+#8 10.03   xorg-kbproto-1.0.7-hb9d3cd8_1003.conda                             30kB
+#8 10.03   xorg-libice-1.1.2-h280c20c_0.conda                                 63kB
+#8 10.03   xorg-libsm-1.2.6-h0d788c3_1.conda                                  31kB
+#8 10.03   xorg-libx11-1.8.9-h8ee46fc_0.conda                                828kB
+#8 10.03   xorg-libxau-1.0.12-h7cc23a3_2.conda                                19kB
+#8 10.03   xorg-libxcomposite-0.4.6-h0b41bf4_1.conda                          13kB
+#8 10.03   xorg-libxdamage-1.1.5-h7f98852_1.tar.bz2                           12kB
+#8 10.03   xorg-libxdmcp-1.1.5-h7cc23a3_2.conda                               23kB
+#8 10.03   xorg-libxext-1.3.4-h0b41bf4_2.conda                                50kB
+#8 10.03   xorg-libxfixes-5.0.3-h7f98852_1004.tar.bz2                         18kB
+#8 10.03   xorg-libxi-1.7.10-h4bc722e_1.conda                                 47kB
+#8 10.03   xorg-libxmu-1.1.3-h4ab18f5_1.conda                                 89kB
+#8 10.03   xorg-libxrandr-1.5.2-h7f98852_1.tar.bz2                            30kB
+#8 10.03   xorg-libxrender-0.9.11-hd590300_0.conda                            38kB
+#8 10.03   xorg-libxt-1.3.0-hd590300_1.conda                                 379kB
+#8 10.03   xorg-libxtst-1.2.5-h4bc722e_0.conda                                33kB
+#8 10.03   xorg-randrproto-1.5.0-hb9d3cd8_1002.conda                          36kB
+#8 10.03   xorg-recordproto-1.14.2-hb9d3cd8_1003.conda                        10kB
+#8 10.03   xorg-renderproto-0.11.1-hb9d3cd8_1003.conda                        12kB
+#8 10.03   xorg-util-macros-1.20.2-ha770c72_2.conda                           46kB
+#8 10.03   xorg-xextproto-7.3.0-hb9d3cd8_1004.conda                           31kB
+#8 10.03   xorg-xf86vidmodeproto-2.3.1-hb9d3cd8_1005.conda                    26kB
+#8 10.03   xorg-xproto-7.0.31-hb9d3cd8_1008.conda                             73kB
+#8 10.03   xz-5.8.3-ha02ee65_1.conda                                          24kB
+#8 10.03   xz-gpl-tools-5.8.3-ha02ee65_1.conda                                40kB
+#8 10.03   xz-tools-5.8.3-hb03c661_1.conda                                    96kB
+#8 10.03   yaml-0.2.5-hebe6cf0_3.conda                                        85kB
+#8 10.03   yarl-1.24.5-py311h3778330_0.conda                                 173kB
+#8 10.03   zlib-1.3.2-h25fd6f3_3.conda                                        96kB
+#8 10.03   zstd-1.5.7-hb78ec9c_7.conda                                       601kB
+#8 10.03 
+#8 10.03   /root/.mamba/pkgs
+#8 10.03 ───────────────────────────────────────────────────────────────────────────
+#8 10.03 
+#8 10.03 
+#8 10.03   
+#8 10.03 ───────────────────────────────────────────────────────────────────────────
+#8 10.03 
+#8 10.03   Total size:                                                       672MB
+#8 10.03 Cleaning tarballs..
+#8 10.11 Cleaning packages..
+#8 DONE 10.4s
+
+#9 [4/6] RUN apt-get update  && apt-get install -y --no-install-recommends         curl ca-certificates bash  && apt-get clean && rm -rf /var/lib/apt/lists/*
+#9 0.802 Get:1 http://deb.debian.org/debian bookworm InRelease [151 kB]
+#9 0.822 Get:2 http://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
+#9 0.831 Get:3 http://deb.debian.org/debian-security bookworm-security InRelease [34.8 kB]
+#9 0.854 Err:1 http://deb.debian.org/debian bookworm InRelease
+#9 0.854   At least one invalid signature was encountered.
+#9 0.878 Err:2 http://deb.debian.org/debian bookworm-updates InRelease
+#9 0.878   At least one invalid signature was encountered.
+#9 0.905 Err:3 http://deb.debian.org/debian-security bookworm-security InRelease
+#9 0.905   At least one invalid signature was encountered.
+#9 0.908 Reading package lists...
+#9 0.913 W: GPG error: http://deb.debian.org/debian bookworm InRelease: At least one invalid signature was encountered.
+#9 0.913 E: The repository 'http://deb.debian.org/debian bookworm InRelease' is not signed.
+#9 0.913 W: GPG error: http://deb.debian.org/debian bookworm-updates InRelease: At least one invalid signature was encountered.
+#9 0.913 E: The repository 'http://deb.debian.org/debian bookworm-updates InRelease' is not signed.
+#9 0.913 W: GPG error: http://deb.debian.org/debian-security bookworm-security InRelease: At least one invalid signature was encountered.
+#9 0.913 E: The repository 'http://deb.debian.org/debian-security bookworm-security InRelease' is not signed.
+#9 ERROR: process "/usr/local/bin/_dockerfile_shell.sh apt-get update  && apt-get install -y --no-install-recommends         curl ca-certificates bash  && apt-get clean && rm -rf /var/lib/apt/lists/*" did not complete successfully: exit code: 100
+------
+ > [4/6] RUN apt-get update  && apt-get install -y --no-install-recommends         curl ca-certificates bash  && apt-get clean && rm -rf /var/lib/apt/lists/*:
+0.878   At least one invalid signature was encountered.
+0.905 Err:3 http://deb.debian.org/debian-security bookworm-security InRelease
+0.905   At least one invalid signature was encountered.
+0.908 Reading package lists...
+0.913 W: GPG error: http://deb.debian.org/debian bookworm InRelease: At least one invalid signature was encountered.
+0.913 E: The repository 'http://deb.debian.org/debian bookworm InRelease' is not signed.
+0.913 W: GPG error: http://deb.debian.org/debian bookworm-updates InRelease: At least one invalid signature was encountered.
+0.913 E: The repository 'http://deb.debian.org/debian bookworm-updates InRelease' is not signed.
+0.913 W: GPG error: http://deb.debian.org/debian-security bookworm-security InRelease: At least one invalid signature was encountered.
+0.913 E: The repository 'http://deb.debian.org/debian-security bookworm-security InRelease' is not signed.
+------
+Dockerfile:15
+
+--------------------
+
+  14 |     
+
+  15 | >>> RUN apt-get update \
+
+  16 | >>>  && apt-get install -y --no-install-recommends \
+
+  17 | >>>         curl ca-certificates bash \
+
+  18 | >>>  && apt-get clean && rm -rf /var/lib/apt/lists/*
+
+  19 |     
+
+--------------------
+
+failed to solve: process "/usr/local/bin/_dockerfile_shell.sh apt-get update  && apt-get install -y --no-install-recommends         curl ca-certificates bash  && apt-get clean && rm -rf /var/lib/apt/lists/*" did not complete successfully: exit code: 100
+
+. Stderr: None. 
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 864, in _download_role_logs
+    await self.agent_environment.download_dir(
+    ...<2 lines>...
+    )
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker.py", line 1443, in download_dir
+    await self._platform.download_dir(source_dir, target_dir)
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker_unix.py", line 365, in download_dir
+    await self._archive_dir(service, source_dir, archive)
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker_unix.py", line 392, in _archive_dir
+    container = await self._resolve_service_container(service)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker_unix.py", line 263, in _resolve_service_container
+    raise RuntimeError(
+    ...<2 lines>...
+    )
+RuntimeError: Could not resolve container for compose service 'main' in project 'freecad-impeller__vxsbqta__env'.
+  1/1 Running trials... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:00:12 0:00:00
+adhoc • puku-cli • deepseek-v4p1-flash-1214
+┏━━━━━━━━┳━━━━━━━━━━━━┓
+┃ Trials ┃ Exceptions ┃
+┡━━━━━━━━╇━━━━━━━━━━━━┩
+│      0 │          1 │
+└────────┴────────────┘
+
+┏━━━━━━━━━━━━━━┳━━━━━━━┓
+┃ Exception    ┃ Count ┃
+┡━━━━━━━━━━━━━━╇━━━━━━━┩
+│ RuntimeError │     1 │
+└──────────────┴───────┘
+
+Job Info
+Total runtime: 12s
+Results written to 
+/data/home/puku-eval/jobs/puku-cli__freecad-impeller/result.json
+Inspect results by running `harbor view /data/home/puku-eval/jobs`
+Share results by running `harbor upload 
+/data/home/puku-eval/jobs/puku-cli__freecad-impeller`
+
+>>> EXIT 0: puku-cli__freecad-impeller (20:14:48Z)

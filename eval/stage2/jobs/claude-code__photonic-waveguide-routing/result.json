@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "id": "929d1c47-7d24-4489-a71c-283e1da0b75b",
+    "started_at": "2026-12-24T04:14:07.172451",
+    "updated_at": "2026-12-24T04:56:58.355725",
+    "finished_at": "2026-12-24T04:56:58.355725",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "claude-code__deepseek-v4p1-flash-1214__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 1.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "1.0": [
+                            "photonic-waveguide-routing__vK6JJgG"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 15904407,
+        "n_cache_tokens": 15487326,
+        "n_output_tokens": 400295,
+        "cost_usd": null
+    }
+}

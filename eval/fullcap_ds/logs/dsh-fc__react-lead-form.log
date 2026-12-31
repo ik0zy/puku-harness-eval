@@ -1,0 +1,24 @@
+>>> LAUNCH: dsh-fc__react-lead-form (cpus=2 eff_agent_to=3600s outer_to=5700s 2026-12-27T15:15:09Z)
+  1/1 Mean: 0.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:11:40 0:00:00
+adhoc • deepseek-harness • deepseek-v4p1-flash-1214
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 0.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 0.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 11m 40s
+Results written to 
+/data/home/puku-eval/jobs_fullcap_ds/dsh-fc__react-lead-form/result.json
+Inspect results by running `harbor view /data/home/puku-eval/jobs_fullcap_ds`
+Share results by running `harbor upload 
+/data/home/puku-eval/jobs_fullcap_ds/dsh-fc__react-lead-form`
+
+>>> EXIT 0: dsh-fc__react-lead-form (2026-12-27T15:26:52Z)

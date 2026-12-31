@@ -1,0 +1,42 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+
+# Large raw container artifacts (>100 MB single files) and VM backups
+anvil_backup_2026-12-25/
+eval/anvil_extras/
+
+# Exclude all raw agent trajectories, container artifacts, setup dirs, and failed/replaced scratch dirs
+**/agent/
+**/artifacts/
+**/setup/
+**/replaced_jobs/
+**/failed_nonroot_backup/
+**/oracle-*/
+**/oracle-*.log
+
+# Exclude verifier files that may leak hidden Terminal-Bench 4.1 pytest code/expected values or bulky binaries
+# (Keep verifier/reward.txt and verifier/reward.json needed by verify_audit.py)
+**/verifier/test-stdout.txt
+**/verifier/ctrf*.json
+**/verifier/reward-details.json
+**/verifier/reward_details.json
+**/verifier/trace_results.json
+**/verifier/*.png
+**/verifier/*.raw
+**/verifier/*.stderr
+**/verifier/*.stdout
+**/verifier/pnr_report.json
+
+# Exclude full third-party upstream Puku scripts (referenced via SHA-256 + reproduce_probe.py --fetch)
+evidence/licenses-and-manifests/install.sh
+evidence/licenses-and-manifests/puku-cli-bin-launcher.js
+
+# Binary/model weights and archives
+*.safetensors
+*.tar.gz
+*.tgz
+*.npy
+*.db

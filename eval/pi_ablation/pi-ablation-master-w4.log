@@ -1,0 +1,89 @@
+=== PI ABLATION START (2026-12-25T10:26:07Z) model_api=openai-completions max_output_tokens=32000 pi_version=1.11.0 STOP_BEFORE_EPOCH=1798199445 tasks=25 ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  44% /
+/dev/vdb         20G   18G  2.2G  90% /data
+>>> SKIP (already complete): pi-openai32k__sound-change-cascade
+>>> SKIP (already complete): pi-openai32k__risk-scorer-replay
+>>> SKIP (already complete): pi-openai32k__mp-checkpoint-consolidation
+>>> SKIP (already complete): pi-openai32k__rs-archive-clone
+>>> SKIP (already complete): pi-openai32k__batched-eval-parity
+>>> SKIP (already complete): pi-openai32k__photonic-waveguide-routing
+>>> SKIP (already complete): pi-openai32k__fin-saccr-rwa
+>>> SKIP (already complete): pi-openai32k__kv-live-surgery
+>>> SKIP (already complete): pi-openai32k__interleaved-vigenere
+>>> SKIP (already complete): pi-openai32k__retro-console-soc
+>>> SKIP (already complete): pi-openai32k__freight-dispatch-shift
+>>> SKIP (already complete): pi-openai32k__heat-pump-warranty
+>>> SKIP (already complete): pi-openai32k__shadow-relay
+>>> SKIP (already complete): pi-openai32k__production-planning
+
+>>> LAUNCH: pi-openai32k__foodstuff-beta-activity (cpus=2 host=4 eff_agent_to=3600s outer_to=5400s 2026-12-25T10:26:08Z)
+>>> RESULT: pi-openai32k__foodstuff-beta-activity rc=0 reward=0.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 2.623649, 'max_total_usd': 15.0, 'remaining_usd': 12.376351, 'total_requests': 934, 'error_requests': 12, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  44% /
+/dev/vdb         20G   18G  2.2G  90% /data
+
+>>> LAUNCH: pi-openai32k__music-harmony (cpus=2 host=4 eff_agent_to=3600s outer_to=5400s 2026-12-25T10:35:22Z)
+>>> RESULT: pi-openai32k__music-harmony rc=0 reward=0.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 2.691632, 'max_total_usd': 15.0, 'remaining_usd': 12.308368, 'total_requests': 961, 'error_requests': 12, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  44% /
+/dev/vdb         20G   18G  2.2G  90% /data
+
+>>> LAUNCH: pi-openai32k__ontology-kg-querying (cpus=2 host=4 eff_agent_to=3600s outer_to=6300s 2026-12-25T10:45:09Z)
+>>> RESULT: pi-openai32k__ontology-kg-querying rc=0 reward=0.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 2.913318, 'max_total_usd': 15.0, 'remaining_usd': 12.086682, 'total_requests': 1041, 'error_requests': 12, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  44% /
+/dev/vdb         20G   18G  2.2G  90% /data
+
+>>> LAUNCH: pi-openai32k__session-window-debug (cpus=2 host=4 eff_agent_to=3600s outer_to=5400s 2026-12-25T11:05:14Z)
+>>> RESULT: pi-openai32k__session-window-debug rc=0 reward=0.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 2.934601, 'max_total_usd': 15.0, 'remaining_usd': 12.065399, 'total_requests': 1045, 'error_requests': 12, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  44% /
+/dev/vdb         20G   18G  2.2G  90% /data
+
+>>> LAUNCH: pi-openai32k__embedding-drift-monitor (cpus=2 host=4 eff_agent_to=3600s outer_to=5400s 2026-12-25T11:10:14Z)
+>>> RESULT: pi-openai32k__embedding-drift-monitor rc=0 reward=1.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 2.982145, 'max_total_usd': 15.0, 'remaining_usd': 12.017855, 'total_requests': 1069, 'error_requests': 12, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  44% /
+/dev/vdb         20G   18G  2.2G  90% /data
+
+>>> LAUNCH: pi-openai32k__mvcc-lsm-compaction (cpus=2 host=4 eff_agent_to=3600s outer_to=5700s 2026-12-25T11:19:47Z)
+>>> RESULT: pi-openai32k__mvcc-lsm-compaction rc=0 reward=0.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 2.993034, 'max_total_usd': 15.0, 'remaining_usd': 12.006966, 'total_requests': 1075, 'error_requests': 12, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  44% /
+/dev/vdb         20G   18G  2.2G  90% /data
+
+>>> LAUNCH: pi-openai32k__react-lead-form (cpus=2 host=4 eff_agent_to=3600s outer_to=5700s 2026-12-25T11:28:07Z)
+>>> RESULT: pi-openai32k__react-lead-form rc=0 reward=1.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 3.104226, 'max_total_usd': 15.0, 'remaining_usd': 11.895774, 'total_requests': 1113, 'error_requests': 12, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  44% /
+/dev/vdb         20G   18G  2.2G  90% /data
+
+>>> LAUNCH: pi-openai32k__bun-sourcemap-leak (cpus=2 host=4 eff_agent_to=3600s outer_to=5400s 2026-12-25T11:39:49Z)
+>>> RESULT: pi-openai32k__bun-sourcemap-leak rc=0 reward=0.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 3.128542, 'max_total_usd': 15.0, 'remaining_usd': 11.871458, 'total_requests': 1123, 'error_requests': 12, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  44% /
+/dev/vdb         20G   18G  2.2G  90% /data
+
+>>> LAUNCH: pi-openai32k__cargo-flight-dispatch (cpus=2 host=4 eff_agent_to=3600s outer_to=5400s 2026-12-25T11:44:37Z)
+>>> RESULT: pi-openai32k__cargo-flight-dispatch rc=0 reward=0.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 3.161665, 'max_total_usd': 15.0, 'remaining_usd': 11.838335, 'total_requests': 1134, 'error_requests': 12, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.4G  44% /
+/dev/vdb         20G   18G  2.2G  90% /data
+
+>>> LAUNCH: pi-openai32k__glycan-ms2-elucidation (cpus=2 host=4 eff_agent_to=3600s outer_to=5400s 2026-12-25T11:50:32Z)
+>>> RESULT: pi-openai32k__glycan-ms2-elucidation rc=0 reward=0.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 3.625874, 'max_total_usd': 15.0, 'remaining_usd': 11.374126, 'total_requests': 1250, 'error_requests': 12, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.4G  44% /
+/dev/vdb         20G   18G  2.1G  90% /data
+=== WINDOW BOUNDARY REACHED (now=1798202428 >= stop=1798199445) at 2026-12-25T12:40:28Z ===

@@ -1,0 +1,24 @@
+>>> LAUNCH: puku-cli__risk-scorer-replay (10:00:10Z)
+  1/1 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:23:41 0:00:00
+adhoc • puku-cli • deepseek-v4p1-flash-1214
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 23m 41s
+Results written to 
+/data/home/puku-eval/jobs/puku-cli__risk-scorer-replay/result.json
+Inspect results by running `harbor view /data/home/puku-eval/jobs`
+Share results by running `harbor upload 
+/data/home/puku-eval/jobs/puku-cli__risk-scorer-replay`
+
+>>> EXIT 0: puku-cli__risk-scorer-replay (10:23:56Z)

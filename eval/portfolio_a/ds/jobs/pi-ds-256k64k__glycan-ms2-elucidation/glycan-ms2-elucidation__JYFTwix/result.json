@@ -1,0 +1,147 @@
+{
+    "schema_version": 1,
+    "id": "9271920a-6a84-479b-b767-85903309895e",
+    "task_name": "terminal-bench/glycan-ms2-elucidation",
+    "trial_name": "glycan-ms2-elucidation__JYFTwix",
+    "trial_uri": "file:///data/home/puku-eval/jobs_portfolio_a_ds/pi-ds-256k64k__glycan-ms2-elucidation/glycan-ms2-elucidation__JYFTwix",
+    "task_id": {
+        "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/glycan-ms2-elucidation"
+    },
+    "source": null,
+    "task_checksum": "a9352527eb8c29995e10a26ca7bd988d0ad0f5ebab85363028c1009670e98267",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/glycan-ms2-elucidation",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "glycan-ms2-elucidation__JYFTwix",
+        "trials_dir": "/data/home/puku-eval/jobs_portfolio_a_ds/pi-ds-256k64k__glycan-ms2-elucidation",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": 0.125,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "pi_fixed:PiFixed",
+            "import_path": null,
+            "model_name": "openai/deepseek-v4p1-flash-1214",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "version": "1.11.0",
+                "model_api": "openai-completions",
+                "context_window": 262144,
+                "max_output_tokens": 64000,
+                "base_url": "http://172.17.0.1:18787/run/pi-ds-256k64k__glycan-ms2-elucidation/v1",
+                "reasoning_effort": "max"
+            },
+            "env": {
+                "OPENAI_API_KEY": "dumm****oxy"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "e66b6de8-4d48-474b-a49c-39ba02375fb5",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "pi",
+        "version": "1.11.0",
+        "model_info": {
+            "name": "deepseek-v4p1-flash-1214",
+            "provider": "openai"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 5461553,
+        "n_cache_tokens": 5104542,
+        "n_output_tokens": 207426,
+        "cost_usd": null,
+        "model_usage": {
+            "harbor-endpoint/deepseek-v4p1-flash-1214": {
+                "n_input_tokens": 5461553,
+                "n_cache_tokens": 5104542,
+                "n_output_tokens": 207426,
+                "cost_usd": null
+            }
+        },
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-12-26T01:37:31.952199Z",
+    "finished_at": "2026-12-26T02:00:47.459471Z",
+    "environment_setup": {
+        "started_at": "2026-12-26T01:37:31.965388Z",
+        "finished_at": "2026-12-26T01:37:48.289786Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-26T01:37:48.289874Z",
+        "finished_at": "2026-12-26T01:38:02.380411Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-26T01:38:02.380721Z",
+        "finished_at": "2026-12-26T01:59:39.665273Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-26T01:59:51.902851Z",
+        "finished_at": "2026-12-26T02:00:47.459452Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

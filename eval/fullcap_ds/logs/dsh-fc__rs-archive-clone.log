@@ -1,0 +1,30 @@
+>>> LAUNCH: dsh-fc__rs-archive-clone (cpus=4 eff_agent_to=3600s outer_to=6000s 2026-12-26T22:19:08Z)
+  1/1 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1:01:24 0:00:00
+adhoc • deepseek-harness • deepseek-v4p1-flash-1214
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          1 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     1 │
+└────────┴───────┘
+
+┏━━━━━━━━━━━━━━━━━━━┳━━━━━━━┓
+┃ Exception         ┃ Count ┃
+┡━━━━━━━━━━━━━━━━━━━╇━━━━━━━┩
+│ AgentTimeoutError │     1 │
+└───────────────────┴───────┘
+
+Job Info
+Total runtime: 1h 1m 24s
+Results written to 
+/data/home/puku-eval/jobs_fullcap_ds/dsh-fc__rs-archive-clone/result.json
+Inspect results by running `harbor view /data/home/puku-eval/jobs_fullcap_ds`
+Share results by running `harbor upload 
+/data/home/puku-eval/jobs_fullcap_ds/dsh-fc__rs-archive-clone`
+
+>>> EXIT 0: dsh-fc__rs-archive-clone (2026-12-26T23:20:36Z)

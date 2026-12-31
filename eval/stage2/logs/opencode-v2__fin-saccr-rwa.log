@@ -1,0 +1,30 @@
+>>> LAUNCH: opencode-v2__fin-saccr-rwa (16:28:26Z)
+  1/1 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:14:47 0:00:00
+adhoc • opencode-v2 • deepseek-v4p1-flash-1214
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          1 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     1 │
+└────────┴───────┘
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━┓
+┃ Exception                 ┃ Count ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━┩
+│ NonZeroAgentExitCodeError │     1 │
+└───────────────────────────┴───────┘
+
+Job Info
+Total runtime: 14m 47s
+Results written to 
+/data/home/puku-eval/jobs/opencode-v2__fin-saccr-rwa/result.json
+Inspect results by running `harbor view /data/home/puku-eval/jobs`
+Share results by running `harbor upload 
+/data/home/puku-eval/jobs/opencode-v2__fin-saccr-rwa`
+
+>>> EXIT 0: opencode-v2__fin-saccr-rwa (16:43:17Z)

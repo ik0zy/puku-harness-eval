@@ -1,0 +1,10 @@
+{
+  "installMethod": "native",
+  "autoUpdates": false,
+  "autoUpdatesProtectedForNative": true,
+  "firstStartTime": "2026-12-23T10:57:01.951Z",
+  "opusProMigrationComplete": true,
+  "sonnet1m45MigrationComplete": true,
+  "hasResetAutoModeOptInForDefaultOffer": true,
+  "migrationVersion": 17
+}

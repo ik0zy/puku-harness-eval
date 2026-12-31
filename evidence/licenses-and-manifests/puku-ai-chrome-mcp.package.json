@@ -1,0 +1,62 @@
+{
+  "name": "@puku-ai/chrome-mcp",
+  "version": "0.0.2",
+  "description": "MCP server for Puku in Chrome. Talks to the puku-cli native host over a length-prefixed Unix socket.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "clean": "node scripts/clean.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "bun test src",
+    "build:js": "node scripts/build-js.mjs",
+    "build:types": "node scripts/build-types.mjs",
+    "build": "npm run clean && npm run build:js && npm run build:types",
+    "build:local": "node scripts/build-local.mjs",
+    "pack:verify": "node scripts/verify-package.mjs",
+    "test:dist": "bun test test/dist.test.ts",
+    "verify": "npm run typecheck && npm run test && npm run build && npm run test:dist && npm run pack:verify",
+    "prepublishOnly": "npm run verify"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "keywords": [
+    "mcp",
+    "chrome",
+    "browser",
+    "automation",
+    "puku"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.29.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.0",
+    "esbuild": "^0.28.2",
+    "rollup": "^4.68.8",
+    "rollup-plugin-dts": "^6.5.1",
+    "typescript": "~5.9.3"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "packageManager": "bun@1.4.3"
+}

@@ -1,0 +1,26 @@
+>>> LAUNCH: puku-cli-vanilla__retro-console-soc (cpus=2 eff_agent_to=3600s outer_to=6000s 2026-12-28T05:37:04Z)
+  1/1 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:26:20 0:00:00
+adhoc • puku-cli • deepseek-v4p1-flash-1214
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 26m 21s
+Results written to 
+/data/home/puku-eval/jobs_puku_vanilla_ds/puku-cli-vanilla__retro-console-soc/re
+sult.json
+Inspect results by running `harbor view 
+/data/home/puku-eval/jobs_puku_vanilla_ds`
+Share results by running `harbor upload 
+/data/home/puku-eval/jobs_puku_vanilla_ds/puku-cli-vanilla__retro-console-soc`
+
+>>> EXIT 0: puku-cli-vanilla__retro-console-soc (2026-12-28T06:03:30Z)

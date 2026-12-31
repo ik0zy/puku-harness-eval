@@ -1,0 +1,33 @@
+Traceback (most recent call last):
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/single_step.py", line 77, in _run_agent
+    await self._run_agent_phase(
+    ...<5 lines>...
+    )
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 808, in _run_agent_phase
+    await wait_for_real_time(
+    ...<6 lines>...
+    )
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/deadline.py", line 56, in wait_for_real_time
+    result = await aw
+             ^^^^^^^^
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/agents/installed/base.py", line 202, in wrapper
+    return await fn(self, instruction, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/agents/installed/opencode_v2.py", line 421, in run
+    await self.exec_as_agent(
+    ...<8 lines>...
+    )
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/agents/installed/base.py", line 1126, in exec_as_agent
+    return await self._exec(
+           ^^^^^^^^^^^^^^^^^
+        environment, command, env=env, cwd=cwd, timeout_sec=timeout_sec
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/agents/installed/base.py", line 1093, in _exec
+    raise self._classify_exec_error(command, result)
+harbor.agents.installed.base.NonZeroAgentExitCodeError: Command failed (exit 1): set -o pipefail; /home/agent/.harbor/agents/opencode-v2/node_modules/.bin/opencode run --standalone --model='anthropic/deepseek-v4p1-flash-1214#max' --format=json --thinking --auto 2>&1 </tmp/opencode-v2-instruction-8df82bd74e1a4d239077c27cdd764f45.txt | stdbuf -oL tee /logs/agent/opencode-v2.txt
+stdout: {"type":"step_start","timestamp":1798133104077,"sessionID":"ses_d56ea45dbffeiBBIDjj4Ap76BS","part":{"id":"prt_2a915bdcd001sBVsW20UFbvpGo","sessionID":"ses_d56ea45dbffeiBBIDjj4Ap76BS","messageID":"msg_2a915bbc10017CtKFzmPMlQFzz","type":"step-start"}}
+ ... [1645270 chars truncated] ... pt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\"/v1/messages?__cf_chl_rt_tk=CogQLPhF4gp0OTieu_t1v2BpKKJdIrncmHTzC-F99XOhcf6pjCsVfoZYNHdP6reO1OB2IF_do9x6PbIu_8IHfW9xdmFG-CKirpu836qI79vQuehBKvJLbwObq1omhPVNf7b-GG6nM6gyd_DLvGpqaUxZi99bLRrB3Y-QnoAwYOawiDlY_OimBcLbkdOpgNaTK34\"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></body></html>"}}}
+
+stderr: None

@@ -1,0 +1,36 @@
+Traceback (most recent call last):
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/single_step.py", line 77, in _run_agent
+    await self._run_agent_phase(
+    ...<5 lines>...
+    )
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 808, in _run_agent_phase
+    await wait_for_real_time(
+    ...<6 lines>...
+    )
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/deadline.py", line 56, in wait_for_real_time
+    result = await aw
+             ^^^^^^^^
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/agents/installed/base.py", line 202, in wrapper
+    return await fn(self, instruction, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/home/puku-eval/puku_harbor_agent.py", line 189, in run
+    await self.exec_as_agent(
+    ...<8 lines>...
+    )
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/agents/installed/base.py", line 1126, in exec_as_agent
+    return await self._exec(
+           ^^^^^^^^^^^^^^^^^
+        environment, command, env=env, cwd=cwd, timeout_sec=timeout_sec
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/agents/installed/base.py", line 1093, in _exec
+    raise self._classify_exec_error(command, result)
+harbor.agents.installed.base.OutputTokenExceededError: Command failed (exit 1): export PATH="$HOME/.local/bin:$PATH"; { rm -f /tmp/puku-instruction-997beceac07449e8a55b6b1fb05cb14c.txt 2>/dev/null; puku-cli --verbose --output-format=stream-json --god-mode --model puku-ai-2.8 --effort max --print 2>&1; } </tmp/puku-instruction-997beceac07449e8a55b6b1fb05cb14c.txt | tee /logs/agent/puku-cli.txt
+stdout: 
+⚠ Sandbox disabled: Sandbox is not enabled in settings
+  Commands will run WITHOUT sandboxing. Network and filesystem restrictions will NOT be enforced.
+
+{"type":"system","subtype":"init","cwd":"/app","session_id":"d02c57cb-8d90-4388-8788-55cd3c68c5 ... [194743 chars truncated] ... :"d02c57cb-8d90-4388-8788-55cd3c68c588","total_cost_usd":13.878758999999995,"usage":{"input_tokens":156347,"cache_creation_input_tokens":0,"cache_read_input_tokens":1676522,"output_tokens":487233,"server_tool_use":{"web_search_requests":0,"web_fetch_requests":0},"service_tier":"standard","cache_creation":{"ephemeral_1h_input_tokens":0,"ephemeral_5m_input_tokens":0},"inference_geo":"","iterations":[],"speed":"standard"},"modelUsage":{"puku-ai-2.8":{"inputTokens":167213,"outputTokens":488002,"cacheReadInputTokens":1685288,"cacheCreationInputTokens":0,"webSearchRequests":0,"costUSD":13.878758999999995,"contextWindow":500000,"maxOutputTokens":32000}},"permission_denials":[],"fast_mode_state":"off","uuid":"1f63cf9d-c199-4534-af27-4debedbcb6c6"}
+
+stderr: None

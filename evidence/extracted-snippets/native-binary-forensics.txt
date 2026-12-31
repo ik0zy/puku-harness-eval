@@ -1,0 +1,51 @@
+=== PUKU CLI NATIVE BINARY FORENSIC EXTRACT ===
+File: ~/.local/share/puku-cli/versions/1.8.71
+Size: 102,111,200 bytes
+Last 64 bytes (repr): b'\x11\x00\x00\x00\x03\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\xee\x0c\x16\x06\x00\x00\x00\x00n\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+
+=== BYTE-STRING COUNTS ===
+  ---- Bun! ----                               : 2
+  BUN_                                         : 199
+  /$bunfs/                                     : 23
+  tengu_                                       : 0
+  CLAUDE_CODE                                  : 1
+  CLAUDE.md                                    : 12
+  claude mcp add                               : 8
+  artifactory.infra.ant.dev                    : 3
+  USER_TYPE==="ant"                            : 206
+  Capybara                                     : 2
+  puku-opus-4-6                                : 2
+  anthropic                                    : 190
+  Anthropic                                    : 19
+  anthropic/maxResultSizeChars                 : 1
+  mcp__claude_ai_Slack__slack_send_message     : 1
+  claude_code.                                 : 1
+  claude_code_guest_pass                       : 3
+  /api/claude_code/policy_limits               : 1
+  /api/claude_code/settings                    : 1
+  /api/claude_code_grove                       : 1
+  kairos                                       : 4
+  undercover                                   : 0
+  autoUpdatesProtectedForNative                : 5
+  api-cli.puku.sh                              : 4
+  puku-cli                                     : 851
+  puku_cli.                                    : 17
+  puku-ai-2.8                                  : 34
+  PUKU_API_KEY                                 : 4
+  PUKU_AI_BASE_URL                             : 10
+  PUKU_CLI_SIMPLE                              : 15
+  PUKU_CLI_ADDITIONAL_DIRECTORIES_CLAUDE_MD    : 1
+  OPENAI_API_KEY                               : 3
+  ollama                                       : 1
+  deepseek                                     : 13
+  opencode                                     : 1
+  TodoWrite                                    : 7
+  ExitPlanMode                                 : 11
+  NotebookEdit                                 : 6
+  AskUserQuestion                              : 34
+  createClaudeForChromeMcpServer               : 0
+
+=== VENDOR DIRECTORY (~/.local/share/puku-cli/versions/vendor) ===
+  java-proxy-agent/srt-proxy-agent.jar  (12,078 bytes)
+  ripgrep/x64-linux/rg  (6,597,984 bytes)
+  seccomp/x64/apply-seccomp  (755,720 bytes)

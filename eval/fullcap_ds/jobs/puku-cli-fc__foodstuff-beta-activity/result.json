@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "id": "41954884-6dcd-4cb9-9086-107eb6b3da5a",
+    "started_at": "2026-12-27T04:32:24.433054",
+    "updated_at": "2026-12-27T04:42:38.613952",
+    "finished_at": "2026-12-27T04:42:38.613952",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "puku-cli__deepseek-v4p1-flash-1214__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "foodstuff-beta-activity__SFqvr29"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 187323,
+        "n_cache_tokens": 1675076,
+        "n_output_tokens": 124803,
+        "cost_usd": null
+    }
+}

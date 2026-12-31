@@ -1,0 +1,138 @@
+=== puku-cli agents --help ===
+Usage: puku-cli agents [options]
+
+List configured agents
+
+Options:
+  -h, --help                   Display help for command
+  --setting-sources <sources>  Comma-separated list of setting sources to load
+                               (user, project, local).
+
+=== puku-cli auth --help ===
+Usage: puku-cli auth [options] [command]
+
+Manage authentication
+
+Options:
+  -h, --help        Display help for command
+
+Commands:
+  help [command]    display help for command
+  login             Sign in to your Puku AI account
+  logout            Log out from your Puku AI account
+  status [options]  Show authentication status
+
+=== puku-cli auto-mode --help ===
+Usage: puku-cli auto-mode [options] [command]
+
+Inspect auto mode classifier configuration
+
+Options:
+  -h, --help          Display help for command
+
+Commands:
+  config              Print the effective auto mode config as JSON: your
+                      settings where set, defaults otherwise
+  critique [options]  Get AI feedback on your custom auto mode rules
+  defaults            Print the default auto mode environment, allow, and deny
+                      rules as JSON
+  help [command]      display help for command
+  test [options]      Run the auto-mode classifier against a synthetic action
+                      and print the verdict
+
+=== puku-cli doctor --help ===
+Usage: puku-cli doctor [options]
+
+Check the health of your Puku auto-updater. Note: The workspace trust dialog is
+skipped and stdio servers from .mcp.json are spawned for health checks. Only
+use this command in directories you trust.
+
+Options:
+  -h, --help  Display help for command
+
+=== puku-cli install --help ===
+Usage: puku-cli install [options] [target]
+
+Install Puku native build. Use [target] to specify version (stable, latest, or
+specific version)
+
+Options:
+  --force     Force installation even if already installed
+  -h, --help  Display help for command
+
+=== puku-cli mcp --help ===
+Usage: puku-cli mcp [options] [command]
+
+Configure and manage MCP servers
+
+Options:
+  -h, --help                                     Display help for command
+
+Commands:
+  add [options] <name> <commandOrUrl> [args...]  Add an MCP server to puku-cli.
+  
+  Examples:
+    # Add HTTP server:
+    claude mcp add --transport http sentry https://mcp.sentry.dev/mcp
+  
+    # Add HTTP server with headers:
+    claude mcp add --transport http corridor https://app.corridor.dev/api/mcp --header "Authorization: Bearer ..."
+  
+    # Add stdio server with environment variables:
+    claude mcp add -e API_KEY=xxx my-server -- npx my-mcp-server
+  
+    # Add stdio server with subprocess flags:
+    claude mcp add my-server -- my-command --some-flag arg1
+  add-from-puku-desktop [options]                Import MCP servers from Puku Desktop (Mac and WSL only)
+  add-json [options] <name> <json>               Add an MCP server (stdio or SSE) with a JSON string
+  doctor [options] [name]                        Diagnose MCP configuration, precedence, disabled/pending state, and connection health. Note: unless --config-only is used, stdio servers may be spawned and remote servers may be contacted. Only use this command in directories you trust.
+  get <name>                                     Get details about an MCP server. Note: The workspace trust dialog is skipped and stdio servers from .mcp.json are spawned for health checks. Only use this command in directories you trust.
+  help [command]                                 display help for command
+  list                                           List configured MCP servers. Note: The workspace trust dialog is skipped and stdio servers from .mcp.json are spawned for health checks. Only use this command in directories you trust.
+  remove [options] <name>                        Remove an MCP server
+  reset-project-choices                          Reset all approved and rejected project-scoped (.mcp.json) servers within this project
+  serve [options]                                Start the Puku MCP server
+
+=== puku-cli plugin --help ===
+Usage: puku-cli plugin|plugins [options] [command]
+
+Manage Puku plugins
+
+Options:
+  -h, --help                           Display help for command
+
+Commands:
+  disable [options] [plugin]           Disable an enabled plugin
+  enable [options] <plugin>            Enable a disabled plugin
+  help [command]                       display help for command
+  install|i [options] <plugin>         Install a plugin from available
+                                       marketplaces (use plugin@marketplace for
+                                       specific marketplace)
+  list [options]                       List installed plugins
+  marketplace                          Manage Puku marketplaces
+  uninstall|remove [options] <plugin>  Uninstall an installed plugin
+  update [options] <plugin>            Update a plugin to the latest version
+                                       (restart required to apply)
+  validate [options] <path>            Validate a plugin or marketplace
+                                       manifest
+
+=== puku-cli setup-token --help ===
+Usage: puku-cli setup-token [options]
+
+Set up a long-lived authentication token (requires Puku subscription)
+
+Options:
+  -h, --help  Display help for command
+
+=== puku-cli update --help ===
+Usage: puku-cli update|upgrade [options]
+
+Check for updates and install if available
+
+Options:
+  -c, --channel <ch>       Override autoUpdatesChannel for this run
+                           (latest|stable)
+  -h, --help               Display help for command
+  -V, --pin-version <ver>  Pin a specific version (e.g. v1.8.41). Bypasses the
+                           production-shape guard.
+

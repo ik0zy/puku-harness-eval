@@ -1,0 +1,147 @@
+{
+    "schema_version": 1,
+    "id": "ebd358f3-8759-4b45-8c64-c1fbc44d57f6",
+    "task_name": "terminal-bench/freight-dispatch-shift",
+    "trial_name": "freight-dispatch-shift__6rk7bFP",
+    "trial_uri": "file:///data/home/puku-eval/jobs_portfolio_a_ds/pi-ds-256k64k__freight-dispatch-shift/freight-dispatch-shift__6rk7bFP",
+    "task_id": {
+        "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/freight-dispatch-shift"
+    },
+    "source": null,
+    "task_checksum": "13e7cd814fedd855c45e55d1b37ea9bd4bd437ecaf3dc6926a0eac75ef202616",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/freight-dispatch-shift",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "freight-dispatch-shift__6rk7bFP",
+        "trials_dir": "/data/home/puku-eval/jobs_portfolio_a_ds/pi-ds-256k64k__freight-dispatch-shift",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": 0.125,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "pi_fixed:PiFixed",
+            "import_path": null,
+            "model_name": "openai/deepseek-v4p1-flash-1214",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "version": "1.11.0",
+                "model_api": "openai-completions",
+                "context_window": 262144,
+                "max_output_tokens": 64000,
+                "base_url": "http://172.17.0.1:18787/run/pi-ds-256k64k__freight-dispatch-shift/v1",
+                "reasoning_effort": "max"
+            },
+            "env": {
+                "OPENAI_API_KEY": "dumm****oxy"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "ace338f2-e88d-4ed8-a8b4-e3e30feee8ab",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "pi",
+        "version": "1.11.0",
+        "model_info": {
+            "name": "deepseek-v4p1-flash-1214",
+            "provider": "openai"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 37720,
+        "n_cache_tokens": 26286,
+        "n_output_tokens": 64754,
+        "cost_usd": null,
+        "model_usage": {
+            "harbor-endpoint/deepseek-v4p1-flash-1214": {
+                "n_input_tokens": 37720,
+                "n_cache_tokens": 26286,
+                "n_output_tokens": 64754,
+                "cost_usd": null
+            }
+        },
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-12-26T01:22:42.112554Z",
+    "finished_at": "2026-12-26T01:29:48.239543Z",
+    "environment_setup": {
+        "started_at": "2026-12-26T01:22:42.147019Z",
+        "finished_at": "2026-12-26T01:23:31.222100Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-26T01:23:31.222172Z",
+        "finished_at": "2026-12-26T01:23:45.466236Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-26T01:23:45.466526Z",
+        "finished_at": "2026-12-26T01:28:24.644161Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-26T01:28:45.968467Z",
+        "finished_at": "2026-12-26T01:29:48.239522Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

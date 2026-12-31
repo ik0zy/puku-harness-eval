@@ -1,0 +1,26 @@
+>>> LAUNCH: puku-cli-luna__batched-eval-parity (cpus=2 eff_agent_to=3600s outer_to=5700s 2026-12-25T17:03:13Z)
+  1/1 Mean: 0.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:06:56 0:00:00
+adhoc • puku-cli • gpt-6-luna
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 0.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 0.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 6m 56s
+Results written to 
+/data/home/puku-eval/jobs_portfolio_a_luna/puku-cli-luna__batched-eval-parity/re
+sult.json
+Inspect results by running `harbor view 
+/data/home/puku-eval/jobs_portfolio_a_luna`
+Share results by running `harbor upload 
+/data/home/puku-eval/jobs_portfolio_a_luna/puku-cli-luna__batched-eval-parity`
+
+>>> EXIT 0: puku-cli-luna__batched-eval-parity (2026-12-25T17:10:14Z)

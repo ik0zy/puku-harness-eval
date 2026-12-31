@@ -1,0 +1,10 @@
+>>> TASK CONFIG: session-window-debug (cpus=2 host=4 eff_agent_to=3600s ver_to=300s mult=0.125 conc=4 oracle_to=2100s harness_to=5400s)
+>>> DONE: puku-cli__session-window-debug (rc=0)
+=== TASK session-window-debug SUMMARY (16:02:13Z) ===
+  puku-cli__session-window-debug: reward=0.0 errors=0 completed=1 exc=None
+=== PROXY STATS ===
+{'total_usd': 1.130802, 'max_total_usd': 58.0, 'remaining_usd': 56.869198, 'total_requests': 900, 'error_requests': 15, 'blocked_budget': 0}
+=== DISK BEFORE PRUNE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  8.1G  6.8G  55% /
+/dev/vdb         20G   16G  3.7G  82% /data

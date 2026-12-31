@@ -1,0 +1,1250 @@
+{
+  "status": "PASS",
+  "evidence_checksums": {
+    "verified_files": 0,
+    "skipped_machine_local": 10,
+    "mismatches": []
+  },
+  "trajectory_checksum_entries": 652,
+  "budget_reconciliation": {
+    "log_count": 8,
+    "grand_total_usd": 69.990566,
+    "grand_inference_requests": 28988,
+    "grand_count_tokens_requests": 85,
+    "est_remaining_of_75_usd": 5.009434,
+    "logs": [
+      {
+        "file": "eval/fullcap_ds/fullcap_ds-proxy.jsonl",
+        "usd": 25.837623,
+        "inference_requests": 8521,
+        "count_tokens_requests": 12,
+        "errors": 5,
+        "http_400": 1,
+        "http_403": 0,
+        "http_429": 0,
+        "http_499": 4,
+        "http_502": 0,
+        "retries": 7
+      },
+      {
+        "file": "eval/fullcap_smoke/fullcap_smoke-proxy.jsonl",
+        "usd": 0.013137,
+        "inference_requests": 30,
+        "count_tokens_requests": 0,
+        "errors": 5,
+        "http_400": 0,
+        "http_403": 0,
+        "http_429": 0,
+        "http_499": 0,
+        "http_502": 5,
+        "retries": 0
+      },
+      {
+        "file": "eval/pi_ablation/pi-openai32k-proxy.jsonl",
+        "usd": 3.646595,
+        "inference_requests": 1253,
+        "count_tokens_requests": 0,
+        "errors": 12,
+        "http_400": 0,
+        "http_403": 10,
+        "http_429": 0,
+        "http_499": 0,
+        "http_502": 2,
+        "retries": 0
+      },
+      {
+        "file": "eval/pilot/pilot-proxy.jsonl",
+        "usd": 3.785711,
+        "inference_requests": 1583,
+        "count_tokens_requests": 0,
+        "errors": 39,
+        "http_400": 2,
+        "http_403": 32,
+        "http_429": 0,
+        "http_499": 0,
+        "http_502": 5,
+        "retries": 0
+      },
+      {
+        "file": "eval/portfolio_a/ds/ds-proxy.jsonl",
+        "usd": 7.287467,
+        "inference_requests": 2347,
+        "count_tokens_requests": 0,
+        "errors": 4,
+        "http_400": 0,
+        "http_403": 2,
+        "http_429": 0,
+        "http_499": 1,
+        "http_502": 1,
+        "retries": 1
+      },
+      {
+        "file": "eval/portfolio_a/luna/luna-proxy.jsonl",
+        "usd": 2.932401,
+        "inference_requests": 1236,
+        "count_tokens_requests": 6,
+        "errors": 0,
+        "http_400": 0,
+        "http_403": 0,
+        "http_429": 0,
+        "http_499": 0,
+        "http_502": 0,
+        "retries": 0
+      },
+      {
+        "file": "eval/puku_vanilla_ds/puku_vanilla_ds-proxy.jsonl",
+        "usd": 4.651421,
+        "inference_requests": 3197,
+        "count_tokens_requests": 23,
+        "errors": 78,
+        "http_400": 0,
+        "http_403": 78,
+        "http_429": 0,
+        "http_499": 0,
+        "http_502": 0,
+        "retries": 0
+      },
+      {
+        "file": "eval/stage2/stage2-proxy.jsonl",
+        "usd": 21.836212,
+        "inference_requests": 10821,
+        "count_tokens_requests": 44,
+        "errors": 142,
+        "http_400": 0,
+        "http_403": 103,
+        "http_429": 0,
+        "http_499": 0,
+        "http_502": 37,
+        "retries": 0
+      }
+    ]
+  },
+  "option_a_fullcap_ds": {
+    "suite": "fullcap_ds",
+    "jobs_count": 125,
+    "total_clean_usd": 25.628009,
+    "total_gross_usd": 25.837623,
+    "out_of_window_attempts": [
+      {
+        "job": "claude-code-fc__shadow-relay",
+        "requests": 76,
+        "usd": 0.209615,
+        "first_ts": "2026-12-27T17:13:35Z",
+        "last_ts": "2026-12-27T17:30:55Z",
+        "retained_started_at": "2026-12-27T17:35:21.328215Z"
+      }
+    ],
+    "timeout_wins": [
+      "dsh-fc__rs-archive-clone",
+      "opencode-v2-fc__rs-archive-clone"
+    ],
+    "reward_notes": [
+      {
+        "job": "puku-cli-fc__retro-console-soc",
+        "summary_reward": null,
+        "verifier_reward_txt": 0.0,
+        "exception": "UnknownApiError"
+      }
+    ],
+    "arms": {
+      "claude-code-fc": {
+        "version": "2.1.358",
+        "versions_dist": {
+          "2.1.358": 25
+        },
+        "n": 25,
+        "completed": 25,
+        "raw_pass": 13,
+        "adj_pass": 13,
+        "pass_rate_pct": 52.0,
+        "wilson_95_pct": [
+          33.5,
+          70.0
+        ],
+        "timeouts": 1,
+        "exceptions": {
+          "AgentTimeoutError": 1
+        },
+        "clean_usd": 5.303069,
+        "gross_usd": 5.512684,
+        "clean_usd_per_pass": 0.4079,
+        "gross_usd_per_pass": 0.4241,
+        "clean_inf_reqs": 1840,
+        "gross_inf_reqs": 1916,
+        "clean_count_tokens_reqs": 2,
+        "clean_input_tokens": 7093763,
+        "clean_output_tokens": 5164006,
+        "clean_cache_read_tokens": 380200372,
+        "cache_hit_pct": 98.17,
+        "clean_api_min": 414.4,
+        "wall_min_total": 571.3,
+        "wall_min_mean": 22.9,
+        "max_single_turn_output": 112043,
+        "max_single_turn_context": 638633,
+        "http_400": 0,
+        "http_403": 0,
+        "http_429": 0,
+        "http_499": 0,
+        "http_502": 0,
+        "retries": 0,
+        "max_tokens_hits": 0,
+        "tool_use_summary_calls": 0,
+        "tool_use_summary_usd": 0.0,
+        "non_max_thinking_turns": 0,
+        "rewrites_requests": 1807,
+        "efforts": {
+          "max": 1840
+        },
+        "orig_max_tokens_top": {
+          "128000": 1840
+        },
+        "sent_max_tokens_top": {
+          "384000": 1771,
+          "128000": 33,
+          "281106": 1,
+          "383493": 1,
+          "379562": 1
+        },
+        "system_chars_median": 7455,
+        "tool_count_median": 12,
+        "first_turn_prompt_median": 12321
+      },
+      "dsh-fc": {
+        "version": "0.3.0-rc.4",
+        "versions_dist": {
+          "0.3.0-rc.4": 25
+        },
+        "n": 25,
+        "completed": 25,
+        "raw_pass": 13,
+        "adj_pass": 13,
+        "pass_rate_pct": 52.0,
+        "wilson_95_pct": [
+          33.5,
+          70.0
+        ],
+        "timeouts": 2,
+        "exceptions": {
+          "AgentTimeoutError": 2
+        },
+        "clean_usd": 5.336774,
+        "gross_usd": 5.336774,
+        "clean_usd_per_pass": 0.4105,
+        "gross_usd_per_pass": 0.4105,
+        "clean_inf_reqs": 1627,
+        "gross_inf_reqs": 1627,
+        "clean_count_tokens_reqs": 0,
+        "clean_input_tokens": 7425265,
+        "clean_output_tokens": 5405032,
+        "clean_cache_read_tokens": 326655136,
+        "cache_hit_pct": 97.78,
+        "clean_api_min": 478.6,
+        "wall_min_total": 578.8,
+        "wall_min_mean": 23.2,
+        "max_single_turn_output": 110643,
+        "max_single_turn_context": 597996,
+        "http_400": 0,
+        "http_403": 0,
+        "http_429": 0,
+        "http_499": 2,
+        "http_502": 0,
+        "retries": 0,
+        "max_tokens_hits": 0,
+        "tool_use_summary_calls": 0,
+        "tool_use_summary_usd": 0.0,
+        "non_max_thinking_turns": 0,
+        "rewrites_requests": 2,
+        "efforts": {
+          "max": 1627
+        },
+        "orig_max_tokens_top": {
+          "384000": 1619,
+          "65536": 2,
+          "380363": 1,
+          "376732": 1,
+          "375249": 1
+        },
+        "sent_max_tokens_top": {
+          "384000": 1621,
+          "380363": 1,
+          "376732": 1,
+          "375249": 1,
+          "373857": 1
+        },
+        "system_chars_median": 3110,
+        "tool_count_median": 22,
+        "first_turn_prompt_median": 6372
+      },
+      "opencode-v2-fc": {
+        "version": "2.6.7",
+        "versions_dist": {
+          "2.6.7": 25
+        },
+        "n": 25,
+        "completed": 25,
+        "raw_pass": 12,
+        "adj_pass": 12,
+        "pass_rate_pct": 48.0,
+        "wilson_95_pct": [
+          30.0,
+          66.5
+        ],
+        "timeouts": 1,
+        "exceptions": {
+          "AgentTimeoutError": 1
+        },
+        "clean_usd": 4.803409,
+        "gross_usd": 4.803409,
+        "clean_usd_per_pass": 0.4003,
+        "gross_usd_per_pass": 0.4003,
+        "clean_inf_reqs": 1627,
+        "gross_inf_reqs": 1627,
+        "clean_count_tokens_reqs": 0,
+        "clean_input_tokens": 6691184,
+        "clean_output_tokens": 4751699,
+        "clean_cache_read_tokens": 316237240,
+        "cache_hit_pct": 97.93,
+        "clean_api_min": 424.5,
+        "wall_min_total": 533.4,
+        "wall_min_mean": 21.3,
+        "max_single_turn_output": 144639,
+        "max_single_turn_context": 854179,
+        "http_400": 0,
+        "http_403": 0,
+        "http_429": 0,
+        "http_499": 0,
+        "http_502": 0,
+        "retries": 3,
+        "max_tokens_hits": 0,
+        "tool_use_summary_calls": 25,
+        "tool_use_summary_usd": 0.002756,
+        "non_max_thinking_turns": 0,
+        "rewrites_requests": 1501,
+        "efforts": {
+          "max": 1602
+        },
+        "orig_max_tokens_top": {
+          "256000": 1577,
+          "254613": 1,
+          "251746": 1,
+          "239812": 1,
+          "235364": 1
+        },
+        "sent_max_tokens_top": {
+          "384000": 1441,
+          "256000": 101,
+          "291508": 1,
+          "382276": 1,
+          "375592": 1
+        },
+        "system_chars_median": 11836,
+        "tool_count_median": 12,
+        "first_turn_prompt_median": 6627
+      },
+      "pi-fc": {
+        "version": "1.11.0",
+        "versions_dist": {
+          "1.11.0": 25
+        },
+        "n": 25,
+        "completed": 25,
+        "raw_pass": 11,
+        "adj_pass": 11,
+        "pass_rate_pct": 44.0,
+        "wilson_95_pct": [
+          26.7,
+          62.9
+        ],
+        "timeouts": 1,
+        "exceptions": {
+          "AgentTimeoutError": 1
+        },
+        "clean_usd": 4.494785,
+        "gross_usd": 4.494785,
+        "clean_usd_per_pass": 0.4086,
+        "gross_usd_per_pass": 0.4086,
+        "clean_inf_reqs": 1365,
+        "gross_inf_reqs": 1365,
+        "clean_count_tokens_reqs": 0,
+        "clean_input_tokens": 6329716,
+        "clean_output_tokens": 4502974,
+        "clean_cache_read_tokens": 281181142,
+        "cache_hit_pct": 97.8,
+        "clean_api_min": 385.0,
+        "wall_min_total": 460.7,
+        "wall_min_mean": 18.4,
+        "max_single_turn_output": 133971,
+        "max_single_turn_context": 659976,
+        "http_400": 0,
+        "http_403": 0,
+        "http_429": 0,
+        "http_499": 1,
+        "http_502": 0,
+        "retries": 4,
+        "max_tokens_hits": 0,
+        "tool_use_summary_calls": 0,
+        "tool_use_summary_usd": 0.0,
+        "non_max_thinking_turns": 0,
+        "rewrites_requests": 0,
+        "efforts": {
+          "max": 1365
+        },
+        "orig_max_tokens_top": {
+          "384000": 1335,
+          "382753": 1,
+          "378114": 1,
+          "374314": 1,
+          "363783": 1
+        },
+        "sent_max_tokens_top": {
+          "384000": 1335,
+          "382753": 1,
+          "378114": 1,
+          "374314": 1,
+          "363783": 1
+        },
+        "system_chars_median": 2414,
+        "tool_count_median": 4,
+        "first_turn_prompt_median": 1979
+      },
+      "puku-cli-fc": {
+        "version": "1.8.71",
+        "versions_dist": {
+          "1.8.71": 25
+        },
+        "n": 25,
+        "completed": 25,
+        "raw_pass": 13,
+        "adj_pass": 13,
+        "pass_rate_pct": 52.0,
+        "wilson_95_pct": [
+          33.5,
+          70.0
+        ],
+        "timeouts": 1,
+        "exceptions": {
+          "UnknownApiError": 1,
+          "AgentTimeoutError": 1
+        },
+        "clean_usd": 5.689971,
+        "gross_usd": 5.689971,
+        "clean_usd_per_pass": 0.4377,
+        "gross_usd_per_pass": 0.4377,
+        "clean_inf_reqs": 1986,
+        "gross_inf_reqs": 1986,
+        "clean_count_tokens_reqs": 10,
+        "clean_input_tokens": 11757951,
+        "clean_output_tokens": 4938321,
+        "clean_cache_read_tokens": 321095300,
+        "cache_hit_pct": 96.47,
+        "clean_api_min": 388.5,
+        "wall_min_total": 474.0,
+        "wall_min_mean": 19.0,
+        "max_single_turn_output": 147516,
+        "max_single_turn_context": 475545,
+        "http_400": 1,
+        "http_403": 0,
+        "http_429": 0,
+        "http_499": 1,
+        "http_502": 0,
+        "retries": 0,
+        "max_tokens_hits": 0,
+        "tool_use_summary_calls": 0,
+        "tool_use_summary_usd": 0.0,
+        "non_max_thinking_turns": 0,
+        "rewrites_requests": 1986,
+        "efforts": {
+          "max": 1986
+        },
+        "orig_max_tokens_top": {
+          "64000": 1986
+        },
+        "sent_max_tokens_top": {
+          "384000": 1933,
+          "64000": 32,
+          "169832": 1,
+          "80981": 1,
+          "328139": 1
+        },
+        "system_chars_median": 27593,
+        "tool_count_median": 17,
+        "first_turn_prompt_median": 21197
+      }
+    }
+  },
+  "variant_b_puku_vanilla_ds": {
+    "suite": "puku_vanilla_ds",
+    "jobs_count": 25,
+    "total_clean_usd": 4.651421,
+    "total_gross_usd": 4.651421,
+    "out_of_window_attempts": [],
+    "timeout_wins": [
+      "puku-cli-vanilla__photonic-waveguide-routing",
+      "puku-cli-vanilla__rs-archive-clone"
+    ],
+    "reward_notes": [],
+    "arms": {
+      "puku-cli-vanilla": {
+        "version": "1.8.71",
+        "versions_dist": {
+          "1.8.71": 25
+        },
+        "n": 25,
+        "completed": 25,
+        "raw_pass": 12,
+        "adj_pass": 12,
+        "pass_rate_pct": 48.0,
+        "wilson_95_pct": [
+          30.0,
+          66.5
+        ],
+        "timeouts": 2,
+        "exceptions": {
+          "AgentTimeoutError": 2
+        },
+        "clean_usd": 4.651421,
+        "gross_usd": 4.651421,
+        "clean_usd_per_pass": 0.3876,
+        "gross_usd_per_pass": 0.3876,
+        "clean_inf_reqs": 3197,
+        "gross_inf_reqs": 3197,
+        "clean_count_tokens_reqs": 23,
+        "clean_input_tokens": 9704748,
+        "clean_output_tokens": 4131716,
+        "clean_cache_read_tokens": 238892996,
+        "cache_hit_pct": 96.1,
+        "clean_api_min": 353.5,
+        "wall_min_total": 431.4,
+        "wall_min_mean": 17.3,
+        "max_single_turn_output": 64000,
+        "max_single_turn_context": 470782,
+        "http_400": 0,
+        "http_403": 78,
+        "http_429": 0,
+        "http_499": 0,
+        "http_502": 0,
+        "retries": 0,
+        "max_tokens_hits": 3,
+        "tool_use_summary_calls": 1584,
+        "tool_use_summary_usd": 0.113141,
+        "non_max_thinking_turns": 1613,
+        "rewrites_requests": 0,
+        "efforts": {
+          "high": 1613
+        },
+        "orig_max_tokens_top": {
+          "64000": 1613
+        },
+        "sent_max_tokens_top": {
+          "64000": 1613
+        },
+        "system_chars_median": 27593,
+        "tool_count_median": 17,
+        "first_turn_prompt_median": 21198
+      }
+    }
+  },
+  "prior_suites_verified": {
+    "stage2": {
+      "trials": 100,
+      "wins_pass": 33,
+      "gross_total_usd": 25.6219
+    },
+    "pi_ablation": {
+      "trials": 25,
+      "wins_pass": 6,
+      "gross_usd": 3.6466,
+      "clean_usd": 3.6457
+    },
+    "portfolio_a_ds": {
+      "trials": 51,
+      "wins_pass": 20,
+      "gross_usd": 7.287467
+    },
+    "portfolio_a_luna": {
+      "trials": 32,
+      "wins_pass": 0,
+      "gross_usd": 2.932401
+    },
+    "fullcap_smoke": {
+      "gross_usd": 0.013137
+    }
+  },
+  "statistics": {
+    "omnibus_6arm_cochran_q": {
+      "Q": 1.0204,
+      "df": 5,
+      "asymptotic_p": 0.960903
+    },
+    "omnibus_5arm_option_a_cochran_q": {
+      "Q": 0.9143,
+      "df": 4,
+      "asymptotic_p": 0.922502
+    },
+    "pairwise_6arm_exact_mcnemar": {
+      "dsh-fc vs claude-code-fc": {
+        "a_only": 5,
+        "b_only": 5,
+        "exact_p": 1.0
+      },
+      "dsh-fc vs puku-cli-fc": {
+        "a_only": 5,
+        "b_only": 5,
+        "exact_p": 1.0
+      },
+      "dsh-fc vs opencode-v2-fc": {
+        "a_only": 5,
+        "b_only": 4,
+        "exact_p": 1.0
+      },
+      "dsh-fc vs puku-cli-vanilla": {
+        "a_only": 4,
+        "b_only": 3,
+        "exact_p": 1.0
+      },
+      "dsh-fc vs pi-fc": {
+        "a_only": 4,
+        "b_only": 2,
+        "exact_p": 0.6875
+      },
+      "claude-code-fc vs puku-cli-fc": {
+        "a_only": 3,
+        "b_only": 3,
+        "exact_p": 1.0
+      },
+      "claude-code-fc vs opencode-v2-fc": {
+        "a_only": 3,
+        "b_only": 2,
+        "exact_p": 1.0
+      },
+      "claude-code-fc vs puku-cli-vanilla": {
+        "a_only": 3,
+        "b_only": 2,
+        "exact_p": 1.0
+      },
+      "claude-code-fc vs pi-fc": {
+        "a_only": 4,
+        "b_only": 2,
+        "exact_p": 0.6875
+      },
+      "puku-cli-fc vs opencode-v2-fc": {
+        "a_only": 3,
+        "b_only": 2,
+        "exact_p": 1.0
+      },
+      "puku-cli-fc vs puku-cli-vanilla": {
+        "a_only": 3,
+        "b_only": 2,
+        "exact_p": 1.0
+      },
+      "puku-cli-fc vs pi-fc": {
+        "a_only": 4,
+        "b_only": 2,
+        "exact_p": 0.6875
+      },
+      "opencode-v2-fc vs puku-cli-vanilla": {
+        "a_only": 3,
+        "b_only": 3,
+        "exact_p": 1.0
+      },
+      "opencode-v2-fc vs pi-fc": {
+        "a_only": 4,
+        "b_only": 3,
+        "exact_p": 1.0
+      },
+      "puku-cli-vanilla vs pi-fc": {
+        "a_only": 3,
+        "b_only": 2,
+        "exact_p": 1.0
+      }
+    },
+    "progressions_exact_mcnemar": {
+      "puku_vanilla_vs_stage2_32k": {
+        "a_only": 8,
+        "b_only": 2,
+        "exact_p": 0.1094
+      },
+      "puku_fc_vs_stage2_32k": {
+        "a_only": 7,
+        "b_only": 0,
+        "exact_p": 0.0156
+      },
+      "puku_fc_vs_vanilla": {
+        "a_only": 3,
+        "b_only": 2,
+        "exact_p": 1.0
+      },
+      "pi_openai32k_vs_anth16k": {
+        "a_only": 3,
+        "b_only": 1,
+        "exact_p": 0.625
+      },
+      "pi_openai256k64k_vs_anth16k": {
+        "a_only": 4,
+        "b_only": 0,
+        "exact_p": 0.125
+      },
+      "pi_fc_vs_anth16k": {
+        "a_only": 8,
+        "b_only": 1,
+        "exact_p": 0.0391
+      },
+      "pi_fc_vs_openai256k64k": {
+        "a_only": 5,
+        "b_only": 2,
+        "exact_p": 0.4531
+      },
+      "dsh_fc_vs_dsh_old": {
+        "a_only": 5,
+        "b_only": 4,
+        "exact_p": 1.0
+      },
+      "claude_fc_vs_stage2_claude": {
+        "a_only": 4,
+        "b_only": 2,
+        "exact_p": 0.6875
+      },
+      "opencode_fc_vs_stage2_opencode": {
+        "a_only": 4,
+        "b_only": 4,
+        "exact_p": 1.0
+      }
+    },
+    "categories_6arm": {
+      "ML": {
+        "n": 4,
+        "dsh-fc": 3,
+        "claude-code-fc": 3,
+        "puku-cli-fc": 4,
+        "opencode-v2-fc": 2,
+        "puku-cli-vanilla": 4,
+        "pi-fc": 3
+      },
+      "Software": {
+        "n": 9,
+        "dsh-fc": 5,
+        "claude-code-fc": 5,
+        "puku-cli-fc": 5,
+        "opencode-v2-fc": 6,
+        "puku-cli-vanilla": 4,
+        "pi-fc": 4
+      },
+      "Operations": {
+        "n": 5,
+        "dsh-fc": 1,
+        "claude-code-fc": 2,
+        "puku-cli-fc": 1,
+        "opencode-v2-fc": 1,
+        "puku-cli-vanilla": 0,
+        "pi-fc": 0
+      },
+      "Science": {
+        "n": 3,
+        "dsh-fc": 1,
+        "claude-code-fc": 1,
+        "puku-cli-fc": 0,
+        "opencode-v2-fc": 0,
+        "puku-cli-vanilla": 1,
+        "pi-fc": 1
+      },
+      "Security": {
+        "n": 2,
+        "dsh-fc": 1,
+        "claude-code-fc": 1,
+        "puku-cli-fc": 2,
+        "opencode-v2-fc": 2,
+        "puku-cli-vanilla": 2,
+        "pi-fc": 1
+      },
+      "Media": {
+        "n": 1,
+        "dsh-fc": 1,
+        "claude-code-fc": 0,
+        "puku-cli-fc": 1,
+        "opencode-v2-fc": 0,
+        "puku-cli-vanilla": 0,
+        "pi-fc": 1
+      },
+      "Hardware": {
+        "n": 1,
+        "dsh-fc": 1,
+        "claude-code-fc": 1,
+        "puku-cli-fc": 0,
+        "opencode-v2-fc": 1,
+        "puku-cli-vanilla": 1,
+        "pi-fc": 1
+      }
+    },
+    "universal_6of6": [
+      "embedding-drift-monitor",
+      "mp-checkpoint-consolidation",
+      "photonic-waveguide-routing",
+      "rs-archive-clone"
+    ],
+    "unsolved_0of6": [
+      "bun-sourcemap-leak",
+      "cargo-flight-dispatch",
+      "foodstuff-beta-activity",
+      "freight-dispatch-shift",
+      "glycan-ms2-elucidation",
+      "ontology-kg-querying"
+    ],
+    "unique_1of6": {
+      "heat-pump-warranty": "dsh-fc",
+      "kv-live-surgery": "dsh-fc",
+      "production-planning": "claude-code-fc"
+    }
+  },
+  "task_matrix": [
+    {
+      "task": "batched-eval-parity",
+      "category": "ML",
+      "s2_opencode": 1,
+      "s2_claude": 0,
+      "s2_puku32k": 0,
+      "s2_pi16k": 0,
+      "pi_oai32k": 1,
+      "pa_dsh": 1,
+      "pa_pi256k": 0,
+      "dsh_fc": 1,
+      "claude_fc": 1,
+      "puku_fc": 1,
+      "opencode_fc": 0,
+      "puku_vanilla": 1,
+      "pi_fc": 1,
+      "solved_6arm": 5
+    },
+    {
+      "task": "bun-sourcemap-leak",
+      "category": "Software",
+      "s2_opencode": 0,
+      "s2_claude": 0,
+      "s2_puku32k": 0,
+      "s2_pi16k": 0,
+      "pi_oai32k": 0,
+      "pa_dsh": 0,
+      "pa_pi256k": 0,
+      "dsh_fc": 0,
+      "claude_fc": 0,
+      "puku_fc": 0,
+      "opencode_fc": 0,
+      "puku_vanilla": 0,
+      "pi_fc": 0,
+      "solved_6arm": 0
+    },
+    {
+      "task": "cargo-flight-dispatch",
+      "category": "Operations",
+      "s2_opencode": 0,
+      "s2_claude": 0,
+      "s2_puku32k": 0,
+      "s2_pi16k": 0,
+      "pi_oai32k": 0,
+      "pa_dsh": 0,
+      "pa_pi256k": 0,
+      "dsh_fc": 0,
+      "claude_fc": 0,
+      "puku_fc": 0,
+      "opencode_fc": 0,
+      "puku_vanilla": 0,
+      "pi_fc": 0,
+      "solved_6arm": 0
+    },
+    {
+      "task": "embedding-drift-monitor",
+      "category": "ML",
+      "s2_opencode": 1,
+      "s2_claude": 1,
+      "s2_puku32k": 1,
+      "s2_pi16k": 1,
+      "pi_oai32k": 1,
+      "pa_dsh": 1,
+      "pa_pi256k": 1,
+      "dsh_fc": 1,
+      "claude_fc": 1,
+      "puku_fc": 1,
+      "opencode_fc": 1,
+      "puku_vanilla": 1,
+      "pi_fc": 1,
+      "solved_6arm": 6
+    },
+    {
+      "task": "fin-saccr-rwa",
+      "category": "Operations",
+      "s2_opencode": 1,
+      "s2_claude": 1,
+      "s2_puku32k": 1,
+      "s2_pi16k": 0,
+      "pi_oai32k": 1,
+      "pa_dsh": 0,
+      "pa_pi256k": 0,
+      "dsh_fc": 0,
+      "claude_fc": 1,
+      "puku_fc": 1,
+      "opencode_fc": 1,
+      "puku_vanilla": 0,
+      "pi_fc": 0,
+      "solved_6arm": 3
+    },
+    {
+      "task": "foodstuff-beta-activity",
+      "category": "Science",
+      "s2_opencode": 0,
+      "s2_claude": 0,
+      "s2_puku32k": 0,
+      "s2_pi16k": 0,
+      "pi_oai32k": 0,
+      "pa_dsh": 0,
+      "pa_pi256k": 0,
+      "dsh_fc": 0,
+      "claude_fc": 0,
+      "puku_fc": 0,
+      "opencode_fc": 0,
+      "puku_vanilla": 0,
+      "pi_fc": 0,
+      "solved_6arm": 0
+    },
+    {
+      "task": "freight-dispatch-shift",
+      "category": "Operations",
+      "s2_opencode": 0,
+      "s2_claude": 0,
+      "s2_puku32k": 0,
+      "s2_pi16k": 0,
+      "pi_oai32k": 0,
+      "pa_dsh": 0,
+      "pa_pi256k": 0,
+      "dsh_fc": 0,
+      "claude_fc": 0,
+      "puku_fc": 0,
+      "opencode_fc": 0,
+      "puku_vanilla": 0,
+      "pi_fc": 0,
+      "solved_6arm": 0
+    },
+    {
+      "task": "glycan-ms2-elucidation",
+      "category": "Science",
+      "s2_opencode": 0,
+      "s2_claude": 0,
+      "s2_puku32k": 0,
+      "s2_pi16k": 0,
+      "pi_oai32k": 0,
+      "pa_dsh": 0,
+      "pa_pi256k": 0,
+      "dsh_fc": 0,
+      "claude_fc": 0,
+      "puku_fc": 0,
+      "opencode_fc": 0,
+      "puku_vanilla": 0,
+      "pi_fc": 0,
+      "solved_6arm": 0
+    },
+    {
+      "task": "heat-pump-warranty",
+      "category": "Operations",
+      "s2_opencode": 1,
+      "s2_claude": 0,
+      "s2_puku32k": 0,
+      "s2_pi16k": 0,
+      "pi_oai32k": 0,
+      "pa_dsh": 1,
+      "pa_pi256k": 0,
+      "dsh_fc": 1,
+      "claude_fc": 0,
+      "puku_fc": 0,
+      "opencode_fc": 0,
+      "puku_vanilla": 0,
+      "pi_fc": 0,
+      "solved_6arm": 1
+    },
+    {
+      "task": "interleaved-vigenere",
+      "category": "Security",
+      "s2_opencode": 1,
+      "s2_claude": 1,
+      "s2_puku32k": 0,
+      "s2_pi16k": 0,
+      "pi_oai32k": 0,
+      "pa_dsh": 1,
+      "pa_pi256k": 0,
+      "dsh_fc": 0,
+      "claude_fc": 1,
+      "puku_fc": 1,
+      "opencode_fc": 1,
+      "puku_vanilla": 1,
+      "pi_fc": 0,
+      "solved_6arm": 4
+    },
+    {
+      "task": "kv-live-surgery",
+      "category": "Software",
+      "s2_opencode": 0,
+      "s2_claude": 1,
+      "s2_puku32k": 0,
+      "s2_pi16k": 0,
+      "pi_oai32k": 0,
+      "pa_dsh": 0,
+      "pa_pi256k": 0,
+      "dsh_fc": 1,
+      "claude_fc": 0,
+      "puku_fc": 0,
+      "opencode_fc": 0,
+      "puku_vanilla": 0,
+      "pi_fc": 0,
+      "solved_6arm": 1
+    },
+    {
+      "task": "mp-checkpoint-consolidation",
+      "category": "ML",
+      "s2_opencode": 1,
+      "s2_claude": 1,
+      "s2_puku32k": 0,
+      "s2_pi16k": 0,
+      "pi_oai32k": 1,
+      "pa_dsh": 1,
+      "pa_pi256k": 1,
+      "dsh_fc": 1,
+      "claude_fc": 1,
+      "puku_fc": 1,
+      "opencode_fc": 1,
+      "puku_vanilla": 1,
+      "pi_fc": 1,
+      "solved_6arm": 6
+    },
+    {
+      "task": "music-harmony",
+      "category": "Media",
+      "s2_opencode": 0,
+      "s2_claude": 0,
+      "s2_puku32k": 0,
+      "s2_pi16k": 0,
+      "pi_oai32k": 0,
+      "pa_dsh": 0,
+      "pa_pi256k": 0,
+      "dsh_fc": 1,
+      "claude_fc": 0,
+      "puku_fc": 1,
+      "opencode_fc": 0,
+      "puku_vanilla": 0,
+      "pi_fc": 1,
+      "solved_6arm": 3
+    },
+    {
+      "task": "mvcc-lsm-compaction",
+      "category": "Software",
+      "s2_opencode": 0,
+      "s2_claude": 0,
+      "s2_puku32k": 1,
+      "s2_pi16k": 1,
+      "pi_oai32k": 0,
+      "pa_dsh": 0,
+      "pa_pi256k": 1,
+      "dsh_fc": 0,
+      "claude_fc": 1,
+      "puku_fc": 1,
+      "opencode_fc": 1,
+      "puku_vanilla": 0,
+      "pi_fc": 1,
+      "solved_6arm": 4
+    },
+    {
+      "task": "ontology-kg-querying",
+      "category": "Software",
+      "s2_opencode": 0,
+      "s2_claude": 0,
+      "s2_puku32k": 0,
+      "s2_pi16k": 0,
+      "pi_oai32k": 0,
+      "pa_dsh": 0,
+      "pa_pi256k": 0,
+      "dsh_fc": 0,
+      "claude_fc": 0,
+      "puku_fc": 0,
+      "opencode_fc": 0,
+      "puku_vanilla": 0,
+      "pi_fc": 0,
+      "solved_6arm": 0
+    },
+    {
+      "task": "photonic-waveguide-routing",
+      "category": "Software",
+      "s2_opencode": 0,
+      "s2_claude": 1,
+      "s2_puku32k": 0,
+      "s2_pi16k": 0,
+      "pi_oai32k": 0,
+      "pa_dsh": 1,
+      "pa_pi256k": 0,
+      "dsh_fc": 1,
+      "claude_fc": 1,
+      "puku_fc": 1,
+      "opencode_fc": 1,
+      "puku_vanilla": 1,
+      "pi_fc": 1,
+      "solved_6arm": 6
+    },
+    {
+      "task": "production-planning",
+      "category": "Operations",
+      "s2_opencode": 1,
+      "s2_claude": 0,
+      "s2_puku32k": 0,
+      "s2_pi16k": 1,
+      "pi_oai32k": 1,
+      "pa_dsh": 1,
+      "pa_pi256k": 1,
+      "dsh_fc": 0,
+      "claude_fc": 1,
+      "puku_fc": 0,
+      "opencode_fc": 0,
+      "puku_vanilla": 0,
+      "pi_fc": 0,
+      "solved_6arm": 1
+    },
+    {
+      "task": "react-lead-form",
+      "category": "Software",
+      "s2_opencode": 1,
+      "s2_claude": 1,
+      "s2_puku32k": 1,
+      "s2_pi16k": 1,
+      "pi_oai32k": 1,
+      "pa_dsh": 1,
+      "pa_pi256k": 1,
+      "dsh_fc": 0,
+      "claude_fc": 1,
+      "puku_fc": 1,
+      "opencode_fc": 1,
+      "puku_vanilla": 1,
+      "pi_fc": 1,
+      "solved_6arm": 5
+    },
+    {
+      "task": "retro-console-soc",
+      "category": "Hardware",
+      "s2_opencode": 1,
+      "s2_claude": 1,
+      "s2_puku32k": 0,
+      "s2_pi16k": 0,
+      "pi_oai32k": 0,
+      "pa_dsh": 0,
+      "pa_pi256k": 1,
+      "dsh_fc": 1,
+      "claude_fc": 1,
+      "puku_fc": 0,
+      "opencode_fc": 1,
+      "puku_vanilla": 1,
+      "pi_fc": 1,
+      "solved_6arm": 5
+    },
+    {
+      "task": "risk-scorer-replay",
+      "category": "ML",
+      "s2_opencode": 0,
+      "s2_claude": 0,
+      "s2_puku32k": 1,
+      "s2_pi16k": 0,
+      "pi_oai32k": 0,
+      "pa_dsh": 1,
+      "pa_pi256k": 0,
+      "dsh_fc": 0,
+      "claude_fc": 0,
+      "puku_fc": 1,
+      "opencode_fc": 0,
+      "puku_vanilla": 1,
+      "pi_fc": 0,
+      "solved_6arm": 2
+    },
+    {
+      "task": "rs-archive-clone",
+      "category": "Software",
+      "s2_opencode": 0,
+      "s2_claude": 1,
+      "s2_puku32k": 0,
+      "s2_pi16k": 0,
+      "pi_oai32k": 0,
+      "pa_dsh": 0,
+      "pa_pi256k": 0,
+      "dsh_fc": 1,
+      "claude_fc": 1,
+      "puku_fc": 1,
+      "opencode_fc": 1,
+      "puku_vanilla": 1,
+      "pi_fc": 1,
+      "solved_6arm": 6
+    },
+    {
+      "task": "session-window-debug",
+      "category": "Software",
+      "s2_opencode": 0,
+      "s2_claude": 0,
+      "s2_puku32k": 0,
+      "s2_pi16k": 0,
+      "pi_oai32k": 0,
+      "pa_dsh": 0,
+      "pa_pi256k": 1,
+      "dsh_fc": 1,
+      "claude_fc": 0,
+      "puku_fc": 0,
+      "opencode_fc": 1,
+      "puku_vanilla": 0,
+      "pi_fc": 0,
+      "solved_6arm": 2
+    },
+    {
+      "task": "shadow-relay",
+      "category": "Security",
+      "s2_opencode": 1,
+      "s2_claude": 1,
+      "s2_puku32k": 1,
+      "s2_pi16k": 0,
+      "pi_oai32k": 0,
+      "pa_dsh": 1,
+      "pa_pi256k": 1,
+      "dsh_fc": 1,
+      "claude_fc": 0,
+      "puku_fc": 1,
+      "opencode_fc": 1,
+      "puku_vanilla": 1,
+      "pi_fc": 1,
+      "solved_6arm": 5
+    },
+    {
+      "task": "sound-change-cascade",
+      "category": "Science",
+      "s2_opencode": 1,
+      "s2_claude": 1,
+      "s2_puku32k": 0,
+      "s2_pi16k": 0,
+      "pi_oai32k": 0,
+      "pa_dsh": 1,
+      "pa_pi256k": 0,
+      "dsh_fc": 1,
+      "claude_fc": 1,
+      "puku_fc": 0,
+      "opencode_fc": 0,
+      "puku_vanilla": 1,
+      "pi_fc": 1,
+      "solved_6arm": 4
+    },
+    {
+      "task": "wal-recovery-ordering",
+      "category": "Software",
+      "s2_opencode": 1,
+      "s2_claude": 0,
+      "s2_puku32k": 0,
+      "s2_pi16k": 0,
+      "pi_oai32k": 0,
+      "pa_dsh": 1,
+      "pa_pi256k": 0,
+      "dsh_fc": 1,
+      "claude_fc": 1,
+      "puku_fc": 1,
+      "opencode_fc": 1,
+      "puku_vanilla": 1,
+      "pi_fc": 0,
+      "solved_6arm": 5
+    }
+  ]
+}

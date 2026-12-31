@@ -1,0 +1,33 @@
+>>> LAUNCH: puku-cli-vanilla__photonic-waveguide-routing (cpus=2 eff_agent_to=3600s outer_to=5400s 2026-12-28T04:33:29Z)
+  1/1 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1:02:00 0:00:00
+adhoc • puku-cli • deepseek-v4p1-flash-1214
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          1 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     1 │
+└────────┴───────┘
+
+┏━━━━━━━━━━━━━━━━━━━┳━━━━━━━┓
+┃ Exception         ┃ Count ┃
+┡━━━━━━━━━━━━━━━━━━━╇━━━━━━━┩
+│ AgentTimeoutError │     1 │
+└───────────────────┴───────┘
+
+Job Info
+Total runtime: 1h 2m 0s
+Results written to 
+/data/home/puku-eval/jobs_puku_vanilla_ds/puku-cli-vanilla__photonic-waveguide-r
+outing/result.json
+Inspect results by running `harbor view 
+/data/home/puku-eval/jobs_puku_vanilla_ds`
+Share results by running `harbor upload 
+/data/home/puku-eval/jobs_puku_vanilla_ds/puku-cli-vanilla__photonic-waveguide-r
+outing`
+
+>>> EXIT 0: puku-cli-vanilla__photonic-waveguide-routing (2026-12-28T05:35:34Z)

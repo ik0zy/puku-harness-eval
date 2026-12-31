@@ -1,0 +1,1745 @@
+{
+  "ds": {
+    "mode": "ds",
+    "model": "deepseek-v4p1-flash-1214",
+    "gross_proxy": {
+      "inference_requests": 2347,
+      "count_tokens_requests": 0,
+      "errors": 4,
+      "http_403": 2,
+      "http_502": 1,
+      "retries": 1,
+      "cost_usd": 7.287467,
+      "input_tokens": 196875879,
+      "output_tokens": 7907207,
+      "reasoning_tokens": 5950222,
+      "cache_read_tokens": 185290360,
+      "cache_write_tokens": 0,
+      "api_min": 712.43,
+      "paths": {
+        "/v1/messages": 52,
+        "/v1/chat/completions": 2295
+      },
+      "stop_reasons": {
+        "tool_use": 51,
+        "tool_calls": 2206,
+        "stop": 81,
+        "length": 5
+      }
+    },
+    "per_harness": {
+      "dsh-ds": {
+        "n": 25,
+        "completed": 25,
+        "raw_pass": 12,
+        "adj_pass": 12,
+        "timeouts": 0,
+        "cost_usd": 3.798501,
+        "http_403": 1,
+        "retries": 0
+      },
+      "pi-ds-256k64k": {
+        "n": 25,
+        "completed": 25,
+        "raw_pass": 8,
+        "adj_pass": 8,
+        "timeouts": 2,
+        "cost_usd": 3.032276,
+        "http_403": 1,
+        "retries": 1
+      },
+      "puku-ds-clean64k": {
+        "n": 1,
+        "completed": 1,
+        "raw_pass": 0,
+        "adj_pass": 0,
+        "timeouts": 1,
+        "cost_usd": 0.456691,
+        "http_403": 0,
+        "retries": 0
+      }
+    },
+    "trials": [
+      {
+        "job": "dsh-ds__batched-eval-parity",
+        "harness": "dsh-ds",
+        "task": "batched-eval-parity",
+        "completed": true,
+        "reward": 1.0,
+        "exception_type": null,
+        "trajectory_bytes": 669243,
+        "needs_full_chunk_reaudit": true,
+        "agy_verdict": "PASS",
+        "proxy": {
+          "inference_requests": 78,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.198758,
+          "input_tokens": 6668447,
+          "output_tokens": 180863,
+          "reasoning_tokens": 138830,
+          "cache_read_tokens": 6190662,
+          "cache_write_tokens": 0,
+          "api_min": 12.8,
+          "paths": {
+            "/v1/chat/completions": 78
+          },
+          "stop_reasons": {
+            "tool_calls": 75,
+            "stop": 3
+          }
+        }
+      },
+      {
+        "job": "dsh-ds__bun-sourcemap-leak",
+        "harness": "dsh-ds",
+        "task": "bun-sourcemap-leak",
+        "completed": true,
+        "reward": 0.0,
+        "exception_type": null,
+        "trajectory_bytes": 97205,
+        "needs_full_chunk_reaudit": false,
+        "agy_verdict": "N/A",
+        "proxy": {
+          "inference_requests": 11,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.025687,
+          "input_tokens": 254890,
+          "output_tokens": 32104,
+          "reasoning_tokens": 27089,
+          "cache_read_tokens": 216384,
+          "cache_write_tokens": 0,
+          "api_min": 2.22,
+          "paths": {
+            "/v1/chat/completions": 11
+          },
+          "stop_reasons": {
+            "tool_calls": 10,
+            "stop": 1
+          }
+        }
+      },
+      {
+        "job": "dsh-ds__cargo-flight-dispatch",
+        "harness": "dsh-ds",
+        "task": "cargo-flight-dispatch",
+        "completed": true,
+        "reward": 0.0,
+        "exception_type": null,
+        "trajectory_bytes": 159364,
+        "needs_full_chunk_reaudit": false,
+        "agy_verdict": "N/A",
+        "proxy": {
+          "inference_requests": 13,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.054589,
+          "input_tokens": 559378,
+          "output_tokens": 66115,
+          "reasoning_tokens": 55574,
+          "cache_read_tokens": 469294,
+          "cache_write_tokens": 0,
+          "api_min": 6.46,
+          "paths": {
+            "/v1/chat/completions": 13
+          },
+          "stop_reasons": {
+            "tool_calls": 12,
+            "stop": 1
+          }
+        }
+      },
+      {
+        "job": "dsh-ds__embedding-drift-monitor",
+        "harness": "dsh-ds",
+        "task": "embedding-drift-monitor",
+        "completed": true,
+        "reward": 1.0,
+        "exception_type": null,
+        "trajectory_bytes": 234270,
+        "needs_full_chunk_reaudit": true,
+        "agy_verdict": "PASS",
+        "proxy": {
+          "inference_requests": 28,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.0606,
+          "input_tokens": 1519967,
+          "output_tokens": 71737,
+          "reasoning_tokens": 59459,
+          "cache_read_tokens": 1431548,
+          "cache_write_tokens": 0,
+          "api_min": 6.84,
+          "paths": {
+            "/v1/chat/completions": 28
+          },
+          "stop_reasons": {
+            "tool_calls": 27,
+            "stop": 1
+          }
+        }
+      },
+      {
+        "job": "dsh-ds__fin-saccr-rwa",
+        "harness": "dsh-ds",
+        "task": "fin-saccr-rwa",
+        "completed": true,
+        "reward": 0.0,
+        "exception_type": null,
+        "trajectory_bytes": 139240,
+        "needs_full_chunk_reaudit": false,
+        "agy_verdict": "N/A",
+        "proxy": {
+          "inference_requests": 12,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.08472,
+          "input_tokens": 809524,
+          "output_tokens": 106767,
+          "reasoning_tokens": 86999,
+          "cache_read_tokens": 685500,
+          "cache_write_tokens": 0,
+          "api_min": 8.92,
+          "paths": {
+            "/v1/chat/completions": 12
+          },
+          "stop_reasons": {
+            "tool_calls": 11,
+            "stop": 1
+          }
+        }
+      },
+      {
+        "job": "dsh-ds__foodstuff-beta-activity",
+        "harness": "dsh-ds",
+        "task": "foodstuff-beta-activity",
+        "completed": true,
+        "reward": 0.0,
+        "exception_type": null,
+        "trajectory_bytes": 243297,
+        "needs_full_chunk_reaudit": false,
+        "agy_verdict": "N/A",
+        "proxy": {
+          "inference_requests": 32,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.117452,
+          "input_tokens": 1537219,
+          "output_tokens": 128748,
+          "reasoning_tokens": 116234,
+          "cache_read_tokens": 1295098,
+          "cache_write_tokens": 0,
+          "api_min": 13.29,
+          "paths": {
+            "/v1/chat/completions": 32
+          },
+          "stop_reasons": {
+            "tool_calls": 30,
+            "stop": 2
+          }
+        }
+      },
+      {
+        "job": "dsh-ds__freight-dispatch-shift",
+        "harness": "dsh-ds",
+        "task": "freight-dispatch-shift",
+        "completed": true,
+        "reward": 0.0,
+        "exception_type": "NonZeroAgentExitCodeError",
+        "trajectory_bytes": 65165,
+        "needs_full_chunk_reaudit": false,
+        "agy_verdict": "N/A",
+        "proxy": {
+          "inference_requests": 8,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.07116,
+          "input_tokens": 149426,
+          "output_tokens": 104753,
+          "reasoning_tokens": 103835,
+          "cache_read_tokens": 95960,
+          "cache_write_tokens": 0,
+          "api_min": 11.62,
+          "paths": {
+            "/v1/chat/completions": 8
+          },
+          "stop_reasons": {
+            "tool_calls": 7,
+            "length": 1
+          }
+        }
+      },
+      {
+        "job": "dsh-ds__glycan-ms2-elucidation",
+        "harness": "dsh-ds",
+        "task": "glycan-ms2-elucidation",
+        "completed": true,
+        "reward": 0.0,
+        "exception_type": null,
+        "trajectory_bytes": 1193905,
+        "needs_full_chunk_reaudit": false,
+        "agy_verdict": "N/A",
+        "proxy": {
+          "inference_requests": 176,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.442904,
+          "input_tokens": 13815563,
+          "output_tokens": 423255,
+          "reasoning_tokens": 343149,
+          "cache_read_tokens": 12812134,
+          "cache_write_tokens": 0,
+          "api_min": 35.26,
+          "paths": {
+            "/v1/chat/completions": 176
+          },
+          "stop_reasons": {
+            "tool_calls": 169,
+            "stop": 7
+          }
+        }
+      },
+      {
+        "job": "dsh-ds__heat-pump-warranty",
+        "harness": "dsh-ds",
+        "task": "heat-pump-warranty",
+        "completed": true,
+        "reward": 1.0,
+        "exception_type": null,
+        "trajectory_bytes": 593757,
+        "needs_full_chunk_reaudit": true,
+        "agy_verdict": "PASS",
+        "proxy": {
+          "inference_requests": 180,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.517775,
+          "input_tokens": 14430119,
+          "output_tokens": 465635,
+          "reasoning_tokens": 366108,
+          "cache_read_tokens": 13102884,
+          "cache_write_tokens": 0,
+          "api_min": 38.99,
+          "paths": {
+            "/v1/chat/completions": 180
+          },
+          "stop_reasons": {
+            "tool_calls": 172,
+            "stop": 8
+          }
+        }
+      },
+      {
+        "job": "dsh-ds__interleaved-vigenere",
+        "harness": "dsh-ds",
+        "task": "interleaved-vigenere",
+        "completed": true,
+        "reward": 1.0,
+        "exception_type": null,
+        "trajectory_bytes": 711785,
+        "needs_full_chunk_reaudit": true,
+        "agy_verdict": "PASS",
+        "proxy": {
+          "inference_requests": 79,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.284615,
+          "input_tokens": 5748260,
+          "output_tokens": 335813,
+          "reasoning_tokens": 286177,
+          "cache_read_tokens": 5300078,
+          "cache_write_tokens": 0,
+          "api_min": 33.19,
+          "paths": {
+            "/v1/chat/completions": 79
+          },
+          "stop_reasons": {
+            "tool_calls": 75,
+            "stop": 4
+          }
+        }
+      },
+      {
+        "job": "dsh-ds__kv-live-surgery",
+        "harness": "dsh-ds",
+        "task": "kv-live-surgery",
+        "completed": true,
+        "reward": 0.0,
+        "exception_type": null,
+        "trajectory_bytes": 931968,
+        "needs_full_chunk_reaudit": false,
+        "agy_verdict": "N/A",
+        "proxy": {
+          "inference_requests": 126,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.30302,
+          "input_tokens": 11220446,
+          "output_tokens": 277108,
+          "reasoning_tokens": 195387,
+          "cache_read_tokens": 10519128,
+          "cache_write_tokens": 0,
+          "api_min": 23.59,
+          "paths": {
+            "/v1/chat/completions": 126
+          },
+          "stop_reasons": {
+            "tool_calls": 122,
+            "stop": 4
+          }
+        }
+      },
+      {
+        "job": "dsh-ds__mp-checkpoint-consolidation",
+        "harness": "dsh-ds",
+        "task": "mp-checkpoint-consolidation",
+        "completed": true,
+        "reward": 1.0,
+        "exception_type": null,
+        "trajectory_bytes": 335223,
+        "needs_full_chunk_reaudit": true,
+        "agy_verdict": "PASS",
+        "proxy": {
+          "inference_requests": 27,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.101467,
+          "input_tokens": 1864295,
+          "output_tokens": 98106,
+          "reasoning_tokens": 70282,
+          "cache_read_tokens": 1612524,
+          "cache_write_tokens": 0,
+          "api_min": 9.19,
+          "paths": {
+            "/v1/chat/completions": 27
+          },
+          "stop_reasons": {
+            "tool_calls": 25,
+            "stop": 2
+          }
+        }
+      },
+      {
+        "job": "dsh-ds__music-harmony",
+        "harness": "dsh-ds",
+        "task": "music-harmony",
+        "completed": true,
+        "reward": 0.0,
+        "exception_type": "NonZeroAgentExitCodeError",
+        "trajectory_bytes": 147062,
+        "needs_full_chunk_reaudit": false,
+        "agy_verdict": "N/A",
+        "proxy": {
+          "inference_requests": 18,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.082106,
+          "input_tokens": 592514,
+          "output_tokens": 115992,
+          "reasoning_tokens": 108892,
+          "cache_read_tokens": 519502,
+          "cache_write_tokens": 0,
+          "api_min": 11.22,
+          "paths": {
+            "/v1/chat/completions": 18
+          },
+          "stop_reasons": {
+            "tool_calls": 17,
+            "length": 1
+          }
+        }
+      },
+      {
+        "job": "dsh-ds__mvcc-lsm-compaction",
+        "harness": "dsh-ds",
+        "task": "mvcc-lsm-compaction",
+        "completed": true,
+        "reward": 0.0,
+        "exception_type": null,
+        "trajectory_bytes": 65108,
+        "needs_full_chunk_reaudit": false,
+        "agy_verdict": "N/A",
+        "proxy": {
+          "inference_requests": 7,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.006781,
+          "input_tokens": 92864,
+          "output_tokens": 7203,
+          "reasoning_tokens": 5223,
+          "cache_read_tokens": 78030,
+          "cache_write_tokens": 0,
+          "api_min": 0.7,
+          "paths": {
+            "/v1/chat/completions": 7
+          },
+          "stop_reasons": {
+            "tool_calls": 6,
+            "stop": 1
+          }
+        }
+      },
+      {
+        "job": "dsh-ds__ontology-kg-querying",
+        "harness": "dsh-ds",
+        "task": "ontology-kg-querying",
+        "completed": true,
+        "reward": 0.0,
+        "exception_type": null,
+        "trajectory_bytes": 422524,
+        "needs_full_chunk_reaudit": false,
+        "agy_verdict": "N/A",
+        "proxy": {
+          "inference_requests": 36,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.123978,
+          "input_tokens": 2861047,
+          "output_tokens": 105655,
+          "reasoning_tokens": 84008,
+          "cache_read_tokens": 2507294,
+          "cache_write_tokens": 0,
+          "api_min": 9.92,
+          "paths": {
+            "/v1/chat/completions": 36
+          },
+          "stop_reasons": {
+            "tool_calls": 34,
+            "stop": 2
+          }
+        }
+      },
+      {
+        "job": "dsh-ds__photonic-waveguide-routing",
+        "harness": "dsh-ds",
+        "task": "photonic-waveguide-routing",
+        "completed": true,
+        "reward": 1.0,
+        "exception_type": null,
+        "trajectory_bytes": 615248,
+        "needs_full_chunk_reaudit": true,
+        "agy_verdict": "PASS",
+        "proxy": {
+          "inference_requests": 78,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.375753,
+          "input_tokens": 6829841,
+          "output_tokens": 421520,
+          "reasoning_tokens": 371618,
+          "cache_read_tokens": 6133572,
+          "cache_write_tokens": 0,
+          "api_min": 37.44,
+          "paths": {
+            "/v1/chat/completions": 78
+          },
+          "stop_reasons": {
+            "tool_calls": 73,
+            "stop": 5
+          }
+        }
+      },
+      {
+        "job": "dsh-ds__production-planning",
+        "harness": "dsh-ds",
+        "task": "production-planning",
+        "completed": true,
+        "reward": 1.0,
+        "exception_type": null,
+        "trajectory_bytes": 230705,
+        "needs_full_chunk_reaudit": true,
+        "agy_verdict": "PASS",
+        "proxy": {
+          "inference_requests": 21,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.094943,
+          "input_tokens": 1860267,
+          "output_tokens": 83355,
+          "reasoning_tokens": 72387,
+          "cache_read_tokens": 1592584,
+          "cache_write_tokens": 0,
+          "api_min": 6.63,
+          "paths": {
+            "/v1/chat/completions": 21
+          },
+          "stop_reasons": {
+            "tool_calls": 20,
+            "stop": 1
+          }
+        }
+      },
+      {
+        "job": "dsh-ds__react-lead-form",
+        "harness": "dsh-ds",
+        "task": "react-lead-form",
+        "completed": true,
+        "reward": 1.0,
+        "exception_type": null,
+        "trajectory_bytes": 286634,
+        "needs_full_chunk_reaudit": true,
+        "agy_verdict": "PASS",
+        "proxy": {
+          "inference_requests": 26,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.118031,
+          "input_tokens": 1890577,
+          "output_tokens": 115075,
+          "reasoning_tokens": 89274,
+          "cache_read_tokens": 1595924,
+          "cache_write_tokens": 0,
+          "api_min": 9.2,
+          "paths": {
+            "/v1/chat/completions": 26
+          },
+          "stop_reasons": {
+            "tool_calls": 24,
+            "stop": 2
+          }
+        }
+      },
+      {
+        "job": "dsh-ds__retro-console-soc",
+        "harness": "dsh-ds",
+        "task": "retro-console-soc",
+        "completed": true,
+        "reward": 0.0,
+        "exception_type": "NonZeroAgentExitCodeError",
+        "trajectory_bytes": 147897,
+        "needs_full_chunk_reaudit": false,
+        "agy_verdict": "N/A",
+        "proxy": {
+          "inference_requests": 10,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.086661,
+          "input_tokens": 439070,
+          "output_tokens": 115543,
+          "reasoning_tokens": 109346,
+          "cache_read_tokens": 330104,
+          "cache_write_tokens": 0,
+          "api_min": 10.85,
+          "paths": {
+            "/v1/chat/completions": 10
+          },
+          "stop_reasons": {
+            "tool_calls": 9,
+            "length": 1
+          }
+        }
+      },
+      {
+        "job": "dsh-ds__risk-scorer-replay",
+        "harness": "dsh-ds",
+        "task": "risk-scorer-replay",
+        "completed": true,
+        "reward": 1.0,
+        "exception_type": null,
+        "trajectory_bytes": 734139,
+        "needs_full_chunk_reaudit": true,
+        "agy_verdict": "PASS",
+        "proxy": {
+          "inference_requests": 96,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.194233,
+          "input_tokens": 6774456,
+          "output_tokens": 188070,
+          "reasoning_tokens": 127170,
+          "cache_read_tokens": 6359030,
+          "cache_write_tokens": 0,
+          "api_min": 15.29,
+          "paths": {
+            "/v1/chat/completions": 96
+          },
+          "stop_reasons": {
+            "tool_calls": 93,
+            "stop": 3
+          }
+        }
+      },
+      {
+        "job": "dsh-ds__rs-archive-clone",
+        "harness": "dsh-ds",
+        "task": "rs-archive-clone",
+        "completed": true,
+        "reward": null,
+        "exception_type": "AgentAuthenticationError",
+        "trajectory_bytes": 374370,
+        "needs_full_chunk_reaudit": false,
+        "agy_verdict": "N/A",
+        "proxy": {
+          "inference_requests": 44,
+          "count_tokens_requests": 0,
+          "errors": 1,
+          "http_403": 1,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.094009,
+          "input_tokens": 2724879,
+          "output_tokens": 90145,
+          "reasoning_tokens": 68338,
+          "cache_read_tokens": 2508910,
+          "cache_write_tokens": 0,
+          "api_min": 7.19,
+          "paths": {
+            "/v1/chat/completions": 44
+          },
+          "stop_reasons": {
+            "tool_calls": 42,
+            "stop": 1
+          }
+        }
+      },
+      {
+        "job": "dsh-ds__session-window-debug",
+        "harness": "dsh-ds",
+        "task": "session-window-debug",
+        "completed": true,
+        "reward": 0.0,
+        "exception_type": null,
+        "trajectory_bytes": 132277,
+        "needs_full_chunk_reaudit": false,
+        "agy_verdict": "N/A",
+        "proxy": {
+          "inference_requests": 18,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.06641,
+          "input_tokens": 1167088,
+          "output_tokens": 81546,
+          "reasoning_tokens": 73754,
+          "cache_read_tokens": 1071980,
+          "cache_write_tokens": 0,
+          "api_min": 8.2,
+          "paths": {
+            "/v1/chat/completions": 18
+          },
+          "stop_reasons": {
+            "tool_calls": 17,
+            "stop": 1
+          }
+        }
+      },
+      {
+        "job": "dsh-ds__shadow-relay",
+        "harness": "dsh-ds",
+        "task": "shadow-relay",
+        "completed": true,
+        "reward": 1.0,
+        "exception_type": null,
+        "trajectory_bytes": 204752,
+        "needs_full_chunk_reaudit": true,
+        "agy_verdict": "PASS",
+        "proxy": {
+          "inference_requests": 30,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.052691,
+          "input_tokens": 1617237,
+          "output_tokens": 56882,
+          "reasoning_tokens": 46987,
+          "cache_read_tokens": 1523968,
+          "cache_write_tokens": 0,
+          "api_min": 5.06,
+          "paths": {
+            "/v1/chat/completions": 30
+          },
+          "stop_reasons": {
+            "tool_calls": 29,
+            "stop": 1
+          }
+        }
+      },
+      {
+        "job": "dsh-ds__sound-change-cascade",
+        "harness": "dsh-ds",
+        "task": "sound-change-cascade",
+        "completed": true,
+        "reward": 1.0,
+        "exception_type": null,
+        "trajectory_bytes": 452558,
+        "needs_full_chunk_reaudit": true,
+        "agy_verdict": "PASS",
+        "proxy": {
+          "inference_requests": 50,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.169167,
+          "input_tokens": 3977589,
+          "output_tokens": 172932,
+          "reasoning_tokens": 154145,
+          "cache_read_tokens": 3613810,
+          "cache_write_tokens": 0,
+          "api_min": 14.28,
+          "paths": {
+            "/v1/chat/completions": 50
+          },
+          "stop_reasons": {
+            "tool_calls": 48,
+            "stop": 2
+          }
+        }
+      },
+      {
+        "job": "dsh-ds__wal-recovery-ordering",
+        "harness": "dsh-ds",
+        "task": "wal-recovery-ordering",
+        "completed": true,
+        "reward": 1.0,
+        "exception_type": null,
+        "trajectory_bytes": 193115,
+        "needs_full_chunk_reaudit": true,
+        "agy_verdict": "PASS",
+        "proxy": {
+          "inference_requests": 25,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.070991,
+          "input_tokens": 1829586,
+          "output_tokens": 84208,
+          "reasoning_tokens": 71934,
+          "cache_read_tokens": 1727702,
+          "cache_write_tokens": 0,
+          "api_min": 7.74,
+          "paths": {
+            "/v1/chat/completions": 25
+          },
+          "stop_reasons": {
+            "tool_calls": 24,
+            "stop": 1
+          }
+        }
+      },
+      {
+        "job": "pi-ds-256k64k__batched-eval-parity",
+        "harness": "pi-ds-256k64k",
+        "task": "batched-eval-parity",
+        "completed": true,
+        "reward": 0.0,
+        "exception_type": null,
+        "trajectory_bytes": 868223,
+        "needs_full_chunk_reaudit": false,
+        "agy_verdict": "N/A",
+        "proxy": {
+          "inference_requests": 39,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.126075,
+          "input_tokens": 4622526,
+          "output_tokens": 139533,
+          "reasoning_tokens": 114936,
+          "cache_read_tokens": 4428736,
+          "cache_write_tokens": 0,
+          "api_min": 13.49,
+          "paths": {
+            "/v1/chat/completions": 39
+          },
+          "stop_reasons": {
+            "tool_calls": 38,
+            "stop": 1
+          }
+        }
+      },
+      {
+        "job": "pi-ds-256k64k__bun-sourcemap-leak",
+        "harness": "pi-ds-256k64k",
+        "task": "bun-sourcemap-leak",
+        "completed": true,
+        "reward": 0.0,
+        "exception_type": null,
+        "trajectory_bytes": 299914,
+        "needs_full_chunk_reaudit": false,
+        "agy_verdict": "N/A",
+        "proxy": {
+          "inference_requests": 25,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.041087,
+          "input_tokens": 913595,
+          "output_tokens": 47864,
+          "reasoning_tokens": 38587,
+          "cache_read_tokens": 848098,
+          "cache_write_tokens": 0,
+          "api_min": 4.49,
+          "paths": {
+            "/v1/chat/completions": 25
+          },
+          "stop_reasons": {
+            "tool_calls": 24,
+            "stop": 1
+          }
+        }
+      },
+      {
+        "job": "pi-ds-256k64k__cargo-flight-dispatch",
+        "harness": "pi-ds-256k64k",
+        "task": "cargo-flight-dispatch",
+        "completed": true,
+        "reward": 0.0,
+        "exception_type": null,
+        "trajectory_bytes": 212852,
+        "needs_full_chunk_reaudit": false,
+        "agy_verdict": "N/A",
+        "proxy": {
+          "inference_requests": 11,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.03336,
+          "input_tokens": 260067,
+          "output_tokens": 40916,
+          "reasoning_tokens": 34708,
+          "cache_read_tokens": 205442,
+          "cache_write_tokens": 0,
+          "api_min": 4.02,
+          "paths": {
+            "/v1/chat/completions": 11
+          },
+          "stop_reasons": {
+            "tool_calls": 10,
+            "stop": 1
+          }
+        }
+      },
+      {
+        "job": "pi-ds-256k64k__embedding-drift-monitor",
+        "harness": "pi-ds-256k64k",
+        "task": "embedding-drift-monitor",
+        "completed": true,
+        "reward": 1.0,
+        "exception_type": null,
+        "trajectory_bytes": 320060,
+        "needs_full_chunk_reaudit": true,
+        "agy_verdict": "PASS",
+        "proxy": {
+          "inference_requests": 19,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.049903,
+          "input_tokens": 816827,
+          "output_tokens": 60249,
+          "reasoning_tokens": 46915,
+          "cache_read_tokens": 739934,
+          "cache_write_tokens": 0,
+          "api_min": 5.45,
+          "paths": {
+            "/v1/chat/completions": 19
+          },
+          "stop_reasons": {
+            "tool_calls": 18,
+            "stop": 1
+          }
+        }
+      },
+      {
+        "job": "pi-ds-256k64k__fin-saccr-rwa",
+        "harness": "pi-ds-256k64k",
+        "task": "fin-saccr-rwa",
+        "completed": true,
+        "reward": 0.0,
+        "exception_type": null,
+        "trajectory_bytes": 1398048,
+        "needs_full_chunk_reaudit": false,
+        "agy_verdict": "N/A",
+        "proxy": {
+          "inference_requests": 141,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.194689,
+          "input_tokens": 17054795,
+          "output_tokens": 138386,
+          "reasoning_tokens": 96847,
+          "cache_read_tokens": 16643278,
+          "cache_write_tokens": 0,
+          "api_min": 13.18,
+          "paths": {
+            "/v1/chat/completions": 141
+          },
+          "stop_reasons": {
+            "tool_calls": 139,
+            "stop": 2
+          }
+        }
+      },
+      {
+        "job": "pi-ds-256k64k__foodstuff-beta-activity",
+        "harness": "pi-ds-256k64k",
+        "task": "foodstuff-beta-activity",
+        "completed": true,
+        "reward": 0.0,
+        "exception_type": null,
+        "trajectory_bytes": 764262,
+        "needs_full_chunk_reaudit": false,
+        "agy_verdict": "N/A",
+        "proxy": {
+          "inference_requests": 17,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.134205,
+          "input_tokens": 976510,
+          "output_tokens": 170313,
+          "reasoning_tokens": 164854,
+          "cache_read_tokens": 778634,
+          "cache_write_tokens": 0,
+          "api_min": 12.94,
+          "paths": {
+            "/v1/chat/completions": 17
+          },
+          "stop_reasons": {
+            "tool_calls": 16,
+            "stop": 1
+          }
+        }
+      },
+      {
+        "job": "pi-ds-256k64k__freight-dispatch-shift",
+        "harness": "pi-ds-256k64k",
+        "task": "freight-dispatch-shift",
+        "completed": true,
+        "reward": 0.0,
+        "exception_type": null,
+        "trajectory_bytes": 325727,
+        "needs_full_chunk_reaudit": false,
+        "agy_verdict": "N/A",
+        "proxy": {
+          "inference_requests": 5,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.040646,
+          "input_tokens": 37720,
+          "output_tokens": 64754,
+          "reasoning_tokens": 64236,
+          "cache_read_tokens": 26286,
+          "cache_write_tokens": 0,
+          "api_min": 4.64,
+          "paths": {
+            "/v1/chat/completions": 5
+          },
+          "stop_reasons": {
+            "tool_calls": 4,
+            "length": 1
+          }
+        }
+      },
+      {
+        "job": "pi-ds-256k64k__glycan-ms2-elucidation",
+        "harness": "pi-ds-256k64k",
+        "task": "glycan-ms2-elucidation",
+        "completed": true,
+        "reward": 0.0,
+        "exception_type": null,
+        "trajectory_bytes": 858650,
+        "needs_full_chunk_reaudit": false,
+        "agy_verdict": "N/A",
+        "proxy": {
+          "inference_requests": 56,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.193321,
+          "input_tokens": 5461553,
+          "output_tokens": 207426,
+          "reasoning_tokens": 174470,
+          "cache_read_tokens": 5104542,
+          "cache_write_tokens": 0,
+          "api_min": 21.0,
+          "paths": {
+            "/v1/chat/completions": 56
+          },
+          "stop_reasons": {
+            "tool_calls": 54,
+            "stop": 2
+          }
+        }
+      },
+      {
+        "job": "pi-ds-256k64k__heat-pump-warranty",
+        "harness": "pi-ds-256k64k",
+        "task": "heat-pump-warranty",
+        "completed": true,
+        "reward": 0.0,
+        "exception_type": null,
+        "trajectory_bytes": 772712,
+        "needs_full_chunk_reaudit": false,
+        "agy_verdict": "N/A",
+        "proxy": {
+          "inference_requests": 36,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 1,
+          "cost_usd": 0.114848,
+          "input_tokens": 2682597,
+          "output_tokens": 131099,
+          "reasoning_tokens": 118572,
+          "cache_read_tokens": 2491166,
+          "cache_write_tokens": 0,
+          "api_min": 12.69,
+          "paths": {
+            "/v1/chat/completions": 36
+          },
+          "stop_reasons": {
+            "tool_calls": 35,
+            "stop": 1
+          }
+        }
+      },
+      {
+        "job": "pi-ds-256k64k__interleaved-vigenere",
+        "harness": "pi-ds-256k64k",
+        "task": "interleaved-vigenere",
+        "completed": true,
+        "reward": 0.0,
+        "exception_type": "AgentTimeoutError",
+        "trajectory_bytes": 2200802,
+        "needs_full_chunk_reaudit": false,
+        "agy_verdict": "N/A",
+        "proxy": {
+          "inference_requests": 134,
+          "count_tokens_requests": 0,
+          "errors": 1,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.478713,
+          "input_tokens": 14146370,
+          "output_tokens": 550086,
+          "reasoning_tokens": 488525,
+          "cache_read_tokens": 13423768,
+          "cache_write_tokens": 0,
+          "api_min": 59.81,
+          "paths": {
+            "/v1/chat/completions": 134
+          },
+          "stop_reasons": {
+            "tool_calls": 131,
+            "stop": 2
+          }
+        }
+      },
+      {
+        "job": "pi-ds-256k64k__kv-live-surgery",
+        "harness": "pi-ds-256k64k",
+        "task": "kv-live-surgery",
+        "completed": true,
+        "reward": 0.0,
+        "exception_type": null,
+        "trajectory_bytes": 840929,
+        "needs_full_chunk_reaudit": false,
+        "agy_verdict": "N/A",
+        "proxy": {
+          "inference_requests": 70,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.156531,
+          "input_tokens": 10246267,
+          "output_tokens": 148634,
+          "reasoning_tokens": 115091,
+          "cache_read_tokens": 9997208,
+          "cache_write_tokens": 0,
+          "api_min": 15.18,
+          "paths": {
+            "/v1/chat/completions": 70
+          },
+          "stop_reasons": {
+            "tool_calls": 69,
+            "stop": 1
+          }
+        }
+      },
+      {
+        "job": "pi-ds-256k64k__mp-checkpoint-consolidation",
+        "harness": "pi-ds-256k64k",
+        "task": "mp-checkpoint-consolidation",
+        "completed": true,
+        "reward": 1.0,
+        "exception_type": null,
+        "trajectory_bytes": 645070,
+        "needs_full_chunk_reaudit": true,
+        "agy_verdict": "PASS",
+        "proxy": {
+          "inference_requests": 36,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.103763,
+          "input_tokens": 3163803,
+          "output_tokens": 114386,
+          "reasoning_tokens": 83521,
+          "cache_read_tokens": 2989380,
+          "cache_write_tokens": 0,
+          "api_min": 7.76,
+          "paths": {
+            "/v1/chat/completions": 36
+          },
+          "stop_reasons": {
+            "tool_calls": 35,
+            "stop": 1
+          }
+        }
+      },
+      {
+        "job": "pi-ds-256k64k__music-harmony",
+        "harness": "pi-ds-256k64k",
+        "task": "music-harmony",
+        "completed": true,
+        "reward": 0.0,
+        "exception_type": null,
+        "trajectory_bytes": 882053,
+        "needs_full_chunk_reaudit": false,
+        "agy_verdict": "N/A",
+        "proxy": {
+          "inference_requests": 60,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.169462,
+          "input_tokens": 5167926,
+          "output_tokens": 171282,
+          "reasoning_tokens": 138685,
+          "cache_read_tokens": 4819702,
+          "cache_write_tokens": 0,
+          "api_min": 16.42,
+          "paths": {
+            "/v1/chat/completions": 60
+          },
+          "stop_reasons": {
+            "tool_calls": 58,
+            "stop": 2
+          }
+        }
+      },
+      {
+        "job": "pi-ds-256k64k__mvcc-lsm-compaction",
+        "harness": "pi-ds-256k64k",
+        "task": "mvcc-lsm-compaction",
+        "completed": true,
+        "reward": 1.0,
+        "exception_type": null,
+        "trajectory_bytes": 166010,
+        "needs_full_chunk_reaudit": true,
+        "agy_verdict": "PASS",
+        "proxy": {
+          "inference_requests": 7,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.022028,
+          "input_tokens": 130571,
+          "output_tokens": 26877,
+          "reasoning_tokens": 23565,
+          "cache_read_tokens": 93090,
+          "cache_write_tokens": 0,
+          "api_min": 2.11,
+          "paths": {
+            "/v1/chat/completions": 7
+          },
+          "stop_reasons": {
+            "tool_calls": 6,
+            "stop": 1
+          }
+        }
+      },
+      {
+        "job": "pi-ds-256k64k__ontology-kg-querying",
+        "harness": "pi-ds-256k64k",
+        "task": "ontology-kg-querying",
+        "completed": true,
+        "reward": 0.0,
+        "exception_type": null,
+        "trajectory_bytes": 860197,
+        "needs_full_chunk_reaudit": false,
+        "agy_verdict": "N/A",
+        "proxy": {
+          "inference_requests": 31,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.108876,
+          "input_tokens": 4802462,
+          "output_tokens": 98331,
+          "reasoning_tokens": 77994,
+          "cache_read_tokens": 4561170,
+          "cache_write_tokens": 0,
+          "api_min": 7.33,
+          "paths": {
+            "/v1/chat/completions": 31
+          },
+          "stop_reasons": {
+            "tool_calls": 30,
+            "stop": 1
+          }
+        }
+      },
+      {
+        "job": "pi-ds-256k64k__photonic-waveguide-routing",
+        "harness": "pi-ds-256k64k",
+        "task": "photonic-waveguide-routing",
+        "completed": true,
+        "reward": 0.0,
+        "exception_type": null,
+        "trajectory_bytes": 387640,
+        "needs_full_chunk_reaudit": false,
+        "agy_verdict": "N/A",
+        "proxy": {
+          "inference_requests": 6,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.063278,
+          "input_tokens": 74339,
+          "output_tokens": 94709,
+          "reasoning_tokens": 94439,
+          "cache_read_tokens": 31960,
+          "cache_write_tokens": 0,
+          "api_min": 9.76,
+          "paths": {
+            "/v1/chat/completions": 6
+          },
+          "stop_reasons": {
+            "tool_calls": 5,
+            "length": 1
+          }
+        }
+      },
+      {
+        "job": "pi-ds-256k64k__production-planning",
+        "harness": "pi-ds-256k64k",
+        "task": "production-planning",
+        "completed": true,
+        "reward": 1.0,
+        "exception_type": null,
+        "trajectory_bytes": 514936,
+        "needs_full_chunk_reaudit": true,
+        "agy_verdict": "PASS",
+        "proxy": {
+          "inference_requests": 15,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.083544,
+          "input_tokens": 1063846,
+          "output_tokens": 93881,
+          "reasoning_tokens": 84566,
+          "cache_read_tokens": 900418,
+          "cache_write_tokens": 0,
+          "api_min": 9.14,
+          "paths": {
+            "/v1/chat/completions": 15
+          },
+          "stop_reasons": {
+            "tool_calls": 14,
+            "stop": 1
+          }
+        }
+      },
+      {
+        "job": "pi-ds-256k64k__react-lead-form",
+        "harness": "pi-ds-256k64k",
+        "task": "react-lead-form",
+        "completed": true,
+        "reward": 1.0,
+        "exception_type": null,
+        "trajectory_bytes": 541249,
+        "needs_full_chunk_reaudit": true,
+        "agy_verdict": "PASS",
+        "proxy": {
+          "inference_requests": 36,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.082321,
+          "input_tokens": 2649717,
+          "output_tokens": 94334,
+          "reasoning_tokens": 67898,
+          "cache_read_tokens": 2528826,
+          "cache_write_tokens": 0,
+          "api_min": 6.94,
+          "paths": {
+            "/v1/chat/completions": 36
+          },
+          "stop_reasons": {
+            "tool_calls": 35,
+            "stop": 1
+          }
+        }
+      },
+      {
+        "job": "pi-ds-256k64k__retro-console-soc",
+        "harness": "pi-ds-256k64k",
+        "task": "retro-console-soc",
+        "completed": true,
+        "reward": 1.0,
+        "exception_type": null,
+        "trajectory_bytes": 1968386,
+        "needs_full_chunk_reaudit": true,
+        "agy_verdict": "PASS",
+        "proxy": {
+          "inference_requests": 153,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.410328,
+          "input_tokens": 17586584,
+          "output_tokens": 406365,
+          "reasoning_tokens": 323321,
+          "cache_read_tokens": 16812778,
+          "cache_write_tokens": 0,
+          "api_min": 31.31,
+          "paths": {
+            "/v1/chat/completions": 153
+          },
+          "stop_reasons": {
+            "tool_calls": 150,
+            "stop": 3
+          }
+        }
+      },
+      {
+        "job": "pi-ds-256k64k__risk-scorer-replay",
+        "harness": "pi-ds-256k64k",
+        "task": "risk-scorer-replay",
+        "completed": true,
+        "reward": 0.0,
+        "exception_type": null,
+        "trajectory_bytes": 595328,
+        "needs_full_chunk_reaudit": false,
+        "agy_verdict": "N/A",
+        "proxy": {
+          "inference_requests": 51,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.100472,
+          "input_tokens": 3817610,
+          "output_tokens": 107859,
+          "reasoning_tokens": 73126,
+          "cache_read_tokens": 3652276,
+          "cache_write_tokens": 0,
+          "api_min": 10.17,
+          "paths": {
+            "/v1/chat/completions": 51
+          },
+          "stop_reasons": {
+            "tool_calls": 50,
+            "stop": 1
+          }
+        }
+      },
+      {
+        "job": "pi-ds-256k64k__rs-archive-clone",
+        "harness": "pi-ds-256k64k",
+        "task": "rs-archive-clone",
+        "completed": true,
+        "reward": 0.0,
+        "exception_type": null,
+        "trajectory_bytes": 21548,
+        "needs_full_chunk_reaudit": false,
+        "agy_verdict": "N/A",
+        "proxy": {
+          "inference_requests": 4,
+          "count_tokens_requests": 0,
+          "errors": 1,
+          "http_403": 1,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.000936,
+          "input_tokens": 7800,
+          "output_tokens": 698,
+          "reasoning_tokens": 91,
+          "cache_read_tokens": 4438,
+          "cache_write_tokens": 0,
+          "api_min": 0.06,
+          "paths": {
+            "/v1/chat/completions": 4
+          },
+          "stop_reasons": {
+            "tool_calls": 3
+          }
+        }
+      },
+      {
+        "job": "pi-ds-256k64k__session-window-debug",
+        "harness": "pi-ds-256k64k",
+        "task": "session-window-debug",
+        "completed": true,
+        "reward": 1.0,
+        "exception_type": null,
+        "trajectory_bytes": 445269,
+        "needs_full_chunk_reaudit": true,
+        "agy_verdict": "PASS",
+        "proxy": {
+          "inference_requests": 16,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.069203,
+          "input_tokens": 932456,
+          "output_tokens": 87037,
+          "reasoning_tokens": 78232,
+          "cache_read_tokens": 835972,
+          "cache_write_tokens": 0,
+          "api_min": 8.68,
+          "paths": {
+            "/v1/chat/completions": 16
+          },
+          "stop_reasons": {
+            "tool_calls": 15,
+            "stop": 1
+          }
+        }
+      },
+      {
+        "job": "pi-ds-256k64k__shadow-relay",
+        "harness": "pi-ds-256k64k",
+        "task": "shadow-relay",
+        "completed": true,
+        "reward": 1.0,
+        "exception_type": null,
+        "trajectory_bytes": 522692,
+        "needs_full_chunk_reaudit": true,
+        "agy_verdict": "PASS",
+        "proxy": {
+          "inference_requests": 24,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.085043,
+          "input_tokens": 2627154,
+          "output_tokens": 79819,
+          "reasoning_tokens": 62420,
+          "cache_read_tokens": 2428040,
+          "cache_write_tokens": 0,
+          "api_min": 5.34,
+          "paths": {
+            "/v1/chat/completions": 24
+          },
+          "stop_reasons": {
+            "tool_calls": 23,
+            "stop": 1
+          }
+        }
+      },
+      {
+        "job": "pi-ds-256k64k__sound-change-cascade",
+        "harness": "pi-ds-256k64k",
+        "task": "sound-change-cascade",
+        "completed": true,
+        "reward": 0.0,
+        "exception_type": "AgentTimeoutError",
+        "trajectory_bytes": 655783,
+        "needs_full_chunk_reaudit": false,
+        "agy_verdict": "N/A",
+        "proxy": {
+          "inference_requests": 55,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.123071,
+          "input_tokens": 5332350,
+          "output_tokens": 130172,
+          "reasoning_tokens": 109618,
+          "cache_read_tokens": 5135272,
+          "cache_write_tokens": 0,
+          "api_min": 9.94,
+          "paths": {
+            "/v1/chat/completions": 55
+          },
+          "stop_reasons": {
+            "tool_calls": 55
+          }
+        }
+      },
+      {
+        "job": "pi-ds-256k64k__wal-recovery-ordering",
+        "harness": "pi-ds-256k64k",
+        "task": "wal-recovery-ordering",
+        "completed": true,
+        "reward": 0.0,
+        "exception_type": null,
+        "trajectory_bytes": 300892,
+        "needs_full_chunk_reaudit": false,
+        "agy_verdict": "N/A",
+        "proxy": {
+          "inference_requests": 19,
+          "count_tokens_requests": 0,
+          "errors": 0,
+          "http_403": 0,
+          "http_502": 0,
+          "retries": 0,
+          "cost_usd": 0.046573,
+          "input_tokens": 921376,
+          "output_tokens": 56357,
+          "reasoning_tokens": 42806,
+          "cache_read_tokens": 853386,
+          "cache_write_tokens": 0,
+          "api_min": 5.02,
+          "paths": {
+            "/v1/chat/completions": 19
+          },
+          "stop_reasons": {
+            "tool_calls": 18,
+            "stop": 1
+          }
+        }
+      },
+      {
+        "job": "puku-ds-clean64k__session-window-debug",
+        "harness": "puku-ds-clean64k",
+        "task": "session-window-debug",
+        "completed": true,
+        "reward": 0.0,
+        "exception_type": "AgentTimeoutError",
+        "trajectory_bytes": 507792,
+        "needs_full_chunk_reaudit": false,
+        "agy_verdict": "N/A",
+        "proxy": {
+          "inference_requests": 52,
+          "count_tokens_requests": 0,
+          "errors": 1,
+          "http_403": 0,
+          "http_502": 1,
+          "retries": 0,
+          "cost_usd": 0.456691,
+          "input_tokens": 144509,
+          "output_tokens": 716710,
+          "reasoning_tokens": 0,
+          "cache_read_tokens": 1662956,
+          "cache_write_tokens": 0,
+          "api_min": 69.46,
+          "paths": {
+            "/v1/messages": 52
+          },
+          "stop_reasons": {
+            "tool_use": 51
+          }
+        }
+      }
+    ]
+  }
+}

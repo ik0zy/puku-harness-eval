@@ -1,0 +1,152 @@
+{
+    "schema_version": 1,
+    "id": "b9110f70-7cf1-489a-abf0-0beaa7c2b8e4",
+    "task_name": "terminal-bench/mp-checkpoint-consolidation",
+    "trial_name": "mp-checkpoint-consolidation__s3NHaEK",
+    "trial_uri": "file:///data/home/puku-eval/jobs_fullcap_ds/claude-code-fc__mp-checkpoint-consolidation/mp-checkpoint-consolidation__s3NHaEK",
+    "task_id": {
+        "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/mp-checkpoint-consolidation"
+    },
+    "source": null,
+    "task_checksum": "02a8218e13b9010fecdb4e31a72857073252d6a99b2c3369ae5873b22477918a",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/mp-checkpoint-consolidation",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "mp-checkpoint-consolidation__s3NHaEK",
+        "trials_dir": "/data/home/puku-eval/jobs_fullcap_ds/claude-code-fc__mp-checkpoint-consolidation",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": 0.125,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "claude-code",
+            "import_path": null,
+            "model_name": "anthropic/deepseek-v4p1-flash-1214",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "version": "2.1.358",
+                "disable_web_search": true,
+                "base_url": "http://172.17.0.1:18787/run/claude-code-fc__mp-checkpoint-consolidation",
+                "reasoning_effort": "max"
+            },
+            "env": {
+                "ANTHROPIC_API_KEY": "dumm****oxy",
+                "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "128000",
+                "CLAUDE_CODE_DISABLE_UNKNOWN_MODEL_WINDOW_ENFORCEMENT": "1",
+                "CLAUDE_CODE_MAX_CONTEXT_TOKENS": "1048576",
+                "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "1000000",
+                "CLAUDE_CODE_SUBAGENT_MODEL_FORCE": "1"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "dc363bc9-0167-48b8-bea2-3e404ff1f54b",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "claude-code",
+        "version": "2.1.358",
+        "model_info": {
+            "name": "deepseek-v4p1-flash-1214",
+            "provider": "anthropic"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 23035908,
+        "n_cache_tokens": 22635926,
+        "n_output_tokens": 306976,
+        "cost_usd": null,
+        "model_usage": {
+            "accounts/fireworks/models/deepseek-v4p1-flash-1214": {
+                "n_input_tokens": 23035908,
+                "n_cache_tokens": 22635926,
+                "n_output_tokens": 306976,
+                "cost_usd": null
+            }
+        },
+        "rollout_details": null,
+        "metadata": {
+            "cost_source": "unknown"
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 1.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-12-27T11:42:37.714066Z",
+    "finished_at": "2026-12-27T12:16:23.516217Z",
+    "environment_setup": {
+        "started_at": "2026-12-27T11:42:37.756183Z",
+        "finished_at": "2026-12-27T11:43:36.859973Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-27T11:43:36.860044Z",
+        "finished_at": "2026-12-27T11:44:28.489836Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-27T11:44:28.490207Z",
+        "finished_at": "2026-12-27T12:15:06.574346Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-27T12:15:23.283343Z",
+        "finished_at": "2026-12-27T12:16:23.516195Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

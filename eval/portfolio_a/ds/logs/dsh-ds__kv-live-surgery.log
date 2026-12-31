@@ -1,0 +1,25 @@
+>>> LAUNCH: dsh-ds__kv-live-surgery (cpus=2 eff_agent_to=3600s outer_to=5400s 2026-12-26T09:32:40Z)
+  1/1 Mean: 0.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:31:51 0:00:00
+adhoc • deepseek-harness • deepseek-v4p1-flash-1214
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 0.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 0.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 31m 51s
+Results written to 
+/data/home/puku-eval/jobs_portfolio_a_ds/dsh-ds__kv-live-surgery/result.json
+Inspect results by running `harbor view 
+/data/home/puku-eval/jobs_portfolio_a_ds`
+Share results by running `harbor upload 
+/data/home/puku-eval/jobs_portfolio_a_ds/dsh-ds__kv-live-surgery`
+
+>>> EXIT 0: dsh-ds__kv-live-surgery (2026-12-26T10:04:36Z)

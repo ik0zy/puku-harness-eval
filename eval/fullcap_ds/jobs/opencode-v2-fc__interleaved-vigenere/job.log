@@ -1,0 +1,47 @@
+Inference credentials: 1 mappings across 1 trials
+opencode-v2 / anthropic (1 trials): ANTHROPIC_API_KEY → ANTHROPIC_API_KEY; base URL=http://172.17.0.1:18787/run/opencode-v2-fc__interleaved-vigenere (configured/default); API format=Agent/SDK default (unknown)
+Skipping image OS validation for hb__7c9472d6c8191ad9f050779a654c9946: docker inspect returned 1
+Running command: apt-get update && apt-get install -y curl
+Command outputs captured
+Running command: set -euo pipefail; if ldd --version 2>&1 | grep -qi musl || [ -f /etc/alpine-release ]; then node --version && npm --version; else curl -fsSL https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.2/install.sh | env -u NODE_VERSION METHOD=script bash && export NVM_DIR="$HOME/.nvm" && . "$NVM_DIR/nvm.sh" && nvm install 22 && nvm alias default 22 && npm -v; fi && npm install --prefix "$HOME/.harbor/agents/opencode-v2" --no-audit --no-fund @opencode/cli@2.6.7 && "$HOME/.harbor/agents/opencode-v2/node_modules/.bin/opencode" --version
+Command outputs captured
+Running command: [ ! -f ~/.nvm/nvm.sh ] || . ~/.nvm/nvm.sh; if [ -x "$HOME/.harbor/agents/opencode-v2/node_modules/.bin/opencode" ]; then printf '%s\n' "$HOME/.harbor/agents/opencode-v2/node_modules/.bin/opencode"; else command -v opencode2 || command -v opencode; fi
+Command outputs captured
+Running command: mkdir -p /logs/agent/opencode-v2/xdg-config/opencode && printf '%s\n' '{
+  "providers": {
+    "anthropic": {
+      "models": {
+        "deepseek-v4p1-flash-1214": {
+          "limit": {
+            "context": 1048576,
+            "output": 384000
+          },
+          "compatibility": {
+            "requireSignature": false
+          }
+        }
+      },
+      "settings": {
+        "baseURL": "http://172.17.0.1:18787/run/opencode-v2-fc__interleaved-vigenere",
+        "apiKey": "{env:ANTHROPIC_API_KEY}"
+      }
+    }
+  },
+  "policies": [
+    {
+      "action": "tool.use",
+      "resource": "websearch:*",
+      "effect": "deny"
+    },
+    {
+      "action": "tool.use",
+      "resource": "webfetch:*",
+      "effect": "deny"
+    }
+  ]
+}' > /logs/agent/opencode-v2/xdg-config/opencode/opencode.json
+Command outputs captured
+Running command: set -o pipefail; /root/.harbor/agents/opencode-v2/node_modules/.bin/opencode run --standalone --model='anthropic/deepseek-v4p1-flash-1214#max' --format=json --thinking --auto 2>&1 </tmp/opencode-v2-instruction-6c552bd55aeb40389c894e0d5be1b04f.txt | stdbuf -oL tee /logs/agent/opencode-v2.txt
+Command outputs captured
+Collecting main service artifacts
+Skipping image OS validation for hb__791d8f264fe7df0ccffcb037dd443a6c: docker inspect returned 1

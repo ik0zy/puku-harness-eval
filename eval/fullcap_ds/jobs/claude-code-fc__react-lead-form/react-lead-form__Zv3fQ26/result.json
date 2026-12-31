@@ -1,0 +1,152 @@
+{
+    "schema_version": 1,
+    "id": "d3bdac2b-b8f8-4eba-8e72-17db13ce5db6",
+    "task_name": "terminal-bench/react-lead-form",
+    "trial_name": "react-lead-form__Zv3fQ26",
+    "trial_uri": "file:///data/home/puku-eval/jobs_fullcap_ds/claude-code-fc__react-lead-form/react-lead-form__Zv3fQ26",
+    "task_id": {
+        "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/react-lead-form"
+    },
+    "source": null,
+    "task_checksum": "0e99e296cc9a46ef9cdf83ff0df132278328ea044fb21a2e6f19fbbc8e9ce520",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/react-lead-form",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "react-lead-form__Zv3fQ26",
+        "trials_dir": "/data/home/puku-eval/jobs_fullcap_ds/claude-code-fc__react-lead-form",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": 0.125,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "claude-code",
+            "import_path": null,
+            "model_name": "anthropic/deepseek-v4p1-flash-1214",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "version": "2.1.358",
+                "disable_web_search": true,
+                "base_url": "http://172.17.0.1:18787/run/claude-code-fc__react-lead-form",
+                "reasoning_effort": "max"
+            },
+            "env": {
+                "ANTHROPIC_API_KEY": "dumm****oxy",
+                "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "128000",
+                "CLAUDE_CODE_DISABLE_UNKNOWN_MODEL_WINDOW_ENFORCEMENT": "1",
+                "CLAUDE_CODE_MAX_CONTEXT_TOKENS": "1048576",
+                "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "1000000",
+                "CLAUDE_CODE_SUBAGENT_MODEL_FORCE": "1"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "73aeb0ce-701f-4f98-b0ef-8152671ac390",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "claude-code",
+        "version": "2.1.358",
+        "model_info": {
+            "name": "deepseek-v4p1-flash-1214",
+            "provider": "anthropic"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 2508206,
+        "n_cache_tokens": 2380802,
+        "n_output_tokens": 99516,
+        "cost_usd": null,
+        "model_usage": {
+            "accounts/fireworks/models/deepseek-v4p1-flash-1214": {
+                "n_input_tokens": 2508206,
+                "n_cache_tokens": 2380802,
+                "n_output_tokens": 99516,
+                "cost_usd": null
+            }
+        },
+        "rollout_details": null,
+        "metadata": {
+            "cost_source": "unknown"
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 1.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-12-27T15:03:02.351614Z",
+    "finished_at": "2026-12-27T15:15:07.807819Z",
+    "environment_setup": {
+        "started_at": "2026-12-27T15:03:02.368839Z",
+        "finished_at": "2026-12-27T15:03:29.469027Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-27T15:03:29.469144Z",
+        "finished_at": "2026-12-27T15:03:44.114317Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-27T15:03:44.114674Z",
+        "finished_at": "2026-12-27T15:12:18.151577Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-27T15:12:30.923017Z",
+        "finished_at": "2026-12-27T15:15:07.807798Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

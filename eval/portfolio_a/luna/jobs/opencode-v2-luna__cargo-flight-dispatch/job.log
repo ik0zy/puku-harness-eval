@@ -1,0 +1,39 @@
+Inference credentials: 1 mappings across 1 trials
+opencode-v2 / openai (1 trials): OPENAI_API_KEY → OPENAI_API_KEY; base URL=http://172.17.0.1:18788/run/opencode-v2-luna__cargo-flight-dispatch/v1 (configured/default); API format=Agent/SDK default (unknown)
+Skipping image OS validation for hb__97c776321a3605c670fcb92bd07f03e4: docker inspect returned 1
+Running command: apt-get update && apt-get install -y curl
+Command outputs captured
+Running command: set -euo pipefail; if ldd --version 2>&1 | grep -qi musl || [ -f /etc/alpine-release ]; then node --version && npm --version; else curl -fsSL https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.2/install.sh | env -u NODE_VERSION METHOD=script bash && export NVM_DIR="$HOME/.nvm" && . "$NVM_DIR/nvm.sh" && nvm install 22 && nvm alias default 22 && npm -v; fi && npm install --prefix "$HOME/.harbor/agents/opencode-v2" --no-audit --no-fund @opencode/cli@2.6.7 && "$HOME/.harbor/agents/opencode-v2/node_modules/.bin/opencode" --version
+Command outputs captured
+Running command: [ ! -f ~/.nvm/nvm.sh ] || . ~/.nvm/nvm.sh; if [ -x "$HOME/.harbor/agents/opencode-v2/node_modules/.bin/opencode" ]; then printf '%s\n' "$HOME/.harbor/agents/opencode-v2/node_modules/.bin/opencode"; else command -v opencode2 || command -v opencode; fi
+Command outputs captured
+Running command: mkdir -p /logs/agent/opencode-v2/xdg-config/opencode && printf '%s\n' '{
+  "providers": {
+    "openai": {
+      "models": {
+        "gpt-6-luna": {}
+      },
+      "settings": {
+        "baseURL": "http://172.17.0.1:18788/run/opencode-v2-luna__cargo-flight-dispatch/v1",
+        "apiKey": "{env:OPENAI_API_KEY}"
+      }
+    }
+  },
+  "policies": [
+    {
+      "action": "tool.use",
+      "resource": "websearch:*",
+      "effect": "deny"
+    },
+    {
+      "action": "tool.use",
+      "resource": "webfetch:*",
+      "effect": "deny"
+    }
+  ]
+}' > /logs/agent/opencode-v2/xdg-config/opencode/opencode.json
+Command outputs captured
+Running command: set -o pipefail; /root/.harbor/agents/opencode-v2/node_modules/.bin/opencode run --standalone --model='openai/gpt-6-luna#max' --format=json --thinking --auto 2>&1 </tmp/opencode-v2-instruction-bb62379872af4353b74ddcabd289d3b2.txt | stdbuf -oL tee /logs/agent/opencode-v2.txt
+Command outputs captured
+Collecting main service artifacts
+Skipping image OS validation for hb__d06df27b1b2e7500aa7a780e16b29bda: docker inspect returned 1

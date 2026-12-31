@@ -1,0 +1,26 @@
+>>> LAUNCH: dsh-ds__photonic-waveguide-routing (cpus=2 eff_agent_to=3600s outer_to=5400s 2026-12-26T04:34:04Z)
+  1/1 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:49:52 0:00:00
+adhoc • deepseek-harness • deepseek-v4p1-flash-1214
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 49m 52s
+Results written to 
+/data/home/puku-eval/jobs_portfolio_a_ds/dsh-ds__photonic-waveguide-routing/resu
+lt.json
+Inspect results by running `harbor view 
+/data/home/puku-eval/jobs_portfolio_a_ds`
+Share results by running `harbor upload 
+/data/home/puku-eval/jobs_portfolio_a_ds/dsh-ds__photonic-waveguide-routing`
+
+>>> EXIT 0: dsh-ds__photonic-waveguide-routing (2026-12-26T05:24:01Z)

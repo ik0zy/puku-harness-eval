@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "id": "65e754be-3e18-48b2-a4a6-82b9fec7aa86",
+    "started_at": "2026-12-23T18:26:39.223000",
+    "updated_at": "2026-12-23T18:45:52.829613",
+    "finished_at": "2026-12-23T18:45:52.829613",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "claude-code__deepseek-v4p1-flash-1214__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "production-planning__iF3ZwdT"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 2372614,
+        "n_cache_tokens": 2205292,
+        "n_output_tokens": 197395,
+        "cost_usd": null
+    }
+}

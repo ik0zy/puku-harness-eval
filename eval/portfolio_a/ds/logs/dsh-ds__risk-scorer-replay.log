@@ -1,0 +1,25 @@
+>>> LAUNCH: dsh-ds__risk-scorer-replay (cpus=2 eff_agent_to=3600s outer_to=5400s 2026-12-26T05:48:55Z)
+  1/1 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:17:35 0:00:00
+adhoc • deepseek-harness • deepseek-v4p1-flash-1214
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 17m 35s
+Results written to 
+/data/home/puku-eval/jobs_portfolio_a_ds/dsh-ds__risk-scorer-replay/result.json
+Inspect results by running `harbor view 
+/data/home/puku-eval/jobs_portfolio_a_ds`
+Share results by running `harbor upload 
+/data/home/puku-eval/jobs_portfolio_a_ds/dsh-ds__risk-scorer-replay`
+
+>>> EXIT 0: dsh-ds__risk-scorer-replay (2026-12-26T06:06:36Z)

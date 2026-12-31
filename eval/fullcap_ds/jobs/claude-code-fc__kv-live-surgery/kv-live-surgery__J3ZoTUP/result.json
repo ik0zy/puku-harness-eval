@@ -1,0 +1,152 @@
+{
+    "schema_version": 1,
+    "id": "a7c4bc64-57b9-4f7f-9cec-7a5ec7b24411",
+    "task_name": "terminal-bench/kv-live-surgery",
+    "trial_name": "kv-live-surgery__J3ZoTUP",
+    "trial_uri": "file:///data/home/puku-eval/jobs_fullcap_ds/claude-code-fc__kv-live-surgery/kv-live-surgery__J3ZoTUP",
+    "task_id": {
+        "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/kv-live-surgery"
+    },
+    "source": null,
+    "task_checksum": "5550af1921925ebf3026fca97a7110272514c75ae07032aacbb6d016301bccea",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/kv-live-surgery",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "kv-live-surgery__J3ZoTUP",
+        "trials_dir": "/data/home/puku-eval/jobs_fullcap_ds/claude-code-fc__kv-live-surgery",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": 0.125,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "claude-code",
+            "import_path": null,
+            "model_name": "anthropic/deepseek-v4p1-flash-1214",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "version": "2.1.358",
+                "disable_web_search": true,
+                "base_url": "http://172.17.0.1:18787/run/claude-code-fc__kv-live-surgery",
+                "reasoning_effort": "max"
+            },
+            "env": {
+                "ANTHROPIC_API_KEY": "dumm****oxy",
+                "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "128000",
+                "CLAUDE_CODE_DISABLE_UNKNOWN_MODEL_WINDOW_ENFORCEMENT": "1",
+                "CLAUDE_CODE_MAX_CONTEXT_TOKENS": "1048576",
+                "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "1000000",
+                "CLAUDE_CODE_SUBAGENT_MODEL_FORCE": "1"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "ae03aad0-8278-44c6-a5c7-86fa3c3c2bca",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "claude-code",
+        "version": "2.1.358",
+        "model_info": {
+            "name": "deepseek-v4p1-flash-1214",
+            "provider": "anthropic"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 19282531,
+        "n_cache_tokens": 18936674,
+        "n_output_tokens": 227564,
+        "cost_usd": null,
+        "model_usage": {
+            "accounts/fireworks/models/deepseek-v4p1-flash-1214": {
+                "n_input_tokens": 19282531,
+                "n_cache_tokens": 18936674,
+                "n_output_tokens": 227564,
+                "cost_usd": null
+            }
+        },
+        "rollout_details": null,
+        "metadata": {
+            "cost_source": "unknown"
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-12-27T09:07:09.988994Z",
+    "finished_at": "2026-12-27T09:37:25.553291Z",
+    "environment_setup": {
+        "started_at": "2026-12-27T09:07:10.020317Z",
+        "finished_at": "2026-12-27T09:08:16.470164Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-27T09:08:16.581273Z",
+        "finished_at": "2026-12-27T09:08:41.674231Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-27T09:08:41.674553Z",
+        "finished_at": "2026-12-27T09:36:18.830493Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-27T09:36:42.711754Z",
+        "finished_at": "2026-12-27T09:37:25.553264Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

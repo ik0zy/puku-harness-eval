@@ -1,0 +1,145 @@
+{
+    "schema_version": 1,
+    "id": "30b71ed6-9d9f-4e6e-a681-28b9cf77e277",
+    "task_name": "terminal-bench/ontology-kg-querying",
+    "trial_name": "ontology-kg-querying__YEfFAPu",
+    "trial_uri": "file:///data/home/puku-eval/jobs/claude-code__ontology-kg-querying/ontology-kg-querying__YEfFAPu",
+    "task_id": {
+        "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/ontology-kg-querying"
+    },
+    "source": null,
+    "task_checksum": "3657c88a7172f212edbc537800b74742a998816ad08a957f5815baf5ea974e9a",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/ontology-kg-querying",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "ontology-kg-querying__YEfFAPu",
+        "trials_dir": "/data/home/puku-eval/jobs/claude-code__ontology-kg-querying",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": 0.125,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "claude-code",
+            "import_path": null,
+            "model_name": "anthropic/deepseek-v4p1-flash-1214",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "base_url": "http://172.17.0.1:18787/run/claude-code__ontology-kg-querying",
+                "reasoning_effort": "max"
+            },
+            "env": {
+                "ANTHROPIC_API_KEY": "dumm****oxy"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "583643d7-cd03-4c0e-a29a-a3623a5494e9",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "claude-code",
+        "version": "2.1.358",
+        "model_info": {
+            "name": "deepseek-v4p1-flash-1214",
+            "provider": "anthropic"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 7375793,
+        "n_cache_tokens": 7011878,
+        "n_output_tokens": 103592,
+        "cost_usd": null,
+        "model_usage": {
+            "accounts/fireworks/models/deepseek-v4p1-flash-1214": {
+                "n_input_tokens": 7375793,
+                "n_cache_tokens": 7011878,
+                "n_output_tokens": 103592,
+                "cost_usd": null
+            }
+        },
+        "rollout_details": null,
+        "metadata": {
+            "cost_source": "unknown"
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-12-24T09:06:03.017264Z",
+    "finished_at": "2026-12-24T09:17:54.182514Z",
+    "environment_setup": {
+        "started_at": "2026-12-24T09:06:03.040308Z",
+        "finished_at": "2026-12-24T09:06:07.608542Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-24T09:06:07.608627Z",
+        "finished_at": "2026-12-24T09:07:11.253393Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-24T09:07:11.253804Z",
+        "finished_at": "2026-12-24T09:17:09.563480Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-24T09:17:24.417283Z",
+        "finished_at": "2026-12-24T09:17:54.182490Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

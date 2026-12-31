@@ -1,0 +1,147 @@
+{
+    "schema_version": 1,
+    "id": "1f555fd6-6177-4e1c-8fbf-670ac98a70aa",
+    "task_name": "terminal-bench/glycan-ms2-elucidation",
+    "trial_name": "glycan-ms2-elucidation__rYTQPTo",
+    "trial_uri": "file:///data/home/puku-eval/jobs_fullcap_ds/pi-fc__glycan-ms2-elucidation/glycan-ms2-elucidation__rYTQPTo",
+    "task_id": {
+        "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/glycan-ms2-elucidation"
+    },
+    "source": null,
+    "task_checksum": "a9352527eb8c29995e10a26ca7bd988d0ad0f5ebab85363028c1009670e98267",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/glycan-ms2-elucidation",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "glycan-ms2-elucidation__rYTQPTo",
+        "trials_dir": "/data/home/puku-eval/jobs_fullcap_ds/pi-fc__glycan-ms2-elucidation",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": 0.125,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "pi_fixed:PiFixed",
+            "import_path": null,
+            "model_name": "anthropic/deepseek-v4p1-flash-1214",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "version": "1.11.0",
+                "model_api": "anthropic-messages",
+                "context_window": 1048576,
+                "max_output_tokens": 384000,
+                "base_url": "http://172.17.0.1:18787/run/pi-fc__glycan-ms2-elucidation",
+                "reasoning_effort": "max"
+            },
+            "env": {
+                "ANTHROPIC_API_KEY": "dumm****oxy"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "8043b9ec-7a49-4846-a138-a628877ec776",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "pi",
+        "version": "1.11.0",
+        "model_info": {
+            "name": "deepseek-v4p1-flash-1214",
+            "provider": "anthropic"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 6891018,
+        "n_cache_tokens": 6622498,
+        "n_output_tokens": 188063,
+        "cost_usd": null,
+        "model_usage": {
+            "harbor-endpoint/deepseek-v4p1-flash-1214": {
+                "n_input_tokens": 6891018,
+                "n_cache_tokens": 6622498,
+                "n_output_tokens": 188063,
+                "cost_usd": null
+            }
+        },
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-12-27T05:27:29.836809Z",
+    "finished_at": "2026-12-27T05:47:23.385658Z",
+    "environment_setup": {
+        "started_at": "2026-12-27T05:27:29.861154Z",
+        "finished_at": "2026-12-27T05:27:43.655306Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-27T05:27:43.655462Z",
+        "finished_at": "2026-12-27T05:27:57.026335Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-27T05:27:57.026619Z",
+        "finished_at": "2026-12-27T05:46:18.227061Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-27T05:46:32.138425Z",
+        "finished_at": "2026-12-27T05:47:23.385638Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

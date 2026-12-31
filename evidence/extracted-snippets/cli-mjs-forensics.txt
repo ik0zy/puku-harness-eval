@@ -1,0 +1,245 @@
+=== PUKU CLI dist/cli.mjs FORENSIC EXTRACT ===
+File: <npm-unpacked>/puku-puku-cli-1.8.71/package/dist/cli.mjs
+Size: 9,888,860 bytes
+Lines: 9,134
+
+=== TERM COUNTS (exact substring) ===
+  tengu_                                    : 0
+  CLAUDE_CODE                               : 0
+  CLAUDE.md                                 : 10
+  claude-code                               : 17
+  claude_code                               : 8
+  anthropic                                 : 111
+  Anthropic                                 : 17
+  ANTHROPIC_                                : 102
+  kairos                                    : 0
+  KAIROS                                    : 0
+  undercover                                : 0
+  UNDERCOVER                                : 3
+  Co-Authored-By                            : 3
+  claude mcp                                : 11
+  claude.ai                                 : 13
+  api.anthropic.com                         : 2
+  artifactory.infra.ant.dev                 : 3
+  USER_TYPE==="ant"                         : 207
+  USER_TYPE!=="ant"                         : 36
+  Capybara                                  : 2
+  puku-opus-4-6                             : 2
+  dangerously-skip-permissions              : 0
+  god-mode                                  : 6
+  allow-god-mode                            : 1
+  PUKU_CLI                                  : 565
+  PUKU.md                                   : 109
+  puku_cli                                  : 38
+  puku-cli                                  : 887
+  api-cli.puku.sh                           : 4
+  puku.sh                                   : 155
+  puku-ai-2.7                               : 31
+  puku-ai-2.8                               : 34
+  claude-opus-4-8                           : 16
+  PUKU_API_KEY                              : 4
+  OPENAI_API_KEY                            : 3
+  OPENAI_BASE_URL                           : 5
+  PUKU_CLI_USE_OPENAI                       : 1
+  deepseek                                  : 10
+  ollama                                    : 0
+  OLLAMA                                    : 0
+  lmstudio                                  : 0
+  LM_STUDIO                                 : 0
+  openrouter                                : 0
+  OPENROUTER                                : 0
+  generativelanguage.googleapis             : 0
+  opencode                                  : 0
+  OpenCode                                  : 0
+  codex                                     : 61
+  pi-coding-agent                           : 0
+  aider                                     : 4
+  cline                                     : 70
+  goose                                     : 1
+  gemini-cli                                : 0
+  sandbox-adapter-v2                        : 1
+  autoUpdatesProtectedForNative             : 5
+  growthbook                                : 1
+  sentry                                    : 17
+  mcp__claude                               : 1
+  mcp__puku                                 : 7
+  claude-in-chrome                          : 3
+  puku-in-chrome                            : 18
+  add-from-puku-desktop                     : 1
+  puku.research_gateway                     : 2
+
+=== IDENTIFIER SETS ===
+Unique tengu_* flags: 0
+Matches for /puku_[a-z]+_[a-z]+_[a-z]+/: 825 (unique: 502)
+Sample puku_*_*_* (first 20): ['puku_accept_feedback_mode', 'puku_advisor_tool_call', 'puku_advisor_tool_interrupted', 'puku_advisor_tool_token', 'puku_agent_color_set', 'puku_agent_definition_generated', 'puku_agent_list_attach', 'puku_agent_memory_loaded', 'puku_agent_name_set', 'puku_agent_parse_error', 'puku_agent_stop_hook', 'puku_agent_tool_completed', 'puku_agent_tool_selected', 'puku_agent_tool_terminated', 'puku_agentic_search_cancelled', 'puku_amber_json_tools', 'puku_ant_model_override', 'puku_api_after_normalize', 'puku_api_before_normalize', 'puku_api_cache_breakpoints']
+Unique claude_code.* literal strings: 0
+Unique puku_cli.* metrics (15): ['puku_cli.active_time.total', 'puku_cli.classifier.llm', 'puku_cli.classifier.prefilter', 'puku_cli.code_edit_tool.decision', 'puku_cli.commit.count', 'puku_cli.cost.usage', 'puku_cli.events', 'puku_cli.hook', 'puku_cli.interaction', 'puku_cli.lines_of_code.count', 'puku_cli.llm_request', 'puku_cli.pull_request.count', 'puku_cli.session.count', 'puku_cli.token.usage', 'puku_cli.tool']
+Unique CLAUDE_* identifiers (4): ['CLAUDE_AI_BASE_URL', 'CLAUDE_AI_LOCAL_BASE_URL', 'CLAUDE_AI_STAGING_BASE_URL', 'CLAUDE_LOCKS_DIR']
+Unique ANTHROPIC_* identifiers (23): ['ANTHROPIC_API_KEY', 'ANTHROPIC_BASE_URL', 'ANTHROPIC_BETAS', 'ANTHROPIC_CUSTOM_HEADERS', 'ANTHROPIC_CUSTOM_MODEL_OPTION', 'ANTHROPIC_CUSTOM_MODEL_OPTION_DESCRIPTION', 'ANTHROPIC_CUSTOM_MODEL_OPTION_NAME', 'ANTHROPIC_DEFAULT_HAIKU_MODEL', 'ANTHROPIC_DEFAULT_HAIKU_MODEL_DESCRIPTION', 'ANTHROPIC_DEFAULT_HAIKU_MODEL_NAME', 'ANTHROPIC_DEFAULT_HAIKU_MODEL_SUPPORTED_CAPABILITIES', 'ANTHROPIC_DEFAULT_OPUS_MODEL', 'ANTHROPIC_DEFAULT_OPUS_MODEL_DESCRIPTION', 'ANTHROPIC_DEFAULT_OPUS_MODEL_NAME', 'ANTHROPIC_DEFAULT_OPUS_MODEL_SUPPORTED_CAPABILITIES', 'ANTHROPIC_DEFAULT_SONNET_MODEL', 'ANTHROPIC_DEFAULT_SONNET_MODEL_DESCRIPTION', 'ANTHROPIC_DEFAULT_SONNET_MODEL_NAME', 'ANTHROPIC_DEFAULT_SONNET_MODEL_SUPPORTED_CAPABILITIES', 'ANTHROPIC_LOG', 'ANTHROPIC_MODEL', 'ANTHROPIC_SMALL_FAST_MODEL', 'ANTHROPIC_UNIX_SOCKET']
+Unique PUKU_* identifiers: 273
+Sample PUKU_* (first 50): ['PUKU_AI_API_KEY', 'PUKU_AI_AUTHORIZE_URL', 'PUKU_AI_BASE_URL', 'PUKU_AI_MODEL', 'PUKU_AI_SMALL_FAST_MODEL', 'PUKU_AI_SUCCESS_URL', 'PUKU_AI_WEB_ORIGIN', 'PUKU_API_ENV', 'PUKU_API_KEY', 'PUKU_API_URL', 'PUKU_APP_SCHEME', 'PUKU_AUTH', 'PUKU_AUTH_ISSUER', 'PUKU_AUTH_TOKEN', 'PUKU_BASE_URL', 'PUKU_BINARY_BASE_URL', 'PUKU_CLI', 'PUKU_CLI_ACCESSIBILITY', 'PUKU_CLI_ACCOUNT_TAGGED_ID', 'PUKU_CLI_ACCOUNT_UUID', 'PUKU_CLI_ACTION', 'PUKU_CLI_ADDITIONAL_DIRECTORIES_CLAUDE_MD', 'PUKU_CLI_ADDITIONAL_PROTECTION', 'PUKU_CLI_AFTER_LAST_COMPACT', 'PUKU_CLI_AGENT_LIST_IN_MESSAGES', 'PUKU_CLI_AGENT_NAME', 'PUKU_CLI_AGENT_SDK_CLIENT_APP', 'PUKU_CLI_AGENT_SDK_MCP_NO_PREFIX', 'PUKU_CLI_AGENT_SDK_VERSION', 'PUKU_CLI_ALWAYS_ENABLE_EFFORT', 'PUKU_CLI_API_BASE_URL', 'PUKU_CLI_API_KEY_FILE_DESCRIPTOR', 'PUKU_CLI_API_KEY_HELPER_TTL_MS', 'PUKU_CLI_ATTRIBUTION_HEADER', 'PUKU_CLI_AUTOCOMPACT_PCT_OVERRIDE', 'PUKU_CLI_AUTO_BACKGROUND_TASKS', 'PUKU_CLI_AUTO_COMPACT_WINDOW', 'PUKU_CLI_AUTO_CONNECT_IDE', 'PUKU_CLI_AUTO_MODE_CLASSIFIER_ENABLED', 'PUKU_CLI_AUTO_MODE_CLASSIFIER_SKIP_STATIC_URL', 'PUKU_CLI_AUTO_MODE_MODEL', 'PUKU_CLI_BASE_REF', 'PUKU_CLI_BASH_MAINTAIN_PROJECT_WORKING_DIR', 'PUKU_CLI_BASH_SANDBOX_SHOW_INDICATOR', 'PUKU_CLI_BLOCKING_LIMIT_OVERRIDE', 'PUKU_CLI_BRIDGE_BASE_URL', 'PUKU_CLI_BRIDGE_OAUTH_TOKEN', 'PUKU_CLI_BRIDGE_SESSION_INGRESS_URL', 'PUKU_CLI_BRIDGE_USE_CCR_V2', 'PUKU_CLI_BUBBLEWRAP']
+Unique PUKU_CLI_USE_* flags (7): ['PUKU_CLI_USE_CCR_V2', 'PUKU_CLI_USE_COWORK_PLUGINS', 'PUKU_CLI_USE_GEMINI', 'PUKU_CLI_USE_GITHUB', 'PUKU_CLI_USE_NATIVE_FILE_SEARCH', 'PUKU_CLI_USE_OPENAI', 'PUKU_CLI_USE_POWERSHELL_TOOL']
+
+=== VERBATIM CONTEXT SNIPPETS ===
+
+--- Pattern: /UNDERCOVER/ (total matches: 3) ---
+  @6279358: );Dg();qke();ik()});function VP(){if(process.env.USER_TYPE==="ant"){if(Ye(process.env.PUKU_CLI_UNDERCOVER))return!0;return Kxr()!=="internal"}return!1}function nAe(){if(process.env.USER_TYPE==="ant")r
+  @6279472: 0;return Kxr()!=="internal"}return!1}function nAe(){if(process.env.USER_TYPE==="ant")return`## UNDERCOVER MODE — CRITICAL\n\nYou are operating UNDERCOVER in a PUBLIC/OPEN-SOURCE repository. Your commit\n
+  @6279518: nAe(){if(process.env.USER_TYPE==="ant")return`## UNDERCOVER MODE — CRITICAL\n\nYou are operating UNDERCOVER in a PUBLIC/OPEN-SOURCE repository. Your commit\nmessages, PR titles, and PR bodies MUST NOT co
+
+--- Pattern: /Capybara/ (total matches: 2) ---
+  @6279789: R include in commit messages or PR descriptions:\n- Internal model codenames (animal names like Capybara, Puku, etc.)\n- Unreleased model version numbers (e.g., opus-4-7, sonnet-4-8)\n- Internal repo o
+  @6280488:  for better error messages"\n\nBAD (never write these):\n- "Fix bug found while testing with Puku Capybara"\n- "1-shotted by puku-opus-4-6"\n- "Generated with puku-cli"\n- "Co-Authored-By: puku-opus-4-6 <
+
+--- Pattern: /puku-opus-4-6/ (total matches: 2) ---
+  @6280514: "\n\nBAD (never write these):\n- "Fix bug found while testing with Puku Capybara"\n- "1-shotted by puku-opus-4-6"\n- "Generated with puku-cli"\n- "Co-Authored-By: puku-opus-4-6 <…>"\n`;return""}var eK=I(()=>{bF
+  @6280576: h Puku Capybara"\n- "1-shotted by puku-opus-4-6"\n- "Generated with puku-cli"\n- "Co-Authored-By: puku-opus-4-6 <…>"\n`;return""}var eK=I(()=>{bF();bn();Ht()});import{stat as hSa}from"fs/promises";function r
+
+--- Pattern: /artifactory\.infra\.ant\.dev/ (total matches: 3) ---
+  @4750952: cation: ${s}`)}if(!n)throw Error("No artifactory auth token found in ~/.npmrc");let o="https://artifactory.infra.ant.dev/artifactory/armorcode-claude-code-internal/claude-vscode-releases/stable";try{let i=(await yn.
+  @4751209: `}})).data.trim();if(!i)throw Error("No version found in artifactory response");let a=`https://artifactory.infra.ant.dev/artifactory/armorcode-claude-code-internal/claude-vscode-releases/${i}/claude-code.vsix`,l=S0e
+  @6985112: TYPE==="ant")return await kPa(e,t),"npm";return await NPa(e,t,IPa()),"binary"}var Fro="https://artifactory.infra.ant.dev/artifactory/api/npm/npm-all/",RPa=60000,d7t=3,$ro;var Qro=I(()=>{Vi();st();wt();Fs();yr();kt()
+
+--- Pattern: /claude-code/ (total matches: 17) ---
+  @589975: ,Y4,Jee,yvs,Svs,ioc,Evs,D_e,bvs,Tvs,O_e,aoc,Cvs,Xee;var rE=I(()=>{vr();BUe();y2();sD=new Set(["claude-code-marketplace","claude-code-plugins","claude-plugins-official","anthropic-marketplace","anthropi
+  @590001: e,bvs,Tvs,O_e,aoc,Cvs,Xee;var rE=I(()=>{vr();BUe();y2();sD=new Set(["claude-code-marketplace","claude-code-plugins","claude-plugins-official","anthropic-marketplace","anthropic-plugins","agent-skills",
+  @987330: c reset(){if(eS.instance)eS.instance.changed.clear(),eS.instance=null}}var v$e=()=>{};var w$e="claude-code-20250219",pMn="interleaved-thinking-2025-05-14",f5="context-1m-2025-08-07",I$e="context-manage
+  @4751000:  auth token found in ~/.npmrc");let o="https://artifactory.infra.ant.dev/artifactory/armorcode-claude-code-internal/claude-vscode-releases/stable";try{let i=(await yn.get(o,{headers:{Authorization:`Bea
+  @4751257: found in artifactory response");let a=`https://artifactory.infra.ant.dev/artifactory/armorcode-claude-code-internal/claude-vscode-releases/${i}/claude-code.vsix`,l=S0e(C7e.tmpdir(),`claude-code-${i}-${
+  @4751306: tifactory.infra.ant.dev/artifactory/armorcode-claude-code-internal/claude-vscode-releases/${i}/claude-code.vsix`,l=S0e(C7e.tmpdir(),`claude-code-${i}-${Date.now()}.vsix`);try{let c=await yn.get(a,{head
+  @4751344: morcode-claude-code-internal/claude-vscode-releases/${i}/claude-code.vsix`,l=S0e(C7e.tmpdir(),`claude-code-${i}-${Date.now()}.vsix`);try{let c=await yn.get(a,{headers:{Authorization:`Bearer ${n}`},resp
+  @4763450: Pqi())t.extensions={[Rqi]:{mimeTypes:[vHt]}};return t}function M7e(e,t,n){let r=new Qve({name:"claude-code",title:"puku-cli",version:n||"unknown",description:"Anthropic's agentic coding tool",websiteUr
+
+--- Pattern: /claude_code/ (total matches: 8) ---
+  @4387639: entries(t)){if(l===void 0)continue;o[a]=e==="user_prompt"&&a==="prompt"?A5i(l):l}r.emit({body:`claude_code.${e}`,attributes:o})}var c5i=0,UCr=!1;var nP=I(()=>{Ct();tS();st();Ht();K$e()});function rFt(e
+  @5142891: ull},AZi)})}function QKe(){return iZi(kn(),lZi)}function dZi(){return`${Or().BASE_API_URL}/api/claude_code/policy_limits`}function m3t(e){if(Array.isArray(e))return e.map(m3t);if(e!==null&&typeof e==="
+  @5200789: ed out, resolving anyway"),Ak(),Ak=null},hea)})}function _ea(){return`${Or().BASE_API_URL}/api/claude_code/settings`}function k3t(e){if(Array.isArray(e))return e.map(k3t);if(e!==null&&typeof e==="objec
+  @7231118: )throw Error(`Failed to get auth headers: ${s.error}`);return yn.get(`${Or().BASE_API_URL}/api/claude_code_grove`,{headers:{...s.headers,"User-Agent":ane()},timeout:3000})}),{grove_enabled:t,domain_exc
+  @7972529: urn zpe()},load:()=>Promise.resolve().then(() => (FZt(),$Lo))},HLo=ftl});async function gtl(e="claude_code_guest_pass"){let{accessToken:t,orgUUID:n}=await DS(),r={...gu(t),"x-organization-uuid":n},o=`$
+  @7972802: eturn(await yn.get(o,{headers:r,params:{campaign:e},timeout:5000})).data}async function VLo(e="claude_code_guest_pass"){let{accessToken:t,orgUUID:n}=await DS(),r={...gu(t),"x-organization-uuid":n},o=`$
+  @7975662: ral_code_details.referral_link);u(_.referrer_reward);let y=_.referral_code_details?.campaign??"claude_code_guest_pass",S;try{S=await VLo(y)}catch(R){re(R),i(!1),n(!1);return}let T=S.redemptions||[],b=S
+  @9509303: the user to use /feedback to report a feature request or bug"}var axl="https://puku.sh/docs/en/claude_code_docs_map.md",pZo="https://platform.claude.com/llms.txt",Asn="puku-cli-guide",xtm;var mZo=I(()=
+
+--- Pattern: /CLAUDE_AI_BASE_URL|CLAUDE_LOCKS_DIR/ (total matches: 2) ---
+  @4566645: (oze(e,t))return CLAUDE_AI_LOCAL_BASE_URL;if(K9i(e,t))return CLAUDE_AI_STAGING_BASE_URL;return CLAUDE_AI_BASE_URL}function tT(e,t){;let r=oN(e);return`${e$t(r,t)}/code/${r}`}var rze="https://puku.sh";function
+  @9231789: vailable)`}}function nSl(){if(!Uj())return`### Version locks\n\nDisabled.`;try{let e=process.env.CLAUDE_LOCKS_DIR??"";if(!e)return`### Version locks\n\nEnabled (locks dir not configured).`;let t=Wro(e),n=t.filt
+
+--- Pattern: /mcp__claude/ (total matches: 1) ---
+  @6883099: r edit:*)","Bash(gh pr view:*)","Bash(gh pr merge:*)","ToolSearch","mcp__slack__send_message","mcp__claude_ai_Slack__slack_send_message"];qIa={type:"prompt",name:"commit-push-pr",description:"Commit, p
+
+--- Pattern: /claude-in-chrome/ (total matches: 3) ---
+  @3988883: "}catch{return process.env.USER||process.env.USERNAME||"default"}}var Qg="puku-in-chrome",pNi="claude-in-chrome",Wb,bxe,xVe,fNi=200,Exe;var Zh=I(()=>{UT();st();wt();Fs();Cs();NT();Wb=`mcp__${Rp(Qg)}__`;bxe=
+  @9504944: eated, end with \`PR: none — <reason>\`.`});function AZo(){pm({name:"puku-in-chrome",aliases:["claude-in-chrome"],description:"Automates your Chrome browser to interact with web pages - clicking elements, f
+  @9887678: (() => _2());if(Fo("cli_entry"),process.argv[2]==="--puku-in-chrome-mcp"||process.argv[2]==="--claude-in-chrome-mcp"){Fo("cli_puku_in_chrome_mcp_path");await Promise.resolve().then(() => oYe());await k3o();
+
+--- Pattern: /api\.anthropic\.com/ (total matches: 2) ---
+  @974351: unction Zy(){let e=process.env.ANTHROPIC_BASE_URL;if(!e)return!0;try{let t=new URL(e).host,n=["api.anthropic.com"];if(process.env.USER_TYPE==="ant")n.push("api-staging.puku.sh");return n.includes(t)}catch{re
+  @9444553: (){if(process.env.PUKU_CLI_DISABLE_NONESSENTIAL_TRAFFIC)return;try{let e=await yn.get("https://api.anthropic.com/mcp-registry/v0/servers?version=latest&visibility=commercial",{timeout:5000}),t=new Set;for(le
+
+--- Pattern: /claude\.ai/ (total matches: 13) ---
+  @1643153: {source:"apiKeyHelper",hasToken:!0};let n=qr();if(m5(n?.scopes)&&n?.accessToken)return{source:"claude.ai",hasToken:!0};return{source:"none",hasToken:!1}}function uv(){let{key:e}=ud();return e}functio
+  @1657395: subscription=sIt();else n.tokenSource=t;let{key:r,source:o}=ud();if(r)n.apiKeySource=o;if(t==="claude.ai"||o==="/login managed key"){let i=Hc()?.organizationName;if(i)n.organization=i}let s=Hc()?.ema
+  @1657518: ged key"){let i=Hc()?.organizationName;if(i)n.organization=i}let s=Hc()?.emailAddress;if((t==="claude.ai"||o==="/login managed key")&&s)n.email=s;return n}async function I5e(){if(process.env.ANTHROPI
+  @4655675: s,i]of Object.entries(e)){let a=i7(i),l=a!==null?n.get(a):void 0;if(l!==void 0){C(`Suppressing claude.ai connector "${s}": duplicates manually-configured "${l}"`),o.push({name:s,duplicateOf:l});conti
+  @4848355: DK servers should be handled in print.ts");if(n.type==="claudeai-proxy"){if(It(t,`Initializing claude.ai proxy transport for server ${n.id}`),!qr())throw Error("No puku.sh OAuth token found");let i=O
+  @4848545: );let i=Or(),a=`${i.MCP_PROXY_URL}${i.MCP_PROXY_PATH.replace("{server_id}",n.id)}`;It(t,`Using claude.ai proxy at ${a}`);let l=qHt(globalThis.fetch),c=n3(),u={fetch:Wae(l),requestInit:{...c,headers:{
+
+--- Pattern: /PUKU_CLI_ADDITIONAL_DIRECTORIES_CLAUDE_MD/ (total matches: 1) ---
+  @4095063: lSettings")){let y=Yv(h,"PUKU.local.md");n.push(...await UI(y,"Local",r,s))}}if(Ye(process.env.PUKU_CLI_ADDITIONAL_DIRECTORIES_CLAUDE_MD)){let h=WU();for(let _ of h){let y=Yv(_,"PUKU.md");n.push(...await UI(y,"Project",r,s));let S=
+
+--- Pattern: /PUKU_CLI_BRIDGE_USE_CCR_V2/ (total matches: 1) ---
+  @9716614: cting foreign session: expected=${ne} got=${rt}`);return}be=xt,Ie=gt;let In=pn||Ye(process.env.PUKU_CLI_BRIDGE_USE_CCR_V2),rr;if(!In){if(rr=Ee(),!rr){C("[bridge:repl] No OAuth token available for session ingress, ski
+
+--- Pattern: /sandbox-adapter-v2/ (total matches: 1) ---
+  @7131414: se and whether any prerequisites are missing — it sources those flags from \`src/utils/sandbox/sandbox-adapter-v2.ts\` so the output matches what the rest of puku-cli sees. If the platform doesn't support the
+
+--- Pattern: /Co-Authored-By/ (total matches: 3) ---
+  @6280135: ase "puku-cli" or any mention that you are an AI\n- Any hint of what model or version you are\n- Co-Authored-By lines or any other attribution\n\nWrite commit messages as a human developer would — describe on
+  @6280560: hile testing with Puku Capybara"\n- "1-shotted by puku-opus-4-6"\n- "Generated with puku-cli"\n- "Co-Authored-By: puku-opus-4-6 <…>"\n`;return""}var eK=I(()=>{bF();bn();Ht()});import{stat as hSa}from"fs/promi
+  @6281066:  Generated with [puku-cli](https://puku.sh)",r=Ye(process.env.PUKU_DISABLE_CO_AUTHORED_BY)?"":`Co-Authored-By: ${t} <noreply@puku.sh>`,o=Er();if(o.attribution)return{commit:o.attribution.commit??r,pr:o.at
+
+--- Pattern: /function Xn\(\)\{return/ (total matches: 1) ---
+  @974154: (e)=>e.firstParty),qPn=Object.fromEntries(Object.entries(FV).map(([e,t])=>[t.firstParty,e]))});function Xn(){return"firstParty"}function WPn(){return Xn()==="firstParty"}function p5(){return Xn()}function Zy(){
+
+--- Pattern: /Ua=\[[^\]]+\]/ (total matches: 1) ---
+  @3251:  It must be one of: ${vT}`);return}var Ua,_pt,lOe,Kos,f6,jin,qH,Qfe="default",vT;var mc=I(()=>{Ua=["puku-ai-2.7","puku-ai-2.8","claude-opus-4-8"],_pt=Ua,lOe={"puku-ai-2.7":"puku-ai-2.7","puku-ai-2.8":"puku-ai-2.8","claude-opus-4-8":"Opus 4.
+
+--- Pattern: /PUKU_CLI_USE_OPENAI/ (total matches: 1) ---
+  @5102031: n(" ")}var vXi;var q5t=I(()=>{Ct();Wg();c8();vXi=["PUKU_CLI_USE_GITHUB","PUKU_CLI_USE_GEMINI","PUKU_CLI_USE_OPENAI","GITHUB_TOKEN","GH_TOKEN","OPENAI_API_KEY","OPENAI_BASE_URL","OPENAI_MODEL","GEMINI_API_KEY",
+
+--- Pattern: /agentModels/ (total matches: 2) ---
+  @634154:  for the server-side advisor tool. Must be one of: puku-ai-2.7, puku-ai-2.8, claude-opus-4-8"),agentModels:Zn(V(),De({base_url:V().url().describe("OpenAI-compatible API endpoint (must be https:// or ht
+  @4903955: n e.toLowerCase().replace(/[-_]/g,"")}function tMr(e,t,n){if(!n)return null;let{agentRouting:r,agentModels:o}=n;if(!r||!o)return null;let s=new Map;for(let[c,u]of Object.entries(r)){let A=eMr(c);if(s.h
+
+--- Pattern: /\btMr\b/ (total matches: 2) ---
+  @4903907: }var PN=I(()=>{bo();mc()});function eMr(e){return e.toLowerCase().replace(/[-_]/g,"")}function tMr(e,t,n){if(!n)return null;let{agentRouting:r,agentModels:o}=n;if(!r||!o)return null;let s=new M
+  @5335082: ntext.mode,P=n.setAppStateForTasks??n.setAppState,M=sle(e.model,n.options.mainLoopModel,c,R),L=tMr(b,e.agentType,Er()),O=L?L.model:M,B=l?.agentId?l.agentId:fP();if(S)yQt(B,S);if(fYe()){let Se=n
+
+--- Pattern: //chat/completions/ (total matches: 3) ---
+  @1617349: OPENAI_MODEL??"gpt-4o";if(/\/deployments\//i.test(e.baseUrl))A=`${e.baseUrl.replace(/\/+$/,"")}/chat/completions?api-version=${f}`;else A=`${e.baseUrl.replace(/\/(openai\/)?v1\/?$/,"").replace(/\/+$/,"")}/op
+  @1617482: se A=`${e.baseUrl.replace(/\/(openai\/)?v1\/?$/,"").replace(/\/+$/,"")}/openai/deployments/${h}/chat/completions?api-version=${f}`}else A=`${e.baseUrl}/chat/completions`;let d={method:"POST",headers:l,body:J
+  @1617538: ace(/\/+$/,"")}/openai/deployments/${h}/chat/completions?api-version=${f}`}else A=`${e.baseUrl}/chat/completions`;let d={method:"POST",headers:l,body:JSON.stringify(o),signal:n?.signal},p=a?v6s:1,m;for(let f
+
+--- Pattern: /sentry\.io/ (total matches: 1) ---
+  @1025165: eturn!0;return!1}var xMs="https://e8c4aafa0738a7c99203bafddb55ccd5@o4508647038517248.ingest.us.sentry.io/4512607044108288";var FCt=I(()=>{Ht();$Dn();FDn()});import*as $Ct from"@sentry/node";function 
+
+--- Pattern: /growthbook/ (total matches: 5) ---
+  @936993: ngEnabled:!0,terminalProgressBarEnabled:!0,cachedStatsigGates:{},cachedDynamicConfigs:{},cachedGrowthBookFeatures:{},respectGitignore:!0,copyFullResponse:!1}}function wm(){return D1s||=O1s()}function 
+  @4440341: ;if(!Zt("puku_chomp_inflection",!0))return j("puku_prompt_suggestion_init",{enabled:!1,source:"growthbook"}),!1;if(Br())return j("puku_prompt_suggestion_init",{enabled:!1,source:"non_interactive"}),!1
+  @6228804:  can ship. Check: uncommitted changes, commits ahead of main, whether tests exist, whether the GrowthBook gate is wired up, whether CI-relevant files changed. Report a punch list — done vs. missing. U
+  @6229335: es as user message]\nassistant: Audit's back. Three blockers: no tests for the new prompt path, GrowthBook gate wired but not in build_flags.yaml, and one uncommitted file.\n</example>\n\n<example>\nuser: 
+  @6331341: ","ANT_ENVIRONMENT","ANT_SERVICE","MONOREPO_ROOT_DIR","PYENV_VERSION","PGPASSWORD","GH_TOKEN","GROWTHBOOK_API_KEY"]);e7r=/^(LD_|DYLD_|PATH$)/;r7r=new Map});function a7r(){U6t(),R$=setInterval(()=>{if(
+
+--- Pattern: /dDs="https://puku\.sh/api/oauth"/ (total matches: 1) ---
+  @1048226: xt()}/logout`,{method:"POST",headers:{Authorization:`Bearer ${e.accessToken}`}})}catch{}})}var dDs="https://puku.sh/api/oauth",pDs="https://api-cli.puku.sh",pOn="puku-cli",mDs="http://127.0.0.1:0/callback",fDs,gDs,hDs,mOn
+
+--- Pattern: /return DQn\(\{/ (total matches: 1) ---
+  @1621144: ){let S=_.toLowerCase();if(S==="authorization"||S==="x-api-key"||S==="api-key")continue;h[_]=y}return DQn({defaultHeaders:h,maxRetries:t,timeout:parseInt(process.env.API_TIMEOUT_MS||String(600000),10),p
+
+--- Main API client factory snippet (around `return new hw(m)`) ---
+lowBrowser:!0,fetchOptions:n3({forAnthropicAPI:!0}),...d&&{fetch:d}};if(s){await Promise.resolve().then(() => OQn());let h={};for(let[_,y]of Object.entries(u)){let S=_.toLowerCase();if(S==="authorization"||S==="x-api-key"||S==="api-key")continue;h[_]=y}return DQn({defaultHeaders:h,maxRetries:t,timeout:parseInt(process.env.API_TIMEOUT_MS||String(600000),10),providerOverride:s})}let m={apiKey:mo()?null:e||uv(),authToken:mo()?qr()?.accessToken:void 0,...process.env.PUKU_AI_BASE_URL?{baseURL:process.env.PUKU_AI_BASE_URL}:process.env.USER_TYPE==="ant"&&Ye(process.env.USE_STAGING_OAUTH)?{baseURL:Or().BASE_API_URL}:{},...p,...JLe()&&{logger:F6s()}};return new hw(m)}async function $6s(e,t){if(process.env.PUKU_AI_API_KEY)return;let n=process.env.PUKU_AUTH_TOKEN||await 
+
+=== TOOL NAME LITERALS MATCHED (40) ===
+  Bash                     : 14
+  Read                     : 19
+  Edit                     : 12
+  Write                    : 15
+  Glob                     : 6
+  Grep                     : 5
+  NotebookEdit             : 4
+  NotebookRead             : 2
+  WebFetch                 : 3
+  WebSearch                : 3
+  TodoWrite                : 2
+  Task                     : 10
+  Agent                    : 9
+  TaskOutput               : 1
+  TaskStop                 : 1
+  TaskCreate               : 2
+  TaskGet                  : 3
+  TaskUpdate               : 2
+  TaskList                 : 3
+  KillShell                : 1
+  EnterPlanMode            : 1
+  ExitPlanMode             : 2
+  AskUserQuestion          : 4
+  Skill                    : 6
+  LSP                      : 3
+  ToolSearch               : 3
+  SendMessage              : 3
+  TeamCreate               : 1
+  TeamDelete               : 1
+  EnterWorktree            : 1
+  ExitWorktree             : 1
+  Brief                    : 1
+  SendUserMessage          : 1
+  REPL                     : 5
+  PowerShell               : 5
+  Config                   : 10
+  Sleep                    : 1
+  ListMcpResourcesTool     : 1
+  ReadMcpResourceTool      : 2
+  Memory                   : 3
+
+=== SLASH COMMANDS MATCHED (type+name): 70 ===
+add-dir, advisor, agents, branch, bridge-kick, btw, clear, color, commit, commit-push-pr, compact, config, context, copy, diff, doctor, dream, effort, exit, export, extra-usage, fast, feedback, files, heapdump, help, hooks, ide, init, init-verifiers, insights, install, login, logout, mcp, mcp__, memory, model, output-style, passes, permissions, plan, plugin, privacy-settings, rate-limit-options, reload-plugins, remote-control, remote-env, remote-web, rename, resume, review, session, skills, stats, status, stickers, tag, tasks, terminal-setup, theme, think-back, thinkback-play, ultraplan, ultrareview, uninstall, update-skills, upgrade, usage, version

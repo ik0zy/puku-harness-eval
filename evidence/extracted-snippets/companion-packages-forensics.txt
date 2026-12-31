@@ -1,0 +1,379 @@
+=== COMPANION @puku-ai/* PACKAGES FORENSIC EXTRACT ===
+
+==================================================
+@puku-ai/sdk@4.0.7
+==================================================
+Path: <npm-unpacked>/puku-ai-sdk-4.0.7/package
+NOTICE file exists: False
+Total lines in dist/vendor/**/*.js: 19,391
+Substring counts across dist/**/*.js:
+  Stainless                : 156
+  stainless                : 36
+  anthropic                : 0
+  Anthropic                : 0
+  ANTHROPIC_               : 0
+  api.anthropic.com        : 0
+  api-cli.puku.sh          : 0
+  puku.sh                  : 2
+  puku-ai                  : 47
+  claude                   : 0
+  anthropic-version        : 0
+  anthropic-beta           : 0
+  PUKU_API_KEY             : 3
+  PUKU_BASE_URL            : 8
+  x-api-key                : 5
+  X-Api-Key                : 7
+
+--- dist/index.js (first 40 lines) ---
+/**
+ * @puku-ai/sdk — public entrypoint.
+ *
+ * Re-exports the bundled vendor tree (`./vendor`) with a single targeted
+ * change: the HTTP transport reads `PUKU_BASE_URL` (required, no fallback).
+ *
+ * Public API surface: `PukuAI` is the client class. Error classes are
+ * `PukuError` (base), `APIError`, `RateLimitError`, etc. — all re-exported.
+ *
+ * Consumers only ever import from this root — there are no subpath exports.
+ * Helpers previously reachable via `@puku-ai/sdk/helpers/beta/...` or
+ * `@puku-ai/sdk/tools/...` are re-exported here as named symbols. The build
+ * pipeline (scripts/build.ts) bundles the entire vendor tree into a single
+ * `sdk.mjs` at the package root, so the internal file layout is invisible
+ * to consumers.
+ */
+// Re-export everything from the vendor root first. This brings the client
+// class, default callable, VERSION, APIPromise, PagePromise, toFile, all the
+// error classes (static members of PukuAI), and the parser types.
+export * from "./vendor/index.js";
+export { default } from "./vendor/index.js";
+export { VERSION } from "./vendor/version.js";
+// ── Helper functions previously exposed via subpath exports ────────────────
+export { betaTool, betaJSONSchemaOutputFormat } from "./vendor/helpers/beta/json-schema.js";
+export { betaZodTool, betaZodOutputFormat } from "./vendor/helpers/beta/zod.js";
+export { betaMemoryTool } from "./vendor/helpers/beta/memory.js";
+export { mcpTool, mcpTools, mcpMessage, mcpMessages, mcpContent, mcpResourceToContent, mcpResourceToFile, UnsupportedMCPValueError, } from "./vendor/helpers/beta/mcp.js";
+// ── Runnable-tool surface ──────────────────────────────────────────────────
+export { ToolError } from "./vendor/lib/tools/ToolError.js";
+// ── Agent toolset ──────────────────────────────────────────────────────────
+export { betaAgentToolset20260401, betaBashTool, betaReadTool, betaWriteTool, betaEditTool, betaGlobTool, betaGrepTool, resolvePath, BashSession, BashTimeoutError, setupSkills, extractSkillArchive, } from "./vendor/tools/agent-toolset/node.js";
+//# sourceMappingURL=index.js.map
+
+--- dist/vendor/client.js (first 25 lines) ---
+// File generated from our OpenAPI spec by Stainless. See CONTRIBUTING.md for details.
+import { uuid4 } from './internal/utils/uuid.js';
+import { validatePositiveInteger, isAbsoluteURL, safeJSON } from './internal/utils/values.js';
+import { sleep } from './internal/utils/sleep.js';
+import { castToError, isAbortError } from './internal/errors.js';
+import { getPlatformHeaders } from './internal/detect-platform.js';
+import { armAbandonmentBackstop, registerRequestSignalCleanup, releaseRequestSignal, } from './internal/request-signal.js';
+import * as Shims from './internal/shims.js';
+import * as Opts from './internal/request-options.js';
+import { stringifyQuery } from './internal/utils/query.js';
+import { VERSION } from './version.js';
+import * as Errors from './core/error.js';
+import { OAUTH_API_BETA_HEADER } from './lib/credentials/types.js';
+import { TokenCache } from './lib/credentials/token-cache.js';
+import { defaultCredentials, resolveCredentialsFromConfig } from './lib/credentials/credential-chain.js';
+import { isFetchOriginError, isRetryableError, wrapFetchWithMiddleware, } from './core/middleware.js';
+import * as Pagination from './core/pagination.js';
+import * as Uploads from './core/uploads.js';
+import * as API from './resources/index.js';
+import { APIPromise } from './core/api-promise.js';
+import { Completions, } from './resources/completions.js';
+import { Files, } from './resources/files.js';
+import { Models, } from './resources/models.js';
+import { Beta, } from './resources/beta/beta.js';
+import { Messages, } from './resources/messages/messages.js';
+
+--- README.md (first 75 lines) ---
+# @puku-ai/sdk
+
+Official TypeScript SDK for the **Puku AI** client SDK. 
+
+The client class is `PukuAI`. Method names, request shapes, stream events,
+and error classes follow the Anthropic Messages API conventions.
+
+```ts
+import PukuAI from "@puku-ai/sdk";
+
+const client = new PukuAI({
+  apiKey: process.env.PUKU_API_KEY!,
+  baseURL: process.env.PUKU_BASE_URL!,
+});
+
+const msg = await client.messages.create({
+  model: "puku-ai-2.8",
+  max_tokens: 1024,
+  messages: [{ role: "user", content: "Hello!" }],
+});
+console.log(msg.content[0].text);
+```
+
+## Contents
+
+- [Install](#install)
+- [Configuration](#configuration)
+- [Supported models](#supported-models)
+- [Usage](#usage)
+- [Working features](#working-features)
+- [Namespace](#namespace)
+- [Publishing layout](#publishing-layout)
+- [License](#license)
+
+## Install
+
+```bash
+npm install @puku-ai/sdk
+# or
+pnpm add @puku-ai/sdk
+# or
+yarn add @puku-ai/sdk
+```
+
+The package targets **Node.js ≥ 18** and ships with TypeScript declarations
+out of the box.
+
+## Configuration
+
+Two environment variables, both required:
+
+| Env var         | Purpose                                |
+| --------------- | -------------------------------------- |
+| `PUKU_API_KEY`  | Puku API key (sent as `X-Api-Key`)     |
+| `PUKU_BASE_URL` | Puku API gateway URL (no fallback)     |
+
+
+
+```ts
+const client = new PukuAI({
+  apiKey: process.env.PUKU_API_KEY!,
+  baseURL: process.env.PUKU_BASE_URL!,
+  maxRetries: 2,
+  timeout: 600_000,
+  defaultHeaders: { "x-app": "my-app" },
+});
+```
+
+Defaults: `maxRetries = 2`, `timeout = 600_000` ms (10 min). 
+
+## Supported models
+
+Exactly three model names are accepted by the Puku gateway. Any other string
+returns a model-not-found error.
+
+
+==================================================
+@puku-ai/sandbox-runtime@0.2.7
+==================================================
+Path: <npm-unpacked>/puku-ai-sandbox-runtime-0.2.7/package
+Total files: 218
+NOTICE file exists: False
+Substring counts across text/source files:
+  Anthropic                : 1
+  anthropic                : 0
+  ANTHROPIC_               : 0
+  sandbox-runtime          : 93
+  srt                      : 249
+  PSRT                     : 23
+  puku                     : 1491
+  com/pukuai               : 0
+  com/anthropic            : 0
+
+--- Exact Anthropic/Claude mentions ---
+  dist/cli.js: #!/usr/bin/env node /**  * Legacy `srt` CLI shim.  *  * The Anthropic-style `srt` binary is preserved as a thin delegate  * that invokes the Puku-nat
+
+--- dist/cli.js (first 20 lines) ---
+#!/usr/bin/env node
+/**
+ * Legacy `srt` CLI shim.
+ *
+ * The Anthropic-style `srt` binary is preserved as a thin delegate
+ * that invokes the Puku-native CLI under its alias. This keeps
+ * existing scripts that call `srt` working without modification
+ * through Phase 9; removal of the alias is the very last migration
+ * step.
+ *
+ * See `src/puku/cli.ts` for the canonical implementation.
+ */
+import { main } from './puku/cli.js';
+// `argvName` lets `srt --help` report `srt` instead of `puku-srt` so
+// existing scripts that key off the help banner don't see a foreign
+// name. The action surface is shared with `puku-srt`.
+main('srt').catch(error => {
+    console.error('Fatal error:', error);
+    process.exit(1);
+});
+
+--- README.md (first 45 lines) ---
+# Puku Sandbox Runtime (PSRT)
+
+A small tool that locks down what a process can do — what files it can read or
+write, and which websites it can reach — using the security features already
+built into your operating system. No containers, no virtual machines, no
+background daemons.
+
+It works on macOS (`sandbox-exec` + Seatbelt), Linux (`bubblewrap` +
+`seccomp`), and Windows (`puku-win` + WFP + NTFS ACLs). A built-in
+HTTP/SOCKS5 proxy on the host machine checks every outbound request against
+your rules.
+
+Puku Sandbox Runtime is the layer underneath [Puku CLI](https://www.npmjs.com/package/@puku/puku-cli):
+every shell command the agent runs is wrapped in a sandbox on your machine,
+so it can only do what your policy allows. The same building blocks are
+published as a standalone package, so any TypeScript program can wrap its
+own untrusted subprocesses.
+
+> **What PSRT is and is not.**
+>
+> PSRT is not a VM, a container, or a daemon. There is no background
+> service to start, no image to build, no special kernel module to load —
+> it just wires together the sandboxing primitives your OS already ships.
+> Your current policy lives in `~/.srt-settings.json` (`puku-srt init`
+> writes a default). Policy is per-user; per-project overrides live in
+> `.puku/sandbox.json` in the working directory.
+
+## Installation
+
+```bash
+npm install -g @puku-ai/sandbox-runtime
+```
+
+This puts two binaries on your `$PATH`:
+
+- `srt` — kept as a synonym for backwards compatibility with existing
+  scripts.
+- `puku-srt` — the Puku-branded CLI. Same engine, Puku-style messages.
+
+> **⚠️ Before you run anything — install Linux host prerequisites.**
+>
+> The Linux sandbox needs three binaries that come from your **OS package
+> manager**, not from npm. If they are missing the CLI will print
+> `apt install socat` (or `bwrap` / `ripgrep`) and refuse to start:
+>
+
+--- vendor/seccomp-src/apply-seccomp.c (first 20 lines) ---
+/*
+ * apply-seccomp.c - Apply seccomp BPF filter in an isolated PID namespace
+ *
+ * Usage: apply-seccomp <command> [args...]
+ *
+ * This program applies a baked-in seccomp BPF filter, isolates the
+ * target command in a nested user+PID+mount namespace so it cannot see or
+ * ptrace any process that lacks the filter, applies the filter with
+ * prctl(PR_SET_SECCOMP), and execs the command.
+ *
+ * Process layout inside the outer bwrap sandbox:
+ *
+ *   bwrap init (PID 1)          <- outer PID ns, no seccomp
+ *   \_ bash / socat ...         <- outer PID ns, no seccomp
+ *      \_ apply-seccomp [outer] <- outer PID ns, waits for inner init
+ *         ================================================= PID ns boundary
+ *         \_ apply-seccomp [inner init] <- inner PID 1, PR_SET_DUMPABLE=0
+ *            \_ user command            <- inner PID 2, seccomp applied
+ *
+ * From the user command's point of view /proc contains only its own process
+
+--- vendor/java-proxy-agent-src/com/pukuai/srt/ProxyAgent.java (first 20 lines) ---
+package com.pukuai.srt;
+
+import java.lang.instrument.Instrumentation;
+import java.lang.reflect.Method;
+import java.net.Authenticator;
+import java.net.InetAddress;
+import java.net.PasswordAuthentication;
+import java.net.URL;
+import java.nio.charset.StandardCharsets;
+import java.util.ArrayList;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Locale;
+import java.util.Properties;
+import java.util.Set;
+
+/**
+ * JVM agent injected by sandbox-runtime via {@code JAVA_TOOL_OPTIONS=-javaagent:...}.
+ *
+ * <p>The JVM does not read {@code HTTPS_PROXY} / {@code NO_PROXY}: proxy selection comes from the
+
+--- vendor/puku-win-src/Cargo.toml (first 20 lines) ---
+[package]
+name = "puku-win"
+version = "0.0.1"
+edition = "2024"
+publish = false
+description = "Windows network sandbox helper for puku-ai/sandbox-runtime"
+
+[lib]
+name = "puku_win"
+path = "src/lib.rs"
+
+[[bin]]
+name = "puku-win"
+path = "src/main.rs"
+
+[target.'cfg(windows)'.dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+--- vendor/puku-win-src/src/main.rs (first 20 lines) ---
+//! `puku-win` standalone binary — a thin shim over the library's
+//! [`puku_win::run_from_args`] CLI entry point. The dispatch lives in
+//! `cli.rs` so an embedding multicall binary can link the crate and
+//! route to it when `argv[1] == puku_win::PUKU_WIN_DISPATCH_ARG1`
+//! without shipping a separate executable. See `cli.rs` for why
+//! dispatch keys on `argv[1]`, not `argv[0]`, on Windows.
+
+#[cfg(windows)]
+fn main() {
+    std::process::exit(puku_win::run_from_args(std::env::args_os()));
+}
+
+#[cfg(not(windows))]
+fn main() {
+    eprintln!("puku-win: Windows only");
+    std::process::exit(2);
+}
+
+==================================================
+@puku-ai/chrome-mcp@0.0.2
+==================================================
+Path: <npm-unpacked>/puku-ai-chrome-mcp-0.0.2/package
+NOTICE file exists: False
+dist/index.js size: 44,983 bytes
+Substring counts in dist/index.js:
+  claude         : 0
+  Claude         : 1
+  anthropic      : 1
+  Anthropic      : 0
+  puku           : 8
+  Puku           : 8
+
+--- README.md ---
+# @puku-ai/chrome-mcp
+
+MCP server for Puku in Chrome. Advertises the 21 Tier-A browser tools and dispatches
+them to the puku-cli native host over a length-prefixed Unix socket.
+
+## Install
+
+```sh
+npm install @puku-ai/chrome-mcp
+```
+
+## Requirements
+
+- Node.js >= 18
+- A running puku-cli native host exposing its Unix socket
+
+## License
+
+MIT
+
+--- Exact Claude/anthropic contexts in dist/index.js ---
+  @5325: ("; "):"")||"No browser connected"}}}var ke=Object.freeze({"anthropic/maxResultSizeChars":6e4}),ve='Element uid from read_page or find (<snapshotId>_<ordinal>, for 
+  @44893: pprovedField,we as closeChromeTabGroupOnSockets,ce as createClaudeForChromeMcpServer,Ve as createPukuForChromeMcpServer,N as getActiveChromeBackend}; 
+
+--- Advertised tool/name strings (21) ---
+browser_batch, computer, file_upload, find, form_input, get_page_text, gif_creator, javascript_tool, list_connected_browsers, navigate, read_console_messages, read_network_requests, read_page, resize_window, select_browser, switch_browser, tabs_close_mcp, tabs_context_mcp, tabs_create_mcp, update_plan, upload_image

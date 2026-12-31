@@ -1,0 +1,24 @@
+>>> LAUNCH: opencode-v2__wal-recovery-ordering (11:45:48Z)
+  1/1 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:14:59 0:00:00
+adhoc • opencode-v2 • deepseek-v4p1-flash-1214
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1      │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 14m 59s
+Results written to 
+/data/home/puku-eval/jobs/opencode-v2__wal-recovery-ordering/result.json
+Inspect results by running `harbor view /data/home/puku-eval/jobs`
+Share results by running `harbor upload 
+/data/home/puku-eval/jobs/opencode-v2__wal-recovery-ordering`
+
+>>> EXIT 0: opencode-v2__wal-recovery-ordering (12:00:52Z)

@@ -1,0 +1,152 @@
+{
+    "schema_version": 1,
+    "id": "a4dec881-e7b1-40a1-b880-ac809c89f023",
+    "task_name": "terminal-bench/risk-scorer-replay",
+    "trial_name": "risk-scorer-replay__moAgdRA",
+    "trial_uri": "file:///data/home/puku-eval/jobs_fullcap_ds/claude-code-fc__risk-scorer-replay/risk-scorer-replay__moAgdRA",
+    "task_id": {
+        "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/risk-scorer-replay"
+    },
+    "source": null,
+    "task_checksum": "fe01f627eb8da6201f5b4e169b1cf53dd6ed3a50ff8b9564d43512513b513eaf",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/risk-scorer-replay",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "risk-scorer-replay__moAgdRA",
+        "trials_dir": "/data/home/puku-eval/jobs_fullcap_ds/claude-code-fc__risk-scorer-replay",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": 0.125,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "claude-code",
+            "import_path": null,
+            "model_name": "anthropic/deepseek-v4p1-flash-1214",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "version": "2.1.358",
+                "disable_web_search": true,
+                "base_url": "http://172.17.0.1:18787/run/claude-code-fc__risk-scorer-replay",
+                "reasoning_effort": "max"
+            },
+            "env": {
+                "ANTHROPIC_API_KEY": "dumm****oxy",
+                "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "128000",
+                "CLAUDE_CODE_DISABLE_UNKNOWN_MODEL_WINDOW_ENFORCEMENT": "1",
+                "CLAUDE_CODE_MAX_CONTEXT_TOKENS": "1048576",
+                "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "1000000",
+                "CLAUDE_CODE_SUBAGENT_MODEL_FORCE": "1"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "923ebcbf-9f52-45b9-b8e2-046953a5ee4a",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "claude-code",
+        "version": "2.1.358",
+        "model_info": {
+            "name": "deepseek-v4p1-flash-1214",
+            "provider": "anthropic"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 15167529,
+        "n_cache_tokens": 14873248,
+        "n_output_tokens": 205731,
+        "cost_usd": null,
+        "model_usage": {
+            "accounts/fireworks/models/deepseek-v4p1-flash-1214": {
+                "n_input_tokens": 15167529,
+                "n_cache_tokens": 14873248,
+                "n_output_tokens": 205731,
+                "cost_usd": null
+            }
+        },
+        "rollout_details": null,
+        "metadata": {
+            "cost_source": "unknown"
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-12-27T15:46:11.336479Z",
+    "finished_at": "2026-12-27T16:05:20.044381Z",
+    "environment_setup": {
+        "started_at": "2026-12-27T15:46:11.381239Z",
+        "finished_at": "2026-12-27T15:46:26.572407Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-27T15:46:26.572528Z",
+        "finished_at": "2026-12-27T15:47:56.938559Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-27T15:47:56.938890Z",
+        "finished_at": "2026-12-27T16:04:06.314027Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-27T16:04:20.422453Z",
+        "finished_at": "2026-12-27T16:05:20.044359Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

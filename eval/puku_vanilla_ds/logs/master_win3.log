@@ -1,0 +1,91 @@
+=== PUKU VANILLA DS START PROXY=172.17.0.1:18787 CONC=1 MULT=0.125 TASKS=25 (2026-12-28T07:27:45Z) ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  5.2G  9.7G  35% /
+/dev/vdb         20G  8.1G   12G  42% /data
+{"ok": true, "target_model": "deepseek-v4p1-flash-1214", "total_usd": 2.057897, "max_total_usd": 8.66}
+>>> SKIP (already complete): puku-cli-vanilla__freight-dispatch-shift
+>>> SKIP (already complete): puku-cli-vanilla__photonic-waveguide-routing
+>>> SKIP (already complete): puku-cli-vanilla__retro-console-soc
+>>> SKIP (already complete): puku-cli-vanilla__music-harmony
+>>> SKIP (already complete): puku-cli-vanilla__rs-archive-clone
+
+########################################################
+### PUKU VANILLA DS TASK: batched-eval-parity (2026-12-28T07:27:46Z)
+########################################################
+>>> DONE: puku-cli-vanilla__batched-eval-parity (rc=0)
+  puku-cli-vanilla__batched-eval-parity: reward=1.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 2.21375, 'max_total_usd': 8.66, 'remaining_usd': 6.44625, 'inference_requests': 1454, 'count_tokens_requests': 16, 'error_requests': 41, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  5.2G  9.7G  35% /
+/dev/vdb         20G  8.1G   12G  42% /data
+
+########################################################
+### PUKU VANILLA DS TASK: bun-sourcemap-leak (2026-12-28T07:40:48Z)
+########################################################
+>>> DONE: puku-cli-vanilla__bun-sourcemap-leak (rc=0)
+  puku-cli-vanilla__bun-sourcemap-leak: reward=0.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 2.234831, 'max_total_usd': 8.66, 'remaining_usd': 6.425169, 'inference_requests': 1477, 'count_tokens_requests': 16, 'error_requests': 41, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  5.2G  9.7G  35% /
+/dev/vdb         20G  8.1G   12G  42% /data
+
+########################################################
+### PUKU VANILLA DS TASK: cargo-flight-dispatch (2026-12-28T07:43:51Z)
+########################################################
+>>> DONE: puku-cli-vanilla__cargo-flight-dispatch (rc=0)
+  puku-cli-vanilla__cargo-flight-dispatch: reward=0.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 2.274847, 'max_total_usd': 8.66, 'remaining_usd': 6.385153, 'inference_requests': 1514, 'count_tokens_requests': 16, 'error_requests': 41, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  5.2G  9.7G  35% /
+/dev/vdb         20G  8.1G   12G  42% /data
+
+########################################################
+### PUKU VANILLA DS TASK: embedding-drift-monitor (2026-12-28T07:48:42Z)
+########################################################
+>>> DONE: puku-cli-vanilla__embedding-drift-monitor (rc=0)
+  puku-cli-vanilla__embedding-drift-monitor: reward=1.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 2.310933, 'max_total_usd': 8.66, 'remaining_usd': 6.349067, 'inference_requests': 1553, 'count_tokens_requests': 16, 'error_requests': 42, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  5.2G  9.7G  35% /
+/dev/vdb         20G  8.1G   12G  42% /data
+
+########################################################
+### PUKU VANILLA DS TASK: fin-saccr-rwa (2026-12-28T07:54:33Z)
+########################################################
+>>> DONE: puku-cli-vanilla__fin-saccr-rwa (rc=0)
+  puku-cli-vanilla__fin-saccr-rwa: reward=0.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 2.384042, 'max_total_usd': 8.66, 'remaining_usd': 6.275958, 'inference_requests': 1578, 'count_tokens_requests': 16, 'error_requests': 42, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  5.2G  9.7G  35% /
+/dev/vdb         20G  8.1G   12G  42% /data
+
+########################################################
+### PUKU VANILLA DS TASK: foodstuff-beta-activity (2026-12-28T08:02:07Z)
+########################################################
+>>> DONE: puku-cli-vanilla__foodstuff-beta-activity (rc=0)
+  puku-cli-vanilla__foodstuff-beta-activity: reward=0.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 2.447251, 'max_total_usd': 8.66, 'remaining_usd': 6.212749, 'inference_requests': 1609, 'count_tokens_requests': 16, 'error_requests': 42, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  5.2G  9.7G  35% /
+/dev/vdb         20G  8.1G   12G  42% /data
+
+########################################################
+### PUKU VANILLA DS TASK: glycan-ms2-elucidation (2026-12-28T08:10:03Z)
+########################################################
+>>> DONE: puku-cli-vanilla__glycan-ms2-elucidation (rc=0)
+  puku-cli-vanilla__glycan-ms2-elucidation: reward=0.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 2.763193, 'max_total_usd': 8.66, 'remaining_usd': 5.896807, 'inference_requests': 1816, 'count_tokens_requests': 16, 'error_requests': 42, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  5.2G  9.7G  35% /
+/dev/vdb         20G  8.1G   12G  42% /data
+
+########################################################
+### PUKU VANILLA DS TASK: heat-pump-warranty (2026-12-28T08:35:27Z)
+########################################################
+>>> DONE: puku-cli-vanilla__heat-pump-warranty (rc=0)
+  puku-cli-vanilla__heat-pump-warranty: reward=0.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 2.937842, 'max_total_usd': 8.66, 'remaining_usd': 5.722158, 'inference_requests': 1939, 'count_tokens_requests': 18, 'error_requests': 42, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  5.2G  9.7G  35% /
+/dev/vdb         20G  8.2G   12G  42% /data
+=== WINDOW BOUNDARY REACHED (now=1798447563 >= stop=1798447365) at 2026-12-28T08:46:03Z ===

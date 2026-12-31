@@ -1,0 +1,14 @@
+Skipping image OS validation for hb__62b3ab703a5f006ee422da4c4aef6a9a: docker inspect returned 1
+Running command: apt-get update && apt-get install -y nodejs npm
+Command outputs captured
+Running command: if command -v apk >/dev/null 2>&1; then apk add --no-cache libgcc libstdc++; fi
+Command outputs captured
+Running command: set -euo pipefail; curl -fsSL https://downloads.claude.ai/claude-code-releases/bootstrap.sh | bash -s -- latest && echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.bashrc && export PATH="$HOME/.local/bin:$PATH" && claude --version
+Command outputs captured
+Running command: mkdir -p $CLAUDE_CONFIG_DIR/debug $CLAUDE_CONFIG_DIR/projects/-app $CLAUDE_CONFIG_DIR/shell-snapshots $CLAUDE_CONFIG_DIR/statsig $CLAUDE_CONFIG_DIR/todos $CLAUDE_CONFIG_DIR/skills && if [ -d ~/.claude/skills ]; then cp -r ~/.claude/skills/. $CLAUDE_CONFIG_DIR/skills/ 2>/dev/null || true; fi
+Command outputs captured
+Running command: export PATH="$HOME/.local/bin:$PATH"; { rm -f /tmp/claude-code-instruction-bd7fcf2b3a564aecb8a61c4f3b01a99d.txt 2>/dev/null; claude --verbose --output-format=stream-json --effort max --permission-mode=bypassPermissions --print 2>&1; } </tmp/claude-code-instruction-bd7fcf2b3a564aecb8a61c4f3b01a99d.txt | tee /logs/agent/claude-code.txt
+Command outputs captured
+Wrote Claude Code trajectory to /data/home/puku-eval/jobs/claude-code__embedding-drift-monitor/embedding-drift-monitor__NxxsdCU/agent/trajectory.json
+Collecting main service artifacts
+Skipping image OS validation for hb__446f5d61560eccd64141da117a836cd3: docker inspect returned 1

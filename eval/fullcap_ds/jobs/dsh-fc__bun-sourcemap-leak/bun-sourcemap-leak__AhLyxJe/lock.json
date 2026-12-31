@@ -1,0 +1,54 @@
+{
+    "schema_version": 2,
+    "task": {
+        "name": "bun-sourcemap-leak",
+        "version": "2.2.0",
+        "type": "local",
+        "digest": "sha256:4e24f82c709aae0ffe10460f996dd757abcc36481f534b1275242a04f6a98d6c",
+        "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/bun-sourcemap-leak"
+    },
+    "install_only": false,
+    "timeout_multiplier": 1.0,
+    "agent_timeout_multiplier": 0.125,
+    "agent": {
+        "name": "deepseek_harness_fixed:DeepSeekHarnessFixed",
+        "model_name": "anthropic/deepseek-v4p1-flash-1214",
+        "model_api_format": "anthropic_messages",
+        "skip_model_parsing": false,
+        "skills": [],
+        "resume_trajectory": false,
+        "extra_allowed_hosts": [],
+        "kwargs": {
+            "version": "0.3.0-rc.4",
+            "context_window": 1048576,
+            "max_tokens": 384000,
+            "disable_web_search": true,
+            "base_url": "http://172.17.0.1:18787/run/dsh-fc__bun-sourcemap-leak",
+            "reasoning_effort": "max"
+        },
+        "env": {
+            "ANTHROPIC_API_KEY": "dumm****oxy"
+        },
+        "mcp_servers": []
+    },
+    "bridge_inputs": {},
+    "skills": [],
+    "environment": {
+        "type": "docker",
+        "force_build": false,
+        "delete": true,
+        "stream": false,
+        "record": false,
+        "cpu_enforcement_policy": "auto",
+        "memory_enforcement_policy": "auto",
+        "extra_docker_compose": [],
+        "kwargs": {},
+        "extra_allowed_hosts": []
+    },
+    "verifier": {
+        "disable": false,
+        "environment_mode": "separate"
+    },
+    "artifacts": [],
+    "override_error_policy": {}
+}

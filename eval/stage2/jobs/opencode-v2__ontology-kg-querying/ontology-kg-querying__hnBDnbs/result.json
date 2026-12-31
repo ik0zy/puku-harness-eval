@@ -1,0 +1,143 @@
+{
+    "schema_version": 1,
+    "id": "bad26310-f4e8-4360-977d-485b13489f38",
+    "task_name": "terminal-bench/ontology-kg-querying",
+    "trial_name": "ontology-kg-querying__hnBDnbs",
+    "trial_uri": "file:///data/home/puku-eval/jobs/opencode-v2__ontology-kg-querying/ontology-kg-querying__hnBDnbs",
+    "task_id": {
+        "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/ontology-kg-querying"
+    },
+    "source": null,
+    "task_checksum": "3657c88a7172f212edbc537800b74742a998816ad08a957f5815baf5ea974e9a",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/ontology-kg-querying",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "ontology-kg-querying__hnBDnbs",
+        "trials_dir": "/data/home/puku-eval/jobs/opencode-v2__ontology-kg-querying",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": 0.125,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "opencode_v2_fixed:OpenCodeV2Fixed",
+            "import_path": null,
+            "model_name": "anthropic/deepseek-v4p1-flash-1214",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "base_url": "http://172.17.0.1:18787/run/opencode-v2__ontology-kg-querying/v1",
+                "reasoning_effort": "max"
+            },
+            "env": {
+                "ANTHROPIC_API_KEY": "dumm****oxy"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "af244d52-cb7d-482d-8ece-4d4350ca2ae9",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "opencode-v2",
+        "version": "2.6.7",
+        "model_info": {
+            "name": "deepseek-v4p1-flash-1214",
+            "provider": "anthropic"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 7002952,
+        "n_cache_tokens": 6536522,
+        "n_output_tokens": 176646,
+        "cost_usd": 0.19556166600000005,
+        "model_usage": {
+            "anthropic/deepseek-v4p1-flash-1214": {
+                "n_input_tokens": 7002952,
+                "n_cache_tokens": 6536522,
+                "n_output_tokens": 176646,
+                "cost_usd": 0.19556166600000005
+            }
+        },
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-12-24T09:06:03.002077Z",
+    "finished_at": "2026-12-24T09:24:06.832444Z",
+    "environment_setup": {
+        "started_at": "2026-12-24T09:06:03.020139Z",
+        "finished_at": "2026-12-24T09:06:07.599491Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-24T09:06:07.600023Z",
+        "finished_at": "2026-12-24T09:06:28.142298Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-24T09:06:28.142682Z",
+        "finished_at": "2026-12-24T09:23:19.199952Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-24T09:23:34.529894Z",
+        "finished_at": "2026-12-24T09:24:06.832418Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

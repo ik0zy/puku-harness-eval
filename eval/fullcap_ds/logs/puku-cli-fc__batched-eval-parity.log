@@ -1,0 +1,25 @@
+>>> LAUNCH: puku-cli-fc__batched-eval-parity (cpus=2 eff_agent_to=3600s outer_to=5700s 2026-12-27T01:38:25Z)
+  1/1 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:20:39 0:00:00
+adhoc • puku-cli • deepseek-v4p1-flash-1214
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 20m 39s
+Results written to 
+/data/home/puku-eval/jobs_fullcap_ds/puku-cli-fc__batched-eval-parity/result.jso
+n
+Inspect results by running `harbor view /data/home/puku-eval/jobs_fullcap_ds`
+Share results by running `harbor upload 
+/data/home/puku-eval/jobs_fullcap_ds/puku-cli-fc__batched-eval-parity`
+
+>>> EXIT 0: puku-cli-fc__batched-eval-parity (2026-12-27T01:59:09Z)

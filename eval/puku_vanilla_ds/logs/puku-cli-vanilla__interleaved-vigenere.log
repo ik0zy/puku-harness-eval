@@ -1,0 +1,27 @@
+>>> LAUNCH: puku-cli-vanilla__interleaved-vigenere (cpus=4 eff_agent_to=3600s outer_to=5700s 2026-12-28T08:51:05Z)
+  1/1 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:36:02 0:00:00
+adhoc • puku-cli • deepseek-v4p1-flash-1214
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 36m 2s
+Results written to 
+/data/home/puku-eval/jobs_puku_vanilla_ds/puku-cli-vanilla__interleaved-vigenere
+/result.json
+Inspect results by running `harbor view 
+/data/home/puku-eval/jobs_puku_vanilla_ds`
+Share results by running `harbor upload 
+/data/home/puku-eval/jobs_puku_vanilla_ds/puku-cli-vanilla__interleaved-vigenere
+`
+
+>>> EXIT 0: puku-cli-vanilla__interleaved-vigenere (2026-12-28T09:27:13Z)

@@ -1,0 +1,140 @@
+{
+    "schema_version": 1,
+    "id": "acfc9adf-e5ef-4ca4-9167-1cfefdefdf2f",
+    "task_name": "terminal-bench/freight-dispatch-shift",
+    "trial_name": "freight-dispatch-shift__HDRhDUY",
+    "trial_uri": "file:///data/home/puku-eval/jobs_portfolio_a_luna/puku-cli-luna__freight-dispatch-shift/freight-dispatch-shift__HDRhDUY",
+    "task_id": {
+        "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/freight-dispatch-shift"
+    },
+    "source": null,
+    "task_checksum": "13e7cd814fedd855c45e55d1b37ea9bd4bd437ecaf3dc6926a0eac75ef202616",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/freight-dispatch-shift",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "freight-dispatch-shift__HDRhDUY",
+        "trials_dir": "/data/home/puku-eval/jobs_portfolio_a_luna/puku-cli-luna__freight-dispatch-shift",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": 0.125,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "puku_harbor_agent:PukuCliAgent",
+            "import_path": null,
+            "model_name": "anthropic/gpt-6-luna",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "reasoning_effort": "max",
+                "disable_tool_use_summaries": true,
+                "max_output_tokens": 64000,
+                "disable_web_search": true,
+                "puku_tarball": "/data/home/puku-eval/puku-cli_1.8.71_linux_amd64.tar.gz",
+                "base_url": "http://172.17.0.1:18788/run/puku-cli-luna__freight-dispatch-shift"
+            },
+            "env": {
+                "PUKU_AI_API_KEY": "dumm****oxy"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "e97b6ab3-1db3-4a27-8c21-c04a2fd93adb",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "puku-cli",
+        "version": "1.8.71",
+        "model_info": {
+            "name": "gpt-6-luna",
+            "provider": "anthropic"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 21,
+        "n_cache_tokens": 66029,
+        "n_output_tokens": 3031,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-12-25T18:31:12.756621Z",
+    "finished_at": "2026-12-25T18:34:11.020018Z",
+    "environment_setup": {
+        "started_at": "2026-12-25T18:31:12.806589Z",
+        "finished_at": "2026-12-25T18:32:06.986667Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-25T18:32:06.986734Z",
+        "finished_at": "2026-12-25T18:32:12.601661Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-25T18:32:12.601961Z",
+        "finished_at": "2026-12-25T18:32:31.062965Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-25T18:32:52.864364Z",
+        "finished_at": "2026-12-25T18:34:11.019998Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

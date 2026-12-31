@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "id": "660337c9-0b89-458f-87d0-3935f1445461",
+    "started_at": "2026-12-25T11:44:41.362539",
+    "updated_at": "2026-12-25T11:50:29.948210",
+    "finished_at": "2026-12-25T11:50:29.948210",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "pi__deepseek-v4p1-flash-1214__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "cargo-flight-dispatch__E8aTZRT"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 352854,
+        "n_cache_tokens": 296362,
+        "n_output_tokens": 39600,
+        "cost_usd": null
+    }
+}

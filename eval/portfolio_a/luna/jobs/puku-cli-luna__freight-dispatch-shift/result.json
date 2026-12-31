@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "id": "e97b6ab3-1db3-4a27-8c21-c04a2fd93adb",
+    "started_at": "2026-12-25T18:31:12.663674",
+    "updated_at": "2026-12-25T18:34:11.029177",
+    "finished_at": "2026-12-25T18:34:11.029177",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "puku-cli__gpt-6-luna__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "freight-dispatch-shift__HDRhDUY"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 21,
+        "n_cache_tokens": 66029,
+        "n_output_tokens": 3031,
+        "cost_usd": null
+    }
+}

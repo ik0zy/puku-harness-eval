@@ -1,0 +1,147 @@
+{
+    "schema_version": 1,
+    "id": "10de5ba8-e35a-476e-9a63-8758afe20927",
+    "task_name": "terminal-bench/wal-recovery-ordering",
+    "trial_name": "wal-recovery-ordering__N9wnSX7",
+    "trial_uri": "file:///data/home/puku-eval/jobs_fullcap_ds/dsh-fc__wal-recovery-ordering/wal-recovery-ordering__N9wnSX7",
+    "task_id": {
+        "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/wal-recovery-ordering"
+    },
+    "source": null,
+    "task_checksum": "addaa8001fc53d00e20fca031851ce156dd1da349bf78f361af1a9980993667f",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/wal-recovery-ordering",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "wal-recovery-ordering__N9wnSX7",
+        "trials_dir": "/data/home/puku-eval/jobs_fullcap_ds/dsh-fc__wal-recovery-ordering",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": 0.125,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "deepseek_harness_fixed:DeepSeekHarnessFixed",
+            "import_path": null,
+            "model_name": "anthropic/deepseek-v4p1-flash-1214",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": "anthropic_messages",
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "version": "0.3.0-rc.4",
+                "context_window": 1048576,
+                "max_tokens": 384000,
+                "disable_web_search": true,
+                "base_url": "http://172.17.0.1:18787/run/dsh-fc__wal-recovery-ordering",
+                "reasoning_effort": "max"
+            },
+            "env": {
+                "ANTHROPIC_API_KEY": "dumm****oxy"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "f9330810-9fff-41c8-9527-b558908b95d6",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "deepseek-harness",
+        "version": "0.3.0-rc.4",
+        "model_info": {
+            "name": "deepseek-v4p1-flash-1214",
+            "provider": "anthropic"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 1518360,
+        "n_cache_tokens": 1412688,
+        "n_output_tokens": 87340,
+        "cost_usd": null,
+        "model_usage": {
+            "anthropic/deepseek-v4p1-flash-1214": {
+                "n_input_tokens": 1518360,
+                "n_cache_tokens": 1412688,
+                "n_output_tokens": 87340,
+                "cost_usd": null
+            }
+        },
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 1
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-12-28T03:48:14.867631Z",
+    "finished_at": "2026-12-28T04:02:15.333153Z",
+    "environment_setup": {
+        "started_at": "2026-12-28T03:48:14.883036Z",
+        "finished_at": "2026-12-28T03:48:16.914996Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-28T03:48:16.915063Z",
+        "finished_at": "2026-12-28T03:49:00.706141Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-28T03:49:00.706626Z",
+        "finished_at": "2026-12-28T03:54:53.594564Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-28T03:55:05.712887Z",
+        "finished_at": "2026-12-28T04:02:15.333132Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

@@ -1,0 +1,27 @@
+Inference credentials: 1 mappings across 1 trials
+pi / anthropic (1 trials): ANTHROPIC_API_KEY → ANTHROPIC_API_KEY; base URL=http://172.17.0.1:18787/run/pi-fc__heat-pump-warranty (configured/default); API format=Agent/SDK default (unknown)
+Skipping image OS validation for hb__6b2c8b4dd49bfa559cfad2d21e7eb0e7: docker inspect returned 1
+Running command: set -euo pipefail; if ldd --version 2>&1 | grep -qi musl || [ -f /etc/alpine-release ]; then node --version && npm --version; else curl -fsSL https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.2/install.sh | env -u NODE_VERSION METHOD=script bash && export NVM_DIR="$HOME/.nvm" && . "$NVM_DIR/nvm.sh" && nvm install 22 && nvm alias default 22 && npm -v; fi && npm install -g --ignore-scripts @earendil-works/pi-coding-agent@1.11.0 && pi --version
+Command outputs captured
+Running command: mkdir -p /tmp/harbor-pi-agent && chmod 700 /tmp/harbor-pi-agent
+Command outputs captured
+Running command: owner="$(stat -c %u:%g /tmp/harbor-pi-agent)" && chown "$owner" /tmp/harbor-pi-agent/models.json && chmod 600 /tmp/harbor-pi-agent/models.json
+Command outputs captured
+Running command: pi_instruction_fc240293a9764d63a22335a1cca0ec81="$PI_INSTRUCTION_FC240293A9764D63A22335A1CCA0EC81"; unset PI_INSTRUCTION_FC240293A9764D63A22335A1CCA0EC81; . ~/.nvm/nvm.sh; mkdir -p /logs/agent/pi/sessions && { status=$(exec 3>&1; { printf "%s" "$pi_instruction_fc240293a9764d63a22335a1cca0ec81" | PI_CODING_AGENT_DIR=/tmp/harbor-pi-agent pi --print --mode json --session-dir /logs/agent/pi/sessions --provider harbor-endpoint --model deepseek-v4p1-flash-1214 --thinking max 3>&- 2>&1; echo "$?" >&3; } | node -e 'const fs = require("node:fs");
+const lines = require("node:readline").createInterface({
+    input: process.stdin, crlfDelay: Infinity,
+});
+lines.on("line", line => {
+    let type;
+    try { type = JSON.parse(line)?.type; } catch { /* plain-text diagnostic */ }
+    if (type !== "message_update" && type !== "tool_execution_update") {
+        fs.writeFileSync(1, line + "\n");
+    }
+});' 3>&- > /logs/agent/pi.txt) || status=$?; if [ "$status" != 0 ]; then tail -c 8192 /logs/agent/pi.txt >&2; exit "${status:-1}"; fi; }
+Command outputs captured
+Wrote Pi trajectory to /data/home/puku-eval/jobs_fullcap_ds/pi-fc__heat-pump-warranty/heat-pump-warranty__mCMRgxZ/agent/trajectory.json
+Collecting main service artifacts
+Stopping main service before sidecar evidence collection
+Main service stopped
+Collecting sidecar artifacts from services: ['warranty-portal']
+Skipping image OS validation for hb__e331988c4d72b26042e54662edf7b4b2: docker inspect returned 1

@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "id": "ccb35ae0-5d0c-4720-ab31-29d4063a1b07",
+    "started_at": "2026-12-25T17:40:11.608248",
+    "updated_at": "2026-12-25T17:52:36.619976",
+    "finished_at": "2026-12-25T17:52:36.619976",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "claude-code__gpt-6-luna__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "cargo-flight-dispatch__z7st6hf"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 1068734,
+        "n_cache_tokens": 904657,
+        "n_output_tokens": 119859,
+        "cost_usd": null
+    }
+}

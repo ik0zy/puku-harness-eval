@@ -1,0 +1,147 @@
+{
+    "schema_version": 1,
+    "id": "69b6ae8a-bd2d-4a55-a343-4955420f949b",
+    "task_name": "terminal-bench/sound-change-cascade",
+    "trial_name": "sound-change-cascade__5kp52d6",
+    "trial_uri": "file:///data/home/puku-eval/jobs_fullcap_ds/pi-fc__sound-change-cascade/sound-change-cascade__5kp52d6",
+    "task_id": {
+        "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/sound-change-cascade"
+    },
+    "source": null,
+    "task_checksum": "4816de1a6ba9c58085bc79b0659c91b1474c69153f646c4eb5a67e2a637307ab",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/sound-change-cascade",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "sound-change-cascade__5kp52d6",
+        "trials_dir": "/data/home/puku-eval/jobs_fullcap_ds/pi-fc__sound-change-cascade",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": 0.125,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "pi_fixed:PiFixed",
+            "import_path": null,
+            "model_name": "anthropic/deepseek-v4p1-flash-1214",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "version": "1.11.0",
+                "model_api": "anthropic-messages",
+                "context_window": 1048576,
+                "max_output_tokens": 384000,
+                "base_url": "http://172.17.0.1:18787/run/pi-fc__sound-change-cascade",
+                "reasoning_effort": "max"
+            },
+            "env": {
+                "ANTHROPIC_API_KEY": "dumm****oxy"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "c95c1e51-0a4a-4aaa-803c-fdb98711f094",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "pi",
+        "version": "1.11.0",
+        "model_info": {
+            "name": "deepseek-v4p1-flash-1214",
+            "provider": "anthropic"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 12951625,
+        "n_cache_tokens": 12602484,
+        "n_output_tokens": 252921,
+        "cost_usd": null,
+        "model_usage": {
+            "harbor-endpoint/deepseek-v4p1-flash-1214": {
+                "n_input_tokens": 12951625,
+                "n_cache_tokens": 12602484,
+                "n_output_tokens": 252921,
+                "cost_usd": null
+            }
+        },
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 1.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-12-28T02:08:30.470880Z",
+    "finished_at": "2026-12-28T02:32:37.339027Z",
+    "environment_setup": {
+        "started_at": "2026-12-28T02:08:30.488515Z",
+        "finished_at": "2026-12-28T02:08:32.253774Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-28T02:08:32.253845Z",
+        "finished_at": "2026-12-28T02:08:47.268510Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-28T02:08:47.268859Z",
+        "finished_at": "2026-12-28T02:32:04.047710Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-28T02:32:15.705107Z",
+        "finished_at": "2026-12-28T02:32:37.339004Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

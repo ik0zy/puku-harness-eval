@@ -1,0 +1,24 @@
+>>> LAUNCH: puku-cli-fc__music-harmony (cpus=2 eff_agent_to=3600s outer_to=5400s 2026-12-26T20:01:16Z)
+  1/1 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:28:36 0:00:00
+adhoc • puku-cli • deepseek-v4p1-flash-1214
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 28m 36s
+Results written to 
+/data/home/puku-eval/jobs_fullcap_ds/puku-cli-fc__music-harmony/result.json
+Inspect results by running `harbor view /data/home/puku-eval/jobs_fullcap_ds`
+Share results by running `harbor upload 
+/data/home/puku-eval/jobs_fullcap_ds/puku-cli-fc__music-harmony`
+
+>>> EXIT 0: puku-cli-fc__music-harmony (2026-12-26T20:29:56Z)

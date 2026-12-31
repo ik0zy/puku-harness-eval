@@ -1,0 +1,146 @@
+{
+    "schema_version": 1,
+    "id": "686a3edc-d527-40bd-850e-175cfc8b128f",
+    "task_name": "terminal-bench/photonic-waveguide-routing",
+    "trial_name": "photonic-waveguide-routing__uXhsGXn",
+    "trial_uri": "file:///data/home/puku-eval/jobs_pi_ablation/pi-openai32k__photonic-waveguide-routing/photonic-waveguide-routing__uXhsGXn",
+    "task_id": {
+        "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/photonic-waveguide-routing"
+    },
+    "source": null,
+    "task_checksum": "3e80509eedf2095c3da454f0c31c19ce3e22b7c86519ed9502f9e7200ddcd2e2",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/photonic-waveguide-routing",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "photonic-waveguide-routing__uXhsGXn",
+        "trials_dir": "/data/home/puku-eval/jobs_pi_ablation/pi-openai32k__photonic-waveguide-routing",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": 0.125,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "pi_fixed:PiFixed",
+            "import_path": null,
+            "model_name": "openai/deepseek-v4p1-flash-1214",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "version": "1.11.0",
+                "base_url": "http://172.17.0.1:18787/run/pi-openai32k__photonic-waveguide-routing/v1",
+                "model_api": "openai-completions",
+                "max_output_tokens": 32000,
+                "reasoning_effort": "max"
+            },
+            "env": {
+                "OPENAI_API_KEY": "dumm****oxy"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "6d8ccb21-2e4c-4efa-8d94-38f97eb25cf9",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "pi",
+        "version": "1.11.0",
+        "model_info": {
+            "name": "deepseek-v4p1-flash-1214",
+            "provider": "openai"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 48385,
+        "n_cache_tokens": 18330,
+        "n_output_tokens": 50668,
+        "cost_usd": null,
+        "model_usage": {
+            "harbor-endpoint/deepseek-v4p1-flash-1214": {
+                "n_input_tokens": 48385,
+                "n_cache_tokens": 18330,
+                "n_output_tokens": 50668,
+                "cost_usd": null
+            }
+        },
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-12-25T06:35:08.287028Z",
+    "finished_at": "2026-12-25T06:42:29.849754Z",
+    "environment_setup": {
+        "started_at": "2026-12-25T06:35:08.312547Z",
+        "finished_at": "2026-12-25T06:35:21.745320Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-25T06:35:21.745397Z",
+        "finished_at": "2026-12-25T06:35:41.300956Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-25T06:35:41.301335Z",
+        "finished_at": "2026-12-25T06:41:02.704192Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-25T06:41:45.169726Z",
+        "finished_at": "2026-12-25T06:42:29.849731Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

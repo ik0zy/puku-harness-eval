@@ -1,0 +1,25 @@
+>>> LAUNCH: opencode-v2-fc__interleaved-vigenere (cpus=4 eff_agent_to=3600s outer_to=5700s 2026-12-27T07:04:45Z)
+  1/1 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:23:38 0:00:00
+adhoc • opencode-v2 • deepseek-v4p1-flash-1214
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 23m 38s
+Results written to 
+/data/home/puku-eval/jobs_fullcap_ds/opencode-v2-fc__interleaved-vigenere/result
+.json
+Inspect results by running `harbor view /data/home/puku-eval/jobs_fullcap_ds`
+Share results by running `harbor upload 
+/data/home/puku-eval/jobs_fullcap_ds/opencode-v2-fc__interleaved-vigenere`
+
+>>> EXIT 0: opencode-v2-fc__interleaved-vigenere (2026-12-27T07:28:27Z)

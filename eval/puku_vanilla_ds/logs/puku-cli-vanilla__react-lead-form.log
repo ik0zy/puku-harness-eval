@@ -1,0 +1,26 @@
+>>> LAUNCH: puku-cli-vanilla__react-lead-form (cpus=2 eff_agent_to=3600s outer_to=5700s 2026-12-28T10:23:54Z)
+  1/1 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:11:08 0:00:00
+adhoc • puku-cli • deepseek-v4p1-flash-1214
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 11m 8s
+Results written to 
+/data/home/puku-eval/jobs_puku_vanilla_ds/puku-cli-vanilla__react-lead-form/resu
+lt.json
+Inspect results by running `harbor view 
+/data/home/puku-eval/jobs_puku_vanilla_ds`
+Share results by running `harbor upload 
+/data/home/puku-eval/jobs_puku_vanilla_ds/puku-cli-vanilla__react-lead-form`
+
+>>> EXIT 0: puku-cli-vanilla__react-lead-form (2026-12-28T10:35:08Z)

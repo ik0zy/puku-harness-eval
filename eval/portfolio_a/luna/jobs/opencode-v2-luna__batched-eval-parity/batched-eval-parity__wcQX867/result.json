@@ -1,0 +1,145 @@
+{
+    "schema_version": 1,
+    "id": "42d17883-0195-4e84-8f97-ec0951c9422f",
+    "task_name": "terminal-bench/batched-eval-parity",
+    "trial_name": "batched-eval-parity__wcQX867",
+    "trial_uri": "file:///data/home/puku-eval/jobs_portfolio_a_luna/opencode-v2-luna__batched-eval-parity/batched-eval-parity__wcQX867",
+    "task_id": {
+        "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/batched-eval-parity"
+    },
+    "source": null,
+    "task_checksum": "ee2719c266dda8db5d8096386991fc2d6b1c6cf15edd205505770f9b2adb496a",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/batched-eval-parity",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "batched-eval-parity__wcQX867",
+        "trials_dir": "/data/home/puku-eval/jobs_portfolio_a_luna/opencode-v2-luna__batched-eval-parity",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": 0.125,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "opencode_v2_fixed:OpenCodeV2Fixed",
+            "import_path": null,
+            "model_name": "openai/gpt-6-luna",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "version": "2.6.7",
+                "disable_web_search": true,
+                "base_url": "http://172.17.0.1:18788/run/opencode-v2-luna__batched-eval-parity/v1",
+                "reasoning_effort": "max"
+            },
+            "env": {
+                "OPENAI_API_KEY": "dumm****oxy"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "519acc75-6484-4b81-93e7-3c65cf552354",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "opencode-v2",
+        "version": "2.6.7",
+        "model_info": {
+            "name": "gpt-6-luna",
+            "provider": "openai"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 5520617,
+        "n_cache_tokens": 5520443,
+        "n_output_tokens": 18655,
+        "cost_usd": 0.121996955,
+        "model_usage": {
+            "openai/gpt-6-luna": {
+                "n_input_tokens": 5520617,
+                "n_cache_tokens": 5520443,
+                "n_output_tokens": 18655,
+                "cost_usd": 0.121996955
+            }
+        },
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-12-25T17:03:16.945320Z",
+    "finished_at": "2026-12-25T17:17:11.840608Z",
+    "environment_setup": {
+        "started_at": "2026-12-25T17:03:16.971246Z",
+        "finished_at": "2026-12-25T17:03:27.757174Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-25T17:03:27.757229Z",
+        "finished_at": "2026-12-25T17:03:44.995433Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-25T17:03:44.995768Z",
+        "finished_at": "2026-12-25T17:14:59.768108Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-25T17:15:11.702925Z",
+        "finished_at": "2026-12-25T17:17:11.840588Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

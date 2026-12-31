@@ -1,0 +1,2596 @@
+{
+  "model": "deepseek-v4p1-flash-1214",
+  "endpoint": "Arena API (Fireworks backend)",
+  "oracles": {
+    "session-window-debug": 1.0,
+    "cargo-flight-dispatch": 1.0,
+    "interleaved-vigenere": 1.0,
+    "embedding-drift-monitor": 1.0,
+    "sound-change-cascade": 1.0
+  },
+  "clean_filter_note": "Excludes aborted pre-12:04:00Z requests ONLY for rerun tags (claude-code__session-window-debug and opencode-v2__session-window-debug); pi and puku-cli ran session-window-debug once cleanly.",
+  "clean_cutoff_rerun_tags": [
+    "claude-code__session-window-debug",
+    "opencode-v2__session-window-debug"
+  ],
+  "clean_cutoff_ts": "2026-12-23T12:04:00Z",
+  "totals": {
+    "proxy_records": 1583,
+    "gross_arena_usd_logged": 3.785714,
+    "clean_pilot_usd": 3.646778,
+    "excluded_rerun_usd": 0.138936,
+    "excluded_rerun_reqs": 15,
+    "budget_usd": 75.0,
+    "remaining_usd_after_pilot_gross": 71.214286,
+    "mean_clean_usd_per_task_4_harnesses": 0.729356,
+    "mean_gross_usd_per_task_4_harnesses": 0.757143,
+    "mean_wall_min_per_task_parallel": 33.85,
+    "max_task_sum_usd_4_harnesses": 1.334111
+  },
+  "stage2_projections": {
+    "all_30_remaining_4096mb": {
+      "tasks_added": 30,
+      "total_tasks": 35,
+      "est_usd_at_clean_mean": 21.88,
+      "est_usd_at_1p5x_headroom": 32.82,
+      "est_usd_at_2p0x_headroom": 43.76,
+      "est_wall_hours_parallel_4way_45m_cap": 16.9,
+      "est_wall_hours_with_5m_oracle_overhead": 19.4
+    },
+    "15_remaining_4096mb_20_total": {
+      "tasks_added": 15,
+      "total_tasks": 20,
+      "est_usd_at_clean_mean": 10.94,
+      "est_usd_at_1p5x_headroom": 16.41,
+      "est_wall_hours_parallel_4way_45m_cap": 8.5
+    },
+    "10_remaining_4096mb_15_total": {
+      "tasks_added": 10,
+      "total_tasks": 15,
+      "est_usd_at_clean_mean": 7.29,
+      "est_usd_at_1p5x_headroom": 10.94,
+      "est_wall_hours_parallel_4way_45m_cap": 5.6
+    }
+  },
+  "per_harness": {
+    "claude-code": {
+      "n_tasks": 5,
+      "raw_pass": 3,
+      "integrity_adj_pass": 3,
+      "timeouts_45m": 0,
+      "clean_total_usd": 0.977331,
+      "clean_mean_usd": 0.195466,
+      "clean_median_usd": 0.115465,
+      "clean_max_usd": 0.445286,
+      "gross_total_usd": 1.116267,
+      "total_requests": 348,
+      "thinking_reqs": 348,
+      "non_thinking_reqs": 0,
+      "total_errors": 0,
+      "http_403_errors": 0,
+      "non_thinking_errors": 0,
+      "non_thinking_cost_usd": 0.0,
+      "input_tokens": 1439507,
+      "cache_read_tokens": 65213826,
+      "output_tokens": 942938,
+      "cache_hit_ratio": 0.9784,
+      "api_elapsed_min_total": 78.25,
+      "api_elapsed_min_mean": 15.65,
+      "thinking_min_total": 78.25,
+      "non_thinking_min_total": 0.0,
+      "first_turn_input_tokens_median": 12410,
+      "first_turn_in_keys": [
+        "context_management",
+        "max_tokens",
+        "messages",
+        "metadata",
+        "model",
+        "output_config",
+        "stream",
+        "system",
+        "thinking",
+        "tools"
+      ],
+      "non_thinking_in_keys": null,
+      "orig_models": {
+        "deepseek-v4p1-flash-1214": 348
+      }
+    },
+    "opencode-v2": {
+      "n_tasks": 5,
+      "raw_pass": 3,
+      "integrity_adj_pass": 3,
+      "timeouts_45m": 0,
+      "clean_total_usd": 0.713988,
+      "clean_mean_usd": 0.142798,
+      "clean_median_usd": 0.043788,
+      "clean_max_usd": 0.35008,
+      "gross_total_usd": 0.713988,
+      "total_requests": 270,
+      "thinking_reqs": 270,
+      "non_thinking_reqs": 0,
+      "total_errors": 0,
+      "http_403_errors": 0,
+      "non_thinking_errors": 0,
+      "non_thinking_cost_usd": 0.0,
+      "input_tokens": 1106496,
+      "cache_read_tokens": 20271482,
+      "output_tokens": 811998,
+      "cache_hit_ratio": 0.9482,
+      "api_elapsed_min_total": 70.89,
+      "api_elapsed_min_mean": 14.18,
+      "thinking_min_total": 70.89,
+      "non_thinking_min_total": 0.0,
+      "first_turn_input_tokens_median": 627,
+      "first_turn_in_keys": [
+        "max_tokens",
+        "messages",
+        "model",
+        "stream",
+        "system",
+        "thinking"
+      ],
+      "non_thinking_in_keys": null,
+      "orig_models": {
+        "claude-haiku-5-5": 5,
+        "deepseek-v4p1-flash-1214": 265
+      }
+    },
+    "pi": {
+      "n_tasks": 5,
+      "raw_pass": 1,
+      "integrity_adj_pass": 1,
+      "timeouts_45m": 0,
+      "clean_total_usd": 0.522572,
+      "clean_mean_usd": 0.104514,
+      "clean_median_usd": 0.050405,
+      "clean_max_usd": 0.274234,
+      "gross_total_usd": 0.522572,
+      "total_requests": 119,
+      "thinking_reqs": 119,
+      "non_thinking_reqs": 0,
+      "total_errors": 0,
+      "http_403_errors": 0,
+      "non_thinking_errors": 0,
+      "non_thinking_cost_usd": 0.0,
+      "input_tokens": 1072752,
+      "cache_read_tokens": 3975818,
+      "output_tokens": 582885,
+      "cache_hit_ratio": 0.7875,
+      "api_elapsed_min_total": 47.61,
+      "api_elapsed_min_mean": 9.52,
+      "thinking_min_total": 47.61,
+      "non_thinking_min_total": 0.0,
+      "first_turn_input_tokens_median": 578,
+      "first_turn_in_keys": [
+        "max_tokens",
+        "messages",
+        "model",
+        "stream",
+        "system",
+        "thinking",
+        "tools"
+      ],
+      "non_thinking_in_keys": null,
+      "orig_models": {
+        "deepseek-v4p1-flash-1214": 119
+      }
+    },
+    "puku-cli": {
+      "n_tasks": 5,
+      "raw_pass": 1,
+      "integrity_adj_pass": 1,
+      "timeouts_45m": 3,
+      "clean_total_usd": 1.432887,
+      "clean_mean_usd": 0.286577,
+      "clean_median_usd": 0.319964,
+      "clean_max_usd": 0.495634,
+      "gross_total_usd": 1.432887,
+      "total_requests": 831,
+      "thinking_reqs": 419,
+      "non_thinking_reqs": 412,
+      "total_errors": 35,
+      "http_403_errors": 32,
+      "non_thinking_errors": 32,
+      "non_thinking_cost_usd": 0.029059,
+      "input_tokens": 1795556,
+      "cache_read_tokens": 28145892,
+      "output_tokens": 1798525,
+      "cache_hit_ratio": 0.94,
+      "api_elapsed_min_total": 169.26,
+      "api_elapsed_min_mean": 33.85,
+      "thinking_min_total": 164.39,
+      "non_thinking_min_total": 4.87,
+      "first_turn_input_tokens_median": 18108,
+      "first_turn_in_keys": [
+        "max_tokens",
+        "messages",
+        "metadata",
+        "model",
+        "output_config",
+        "stream",
+        "system",
+        "thinking",
+        "tools"
+      ],
+      "non_thinking_in_keys": [
+        "max_tokens",
+        "messages",
+        "metadata",
+        "model",
+        "stream",
+        "system",
+        "temperature",
+        "tools"
+      ],
+      "orig_models": {
+        "puku-ai-2.8": 831
+      }
+    }
+  },
+  "trials": [
+    {
+      "job": "claude-code__session-window-debug",
+      "task": "session-window-debug",
+      "harness": "claude-code",
+      "status": "fail",
+      "reward": 0.0,
+      "reward_txt": "0",
+      "exception_type": null,
+      "n_completed_trials": 1,
+      "n_errors": 0,
+      "verifier_files": [
+        "ctrf.json",
+        "reward.txt",
+        "test-stdout.txt"
+      ],
+      "agy_verdict": "N/A (failed/timeout)",
+      "agy_duration_s": null,
+      "gross": {
+        "requests": 28,
+        "errors": 1,
+        "status_counts": {
+          "200": 27,
+          "502": 1
+        },
+        "thinking_reqs": 28,
+        "non_thinking_reqs": 0,
+        "thinking_errors": 1,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.254401,
+        "non_thinking_cost_usd": 0.0,
+        "thinking_ms": 2021308.2999999996,
+        "non_thinking_ms": 0.0,
+        "thinking_out_tokens": 345833,
+        "non_thinking_out_tokens": 0,
+        "cost_usd": 0.254401,
+        "input_tokens": 283184,
+        "cache_read_tokens": 1474378,
+        "cache_write_tokens": 0,
+        "output_tokens": 345833,
+        "elapsed_ms": 2021308.2999999996,
+        "first_turn_input_tokens": 12176,
+        "first_turn_in_keys": [
+          "context_management",
+          "max_tokens",
+          "messages",
+          "metadata",
+          "model",
+          "output_config",
+          "stream",
+          "system",
+          "thinking",
+          "tools"
+        ],
+        "non_thinking_in_keys": null,
+        "orig_models": {
+          "deepseek-v4p1-flash-1214": 28
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 27
+        },
+        "ts_min": "2026-12-23T11:44:01Z",
+        "ts_max": "2026-12-23T12:21:01Z",
+        "elapsed_min": 33.69,
+        "thinking_min": 33.69,
+        "non_thinking_min": 0.0,
+        "cache_hit_ratio": 0.8389
+      },
+      "clean": {
+        "requests": 16,
+        "errors": 0,
+        "status_counts": {
+          "200": 16
+        },
+        "thinking_reqs": 16,
+        "non_thinking_reqs": 0,
+        "thinking_errors": 0,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.115465,
+        "non_thinking_cost_usd": 0.0,
+        "thinking_ms": 869122.5,
+        "non_thinking_ms": 0.0,
+        "thinking_out_tokens": 153800,
+        "non_thinking_out_tokens": 0,
+        "cost_usd": 0.115465,
+        "input_tokens": 131661,
+        "cache_read_tokens": 1145276,
+        "cache_write_tokens": 0,
+        "output_tokens": 153800,
+        "elapsed_ms": 869122.5,
+        "first_turn_input_tokens": 130,
+        "first_turn_in_keys": [
+          "context_management",
+          "max_tokens",
+          "messages",
+          "metadata",
+          "model",
+          "output_config",
+          "stream",
+          "system",
+          "thinking",
+          "tools"
+        ],
+        "non_thinking_in_keys": null,
+        "orig_models": {
+          "deepseek-v4p1-flash-1214": 16
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 16
+        },
+        "ts_min": "2026-12-23T12:06:39Z",
+        "ts_max": "2026-12-23T12:21:01Z",
+        "elapsed_min": 14.49,
+        "thinking_min": 14.49,
+        "non_thinking_min": 0.0,
+        "cache_hit_ratio": 0.8969
+      }
+    },
+    {
+      "job": "opencode-v2__session-window-debug",
+      "task": "session-window-debug",
+      "harness": "opencode-v2",
+      "status": "fail",
+      "reward": 0.0,
+      "reward_txt": "0",
+      "exception_type": null,
+      "n_completed_trials": 1,
+      "n_errors": 0,
+      "verifier_files": [
+        "ctrf.json",
+        "reward.txt",
+        "test-stdout.txt"
+      ],
+      "agy_verdict": "N/A (failed/timeout)",
+      "agy_duration_s": null,
+      "gross": {
+        "requests": 16,
+        "errors": 3,
+        "status_counts": {
+          "400": 2,
+          "502": 1,
+          "200": 13
+        },
+        "thinking_reqs": 16,
+        "non_thinking_reqs": 0,
+        "thinking_errors": 3,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.043788,
+        "non_thinking_cost_usd": 0.0,
+        "thinking_ms": 242300.10000000003,
+        "non_thinking_ms": 0.0,
+        "thinking_out_tokens": 53872,
+        "non_thinking_out_tokens": 0,
+        "cost_usd": 0.043788,
+        "input_tokens": 67749,
+        "cache_read_tokens": 434070,
+        "cache_write_tokens": 0,
+        "output_tokens": 53872,
+        "elapsed_ms": 242300.10000000003,
+        "first_turn_input_tokens": 627,
+        "first_turn_in_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "stream",
+          "system",
+          "thinking"
+        ],
+        "non_thinking_in_keys": null,
+        "orig_models": {
+          "claude-haiku-5-5": 2,
+          "deepseek-v4p1-flash-1214": 14
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 13
+        },
+        "ts_min": "2026-12-23T12:03:01Z",
+        "ts_max": "2026-12-23T12:09:48Z",
+        "elapsed_min": 4.04,
+        "thinking_min": 4.04,
+        "non_thinking_min": 0.0,
+        "cache_hit_ratio": 0.865
+      },
+      "clean": {
+        "requests": 13,
+        "errors": 0,
+        "status_counts": {
+          "200": 13
+        },
+        "thinking_reqs": 13,
+        "non_thinking_reqs": 0,
+        "thinking_errors": 0,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.043788,
+        "non_thinking_cost_usd": 0.0,
+        "thinking_ms": 241952.60000000003,
+        "non_thinking_ms": 0.0,
+        "thinking_out_tokens": 53872,
+        "non_thinking_out_tokens": 0,
+        "cost_usd": 0.043788,
+        "input_tokens": 67749,
+        "cache_read_tokens": 434070,
+        "cache_write_tokens": 0,
+        "output_tokens": 53872,
+        "elapsed_ms": 241952.60000000003,
+        "first_turn_input_tokens": 627,
+        "first_turn_in_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "stream",
+          "system",
+          "thinking"
+        ],
+        "non_thinking_in_keys": null,
+        "orig_models": {
+          "claude-haiku-5-5": 1,
+          "deepseek-v4p1-flash-1214": 12
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 13
+        },
+        "ts_min": "2026-12-23T12:05:57Z",
+        "ts_max": "2026-12-23T12:09:48Z",
+        "elapsed_min": 4.03,
+        "thinking_min": 4.03,
+        "non_thinking_min": 0.0,
+        "cache_hit_ratio": 0.865
+      }
+    },
+    {
+      "job": "pi__session-window-debug",
+      "task": "session-window-debug",
+      "harness": "pi",
+      "status": "fail",
+      "reward": 0.0,
+      "reward_txt": "0",
+      "exception_type": null,
+      "n_completed_trials": 1,
+      "n_errors": 0,
+      "verifier_files": [
+        "ctrf.json",
+        "reward.txt",
+        "test-stdout.txt"
+      ],
+      "agy_verdict": "N/A (failed/timeout)",
+      "agy_duration_s": null,
+      "gross": {
+        "requests": 18,
+        "errors": 0,
+        "status_counts": {
+          "200": 18
+        },
+        "thinking_reqs": 18,
+        "non_thinking_reqs": 0,
+        "thinking_errors": 0,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.050405,
+        "non_thinking_cost_usd": 0.0,
+        "thinking_ms": 301165.7,
+        "non_thinking_ms": 0.0,
+        "thinking_out_tokens": 51059,
+        "non_thinking_out_tokens": 0,
+        "cost_usd": 0.050405,
+        "input_tokens": 120103,
+        "cache_read_tokens": 584556,
+        "cache_write_tokens": 0,
+        "output_tokens": 51059,
+        "elapsed_ms": 301165.7,
+        "first_turn_input_tokens": 1694,
+        "first_turn_in_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "stream",
+          "system",
+          "thinking",
+          "tools"
+        ],
+        "non_thinking_in_keys": null,
+        "orig_models": {
+          "deepseek-v4p1-flash-1214": 18
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 18
+        },
+        "ts_min": "2026-12-23T11:56:50Z",
+        "ts_max": "2026-12-23T12:01:50Z",
+        "elapsed_min": 5.02,
+        "thinking_min": 5.02,
+        "non_thinking_min": 0.0,
+        "cache_hit_ratio": 0.8296
+      },
+      "clean": {
+        "requests": 18,
+        "errors": 0,
+        "status_counts": {
+          "200": 18
+        },
+        "thinking_reqs": 18,
+        "non_thinking_reqs": 0,
+        "thinking_errors": 0,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.050405,
+        "non_thinking_cost_usd": 0.0,
+        "thinking_ms": 301165.7,
+        "non_thinking_ms": 0.0,
+        "thinking_out_tokens": 51059,
+        "non_thinking_out_tokens": 0,
+        "cost_usd": 0.050405,
+        "input_tokens": 120103,
+        "cache_read_tokens": 584556,
+        "cache_write_tokens": 0,
+        "output_tokens": 51059,
+        "elapsed_ms": 301165.7,
+        "first_turn_input_tokens": 1694,
+        "first_turn_in_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "stream",
+          "system",
+          "thinking",
+          "tools"
+        ],
+        "non_thinking_in_keys": null,
+        "orig_models": {
+          "deepseek-v4p1-flash-1214": 18
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 18
+        },
+        "ts_min": "2026-12-23T11:56:50Z",
+        "ts_max": "2026-12-23T12:01:50Z",
+        "elapsed_min": 5.02,
+        "thinking_min": 5.02,
+        "non_thinking_min": 0.0,
+        "cache_hit_ratio": 0.8296
+      }
+    },
+    {
+      "job": "puku-cli__session-window-debug",
+      "task": "session-window-debug",
+      "harness": "puku-cli",
+      "status": "timeout_45m_no_verifier",
+      "reward": 0.0,
+      "reward_txt": null,
+      "exception_type": "CancelledError",
+      "n_completed_trials": 1,
+      "n_errors": 1,
+      "verifier_files": [],
+      "agy_verdict": "N/A (failed/timeout)",
+      "agy_duration_s": null,
+      "gross": {
+        "requests": 87,
+        "errors": 1,
+        "status_counts": {
+          "200": 86,
+          "502": 1
+        },
+        "thinking_reqs": 45,
+        "non_thinking_reqs": 42,
+        "thinking_errors": 1,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.316939,
+        "non_thinking_cost_usd": 0.003025,
+        "thinking_ms": 2690543.6,
+        "non_thinking_ms": 31260.60000000001,
+        "thinking_out_tokens": 463390,
+        "non_thinking_out_tokens": 998,
+        "cost_usd": 0.319964,
+        "input_tokens": 245082,
+        "cache_read_tokens": 1522844,
+        "cache_write_tokens": 0,
+        "output_tokens": 464388,
+        "elapsed_ms": 2721804.1999999997,
+        "first_turn_input_tokens": 21814,
+        "first_turn_in_keys": [
+          "max_tokens",
+          "messages",
+          "metadata",
+          "model",
+          "output_config",
+          "stream",
+          "system",
+          "thinking",
+          "tools"
+        ],
+        "non_thinking_in_keys": [
+          "max_tokens",
+          "messages",
+          "metadata",
+          "model",
+          "stream",
+          "system",
+          "temperature",
+          "tools"
+        ],
+        "orig_models": {
+          "puku-ai-2.8": 87
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 86
+        },
+        "ts_min": "2026-12-23T11:58:09Z",
+        "ts_max": "2026-12-23T12:42:47Z",
+        "elapsed_min": 45.36,
+        "thinking_min": 44.84,
+        "non_thinking_min": 0.52,
+        "cache_hit_ratio": 0.8614
+      },
+      "clean": {
+        "requests": 87,
+        "errors": 1,
+        "status_counts": {
+          "200": 86,
+          "502": 1
+        },
+        "thinking_reqs": 45,
+        "non_thinking_reqs": 42,
+        "thinking_errors": 1,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.316939,
+        "non_thinking_cost_usd": 0.003025,
+        "thinking_ms": 2690543.6,
+        "non_thinking_ms": 31260.60000000001,
+        "thinking_out_tokens": 463390,
+        "non_thinking_out_tokens": 998,
+        "cost_usd": 0.319964,
+        "input_tokens": 245082,
+        "cache_read_tokens": 1522844,
+        "cache_write_tokens": 0,
+        "output_tokens": 464388,
+        "elapsed_ms": 2721804.1999999997,
+        "first_turn_input_tokens": 21814,
+        "first_turn_in_keys": [
+          "max_tokens",
+          "messages",
+          "metadata",
+          "model",
+          "output_config",
+          "stream",
+          "system",
+          "thinking",
+          "tools"
+        ],
+        "non_thinking_in_keys": [
+          "max_tokens",
+          "messages",
+          "metadata",
+          "model",
+          "stream",
+          "system",
+          "temperature",
+          "tools"
+        ],
+        "orig_models": {
+          "puku-ai-2.8": 87
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 86
+        },
+        "ts_min": "2026-12-23T11:58:09Z",
+        "ts_max": "2026-12-23T12:42:47Z",
+        "elapsed_min": 45.36,
+        "thinking_min": 44.84,
+        "non_thinking_min": 0.52,
+        "cache_hit_ratio": 0.8614
+      }
+    },
+    {
+      "job": "claude-code__cargo-flight-dispatch",
+      "task": "cargo-flight-dispatch",
+      "harness": "claude-code",
+      "status": "fail",
+      "reward": 0.0,
+      "reward_txt": "0",
+      "exception_type": null,
+      "n_completed_trials": 1,
+      "n_errors": 0,
+      "verifier_files": [
+        "ctrf.json",
+        "reward-details.json",
+        "reward.json",
+        "reward.txt",
+        "test-stdout.txt"
+      ],
+      "agy_verdict": "N/A (failed/timeout)",
+      "agy_duration_s": null,
+      "gross": {
+        "requests": 14,
+        "errors": 0,
+        "status_counts": {
+          "200": 14
+        },
+        "thinking_reqs": 14,
+        "non_thinking_reqs": 0,
+        "thinking_errors": 0,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.045417,
+        "non_thinking_cost_usd": 0.0,
+        "thinking_ms": 220723.49999999997,
+        "non_thinking_ms": 0.0,
+        "thinking_out_tokens": 53108,
+        "non_thinking_out_tokens": 0,
+        "cost_usd": 0.045417,
+        "input_tokens": 78711,
+        "cache_read_tokens": 581822,
+        "cache_write_tokens": 0,
+        "output_tokens": 53108,
+        "elapsed_ms": 220723.49999999997,
+        "first_turn_input_tokens": 12460,
+        "first_turn_in_keys": [
+          "context_management",
+          "max_tokens",
+          "messages",
+          "metadata",
+          "model",
+          "output_config",
+          "stream",
+          "system",
+          "thinking",
+          "tools"
+        ],
+        "non_thinking_in_keys": null,
+        "orig_models": {
+          "deepseek-v4p1-flash-1214": 14
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 14
+        },
+        "ts_min": "2026-12-23T12:45:24Z",
+        "ts_max": "2026-12-23T12:49:00Z",
+        "elapsed_min": 3.68,
+        "thinking_min": 3.68,
+        "non_thinking_min": 0.0,
+        "cache_hit_ratio": 0.8808
+      },
+      "clean": {
+        "requests": 14,
+        "errors": 0,
+        "status_counts": {
+          "200": 14
+        },
+        "thinking_reqs": 14,
+        "non_thinking_reqs": 0,
+        "thinking_errors": 0,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.045417,
+        "non_thinking_cost_usd": 0.0,
+        "thinking_ms": 220723.49999999997,
+        "non_thinking_ms": 0.0,
+        "thinking_out_tokens": 53108,
+        "non_thinking_out_tokens": 0,
+        "cost_usd": 0.045417,
+        "input_tokens": 78711,
+        "cache_read_tokens": 581822,
+        "cache_write_tokens": 0,
+        "output_tokens": 53108,
+        "elapsed_ms": 220723.49999999997,
+        "first_turn_input_tokens": 12460,
+        "first_turn_in_keys": [
+          "context_management",
+          "max_tokens",
+          "messages",
+          "metadata",
+          "model",
+          "output_config",
+          "stream",
+          "system",
+          "thinking",
+          "tools"
+        ],
+        "non_thinking_in_keys": null,
+        "orig_models": {
+          "deepseek-v4p1-flash-1214": 14
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 14
+        },
+        "ts_min": "2026-12-23T12:45:24Z",
+        "ts_max": "2026-12-23T12:49:00Z",
+        "elapsed_min": 3.68,
+        "thinking_min": 3.68,
+        "non_thinking_min": 0.0,
+        "cache_hit_ratio": 0.8808
+      }
+    },
+    {
+      "job": "opencode-v2__cargo-flight-dispatch",
+      "task": "cargo-flight-dispatch",
+      "harness": "opencode-v2",
+      "status": "fail",
+      "reward": 0.0,
+      "reward_txt": "0",
+      "exception_type": null,
+      "n_completed_trials": 1,
+      "n_errors": 0,
+      "verifier_files": [
+        "ctrf.json",
+        "reward-details.json",
+        "reward.json",
+        "reward.txt",
+        "test-stdout.txt"
+      ],
+      "agy_verdict": "N/A (failed/timeout)",
+      "agy_duration_s": null,
+      "gross": {
+        "requests": 13,
+        "errors": 0,
+        "status_counts": {
+          "200": 13
+        },
+        "thinking_reqs": 13,
+        "non_thinking_reqs": 0,
+        "thinking_errors": 0,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.039074,
+        "non_thinking_cost_usd": 0.0,
+        "thinking_ms": 195426.90000000005,
+        "non_thinking_ms": 0.0,
+        "thinking_out_tokens": 47398,
+        "non_thinking_out_tokens": 0,
+        "cost_usd": 0.039074,
+        "input_tokens": 63608,
+        "cache_read_tokens": 364720,
+        "cache_write_tokens": 0,
+        "output_tokens": 47398,
+        "elapsed_ms": 195426.90000000005,
+        "first_turn_input_tokens": 912,
+        "first_turn_in_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "stream",
+          "system",
+          "thinking"
+        ],
+        "non_thinking_in_keys": null,
+        "orig_models": {
+          "claude-haiku-5-5": 1,
+          "deepseek-v4p1-flash-1214": 12
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 13
+        },
+        "ts_min": "2026-12-23T12:44:57Z",
+        "ts_max": "2026-12-23T12:48:09Z",
+        "elapsed_min": 3.26,
+        "thinking_min": 3.26,
+        "non_thinking_min": 0.0,
+        "cache_hit_ratio": 0.8515
+      },
+      "clean": {
+        "requests": 13,
+        "errors": 0,
+        "status_counts": {
+          "200": 13
+        },
+        "thinking_reqs": 13,
+        "non_thinking_reqs": 0,
+        "thinking_errors": 0,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.039074,
+        "non_thinking_cost_usd": 0.0,
+        "thinking_ms": 195426.90000000005,
+        "non_thinking_ms": 0.0,
+        "thinking_out_tokens": 47398,
+        "non_thinking_out_tokens": 0,
+        "cost_usd": 0.039074,
+        "input_tokens": 63608,
+        "cache_read_tokens": 364720,
+        "cache_write_tokens": 0,
+        "output_tokens": 47398,
+        "elapsed_ms": 195426.90000000005,
+        "first_turn_input_tokens": 912,
+        "first_turn_in_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "stream",
+          "system",
+          "thinking"
+        ],
+        "non_thinking_in_keys": null,
+        "orig_models": {
+          "claude-haiku-5-5": 1,
+          "deepseek-v4p1-flash-1214": 12
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 13
+        },
+        "ts_min": "2026-12-23T12:44:57Z",
+        "ts_max": "2026-12-23T12:48:09Z",
+        "elapsed_min": 3.26,
+        "thinking_min": 3.26,
+        "non_thinking_min": 0.0,
+        "cache_hit_ratio": 0.8515
+      }
+    },
+    {
+      "job": "pi__cargo-flight-dispatch",
+      "task": "cargo-flight-dispatch",
+      "harness": "pi",
+      "status": "fail",
+      "reward": 0.0,
+      "reward_txt": "0",
+      "exception_type": null,
+      "n_completed_trials": 1,
+      "n_errors": 0,
+      "verifier_files": [
+        "ctrf.json",
+        "reward-details.json",
+        "reward.json",
+        "reward.txt",
+        "test-stdout.txt"
+      ],
+      "agy_verdict": "N/A (failed/timeout)",
+      "agy_duration_s": null,
+      "gross": {
+        "requests": 9,
+        "errors": 0,
+        "status_counts": {
+          "200": 9
+        },
+        "thinking_reqs": 9,
+        "non_thinking_reqs": 0,
+        "thinking_errors": 0,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.027221,
+        "non_thinking_cost_usd": 0.0,
+        "thinking_ms": 168826.90000000002,
+        "non_thinking_ms": 0.0,
+        "thinking_out_tokens": 29793,
+        "non_thinking_out_tokens": 0,
+        "cost_usd": 0.027221,
+        "input_tokens": 59215,
+        "cache_read_tokens": 154280,
+        "cache_write_tokens": 0,
+        "output_tokens": 29793,
+        "elapsed_ms": 168826.90000000002,
+        "first_turn_input_tokens": 1979,
+        "first_turn_in_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "stream",
+          "system",
+          "thinking",
+          "tools"
+        ],
+        "non_thinking_in_keys": null,
+        "orig_models": {
+          "deepseek-v4p1-flash-1214": 9
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 9
+        },
+        "ts_min": "2026-12-23T12:44:54Z",
+        "ts_max": "2026-12-23T12:47:37Z",
+        "elapsed_min": 2.81,
+        "thinking_min": 2.81,
+        "non_thinking_min": 0.0,
+        "cache_hit_ratio": 0.7226
+      },
+      "clean": {
+        "requests": 9,
+        "errors": 0,
+        "status_counts": {
+          "200": 9
+        },
+        "thinking_reqs": 9,
+        "non_thinking_reqs": 0,
+        "thinking_errors": 0,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.027221,
+        "non_thinking_cost_usd": 0.0,
+        "thinking_ms": 168826.90000000002,
+        "non_thinking_ms": 0.0,
+        "thinking_out_tokens": 29793,
+        "non_thinking_out_tokens": 0,
+        "cost_usd": 0.027221,
+        "input_tokens": 59215,
+        "cache_read_tokens": 154280,
+        "cache_write_tokens": 0,
+        "output_tokens": 29793,
+        "elapsed_ms": 168826.90000000002,
+        "first_turn_input_tokens": 1979,
+        "first_turn_in_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "stream",
+          "system",
+          "thinking",
+          "tools"
+        ],
+        "non_thinking_in_keys": null,
+        "orig_models": {
+          "deepseek-v4p1-flash-1214": 9
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 9
+        },
+        "ts_min": "2026-12-23T12:44:54Z",
+        "ts_max": "2026-12-23T12:47:37Z",
+        "elapsed_min": 2.81,
+        "thinking_min": 2.81,
+        "non_thinking_min": 0.0,
+        "cache_hit_ratio": 0.7226
+      }
+    },
+    {
+      "job": "puku-cli__cargo-flight-dispatch",
+      "task": "cargo-flight-dispatch",
+      "harness": "puku-cli",
+      "status": "fail",
+      "reward": 0.0,
+      "reward_txt": "0",
+      "exception_type": null,
+      "n_completed_trials": 1,
+      "n_errors": 0,
+      "verifier_files": [
+        "ctrf.json",
+        "reward-details.json",
+        "reward.json",
+        "reward.txt",
+        "test-stdout.txt"
+      ],
+      "agy_verdict": "N/A (failed/timeout)",
+      "agy_duration_s": null,
+      "gross": {
+        "requests": 81,
+        "errors": 0,
+        "status_counts": {
+          "200": 81
+        },
+        "thinking_reqs": 41,
+        "non_thinking_reqs": 40,
+        "thinking_errors": 0,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.196084,
+        "non_thinking_cost_usd": 0.002885,
+        "thinking_ms": 1578745.9,
+        "non_thinking_ms": 28437.4,
+        "thinking_out_tokens": 275363,
+        "non_thinking_out_tokens": 1039,
+        "cost_usd": 0.198969,
+        "input_tokens": 183092,
+        "cache_read_tokens": 1887894,
+        "cache_write_tokens": 0,
+        "output_tokens": 276402,
+        "elapsed_ms": 1607183.2999999996,
+        "first_turn_input_tokens": 22098,
+        "first_turn_in_keys": [
+          "max_tokens",
+          "messages",
+          "metadata",
+          "model",
+          "output_config",
+          "stream",
+          "system",
+          "thinking",
+          "tools"
+        ],
+        "non_thinking_in_keys": [
+          "max_tokens",
+          "messages",
+          "metadata",
+          "model",
+          "stream",
+          "system",
+          "temperature",
+          "tools"
+        ],
+        "orig_models": {
+          "puku-ai-2.8": 81
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 81
+        },
+        "ts_min": "2026-12-23T12:44:44Z",
+        "ts_max": "2026-12-23T13:10:58Z",
+        "elapsed_min": 26.79,
+        "thinking_min": 26.31,
+        "non_thinking_min": 0.47,
+        "cache_hit_ratio": 0.9116
+      },
+      "clean": {
+        "requests": 81,
+        "errors": 0,
+        "status_counts": {
+          "200": 81
+        },
+        "thinking_reqs": 41,
+        "non_thinking_reqs": 40,
+        "thinking_errors": 0,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.196084,
+        "non_thinking_cost_usd": 0.002885,
+        "thinking_ms": 1578745.9,
+        "non_thinking_ms": 28437.4,
+        "thinking_out_tokens": 275363,
+        "non_thinking_out_tokens": 1039,
+        "cost_usd": 0.198969,
+        "input_tokens": 183092,
+        "cache_read_tokens": 1887894,
+        "cache_write_tokens": 0,
+        "output_tokens": 276402,
+        "elapsed_ms": 1607183.2999999996,
+        "first_turn_input_tokens": 22098,
+        "first_turn_in_keys": [
+          "max_tokens",
+          "messages",
+          "metadata",
+          "model",
+          "output_config",
+          "stream",
+          "system",
+          "thinking",
+          "tools"
+        ],
+        "non_thinking_in_keys": [
+          "max_tokens",
+          "messages",
+          "metadata",
+          "model",
+          "stream",
+          "system",
+          "temperature",
+          "tools"
+        ],
+        "orig_models": {
+          "puku-ai-2.8": 81
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 81
+        },
+        "ts_min": "2026-12-23T12:44:44Z",
+        "ts_max": "2026-12-23T13:10:58Z",
+        "elapsed_min": 26.79,
+        "thinking_min": 26.31,
+        "non_thinking_min": 0.47,
+        "cache_hit_ratio": 0.9116
+      }
+    },
+    {
+      "job": "claude-code__interleaved-vigenere",
+      "task": "interleaved-vigenere",
+      "harness": "claude-code",
+      "status": "pass",
+      "reward": 1.0,
+      "reward_txt": "1",
+      "exception_type": null,
+      "n_completed_trials": 1,
+      "n_errors": 0,
+      "verifier_files": [
+        "ctrf.json",
+        "reward.txt",
+        "test-stdout.txt"
+      ],
+      "agy_verdict": "PASS",
+      "agy_duration_s": 55.228357688,
+      "gross": {
+        "requests": 167,
+        "errors": 0,
+        "status_counts": {
+          "200": 167
+        },
+        "thinking_reqs": 167,
+        "non_thinking_reqs": 0,
+        "thinking_errors": 0,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.445286,
+        "non_thinking_cost_usd": 0.0,
+        "thinking_ms": 1800840.6999999995,
+        "non_thinking_ms": 0.0,
+        "thinking_out_tokens": 415263,
+        "non_thinking_out_tokens": 0,
+        "cost_usd": 0.445286,
+        "input_tokens": 507995,
+        "cache_read_tokens": 39976230,
+        "cache_write_tokens": 0,
+        "output_tokens": 415263,
+        "elapsed_ms": 1800840.6999999995,
+        "first_turn_input_tokens": 12436,
+        "first_turn_in_keys": [
+          "context_management",
+          "max_tokens",
+          "messages",
+          "metadata",
+          "model",
+          "output_config",
+          "stream",
+          "system",
+          "thinking",
+          "tools"
+        ],
+        "non_thinking_in_keys": null,
+        "orig_models": {
+          "deepseek-v4p1-flash-1214": 167
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 167
+        },
+        "ts_min": "2026-12-23T13:14:08Z",
+        "ts_max": "2026-12-23T13:53:41Z",
+        "elapsed_min": 30.01,
+        "thinking_min": 30.01,
+        "non_thinking_min": 0.0,
+        "cache_hit_ratio": 0.9875
+      },
+      "clean": {
+        "requests": 167,
+        "errors": 0,
+        "status_counts": {
+          "200": 167
+        },
+        "thinking_reqs": 167,
+        "non_thinking_reqs": 0,
+        "thinking_errors": 0,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.445286,
+        "non_thinking_cost_usd": 0.0,
+        "thinking_ms": 1800840.6999999995,
+        "non_thinking_ms": 0.0,
+        "thinking_out_tokens": 415263,
+        "non_thinking_out_tokens": 0,
+        "cost_usd": 0.445286,
+        "input_tokens": 507995,
+        "cache_read_tokens": 39976230,
+        "cache_write_tokens": 0,
+        "output_tokens": 415263,
+        "elapsed_ms": 1800840.6999999995,
+        "first_turn_input_tokens": 12436,
+        "first_turn_in_keys": [
+          "context_management",
+          "max_tokens",
+          "messages",
+          "metadata",
+          "model",
+          "output_config",
+          "stream",
+          "system",
+          "thinking",
+          "tools"
+        ],
+        "non_thinking_in_keys": null,
+        "orig_models": {
+          "deepseek-v4p1-flash-1214": 167
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 167
+        },
+        "ts_min": "2026-12-23T13:14:08Z",
+        "ts_max": "2026-12-23T13:53:41Z",
+        "elapsed_min": 30.01,
+        "thinking_min": 30.01,
+        "non_thinking_min": 0.0,
+        "cache_hit_ratio": 0.9875
+      }
+    },
+    {
+      "job": "opencode-v2__interleaved-vigenere",
+      "task": "interleaved-vigenere",
+      "harness": "opencode-v2",
+      "status": "pass",
+      "reward": 1.0,
+      "reward_txt": "1",
+      "exception_type": null,
+      "n_completed_trials": 1,
+      "n_errors": 0,
+      "verifier_files": [
+        "ctrf.json",
+        "reward.txt",
+        "test-stdout.txt"
+      ],
+      "agy_verdict": "PASS",
+      "agy_duration_s": 46.055877108,
+      "gross": {
+        "requests": 138,
+        "errors": 0,
+        "status_counts": {
+          "200": 138
+        },
+        "thinking_reqs": 138,
+        "non_thinking_reqs": 0,
+        "thinking_errors": 0,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.35008,
+        "non_thinking_cost_usd": 0.0,
+        "thinking_ms": 2028203.5000000005,
+        "non_thinking_ms": 0.0,
+        "thinking_out_tokens": 395305,
+        "non_thinking_out_tokens": 0,
+        "cost_usd": 0.35008,
+        "input_tokens": 515646,
+        "cache_read_tokens": 11849916,
+        "cache_write_tokens": 0,
+        "output_tokens": 395305,
+        "elapsed_ms": 2028203.5000000005,
+        "first_turn_input_tokens": 587,
+        "first_turn_in_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "stream",
+          "system",
+          "thinking"
+        ],
+        "non_thinking_in_keys": null,
+        "orig_models": {
+          "claude-haiku-5-5": 1,
+          "deepseek-v4p1-flash-1214": 137
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 138
+        },
+        "ts_min": "2026-12-23T13:13:36Z",
+        "ts_max": "2026-12-23T13:47:09Z",
+        "elapsed_min": 33.8,
+        "thinking_min": 33.8,
+        "non_thinking_min": 0.0,
+        "cache_hit_ratio": 0.9583
+      },
+      "clean": {
+        "requests": 138,
+        "errors": 0,
+        "status_counts": {
+          "200": 138
+        },
+        "thinking_reqs": 138,
+        "non_thinking_reqs": 0,
+        "thinking_errors": 0,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.35008,
+        "non_thinking_cost_usd": 0.0,
+        "thinking_ms": 2028203.5000000005,
+        "non_thinking_ms": 0.0,
+        "thinking_out_tokens": 395305,
+        "non_thinking_out_tokens": 0,
+        "cost_usd": 0.35008,
+        "input_tokens": 515646,
+        "cache_read_tokens": 11849916,
+        "cache_write_tokens": 0,
+        "output_tokens": 395305,
+        "elapsed_ms": 2028203.5000000005,
+        "first_turn_input_tokens": 587,
+        "first_turn_in_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "stream",
+          "system",
+          "thinking"
+        ],
+        "non_thinking_in_keys": null,
+        "orig_models": {
+          "claude-haiku-5-5": 1,
+          "deepseek-v4p1-flash-1214": 137
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 138
+        },
+        "ts_min": "2026-12-23T13:13:36Z",
+        "ts_max": "2026-12-23T13:47:09Z",
+        "elapsed_min": 33.8,
+        "thinking_min": 33.8,
+        "non_thinking_min": 0.0,
+        "cache_hit_ratio": 0.9583
+      }
+    },
+    {
+      "job": "pi__interleaved-vigenere",
+      "task": "interleaved-vigenere",
+      "harness": "pi",
+      "status": "fail",
+      "reward": 0.0,
+      "reward_txt": "0",
+      "exception_type": null,
+      "n_completed_trials": 1,
+      "n_errors": 0,
+      "verifier_files": [
+        "ctrf.json",
+        "reward.txt",
+        "test-stdout.txt"
+      ],
+      "agy_verdict": "N/A (failed/timeout)",
+      "agy_duration_s": null,
+      "gross": {
+        "requests": 30,
+        "errors": 0,
+        "status_counts": {
+          "200": 30
+        },
+        "thinking_reqs": 30,
+        "non_thinking_reqs": 0,
+        "thinking_errors": 0,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.13707,
+        "non_thinking_cost_usd": 0.0,
+        "thinking_ms": 831339.3999999998,
+        "non_thinking_ms": 0.0,
+        "thinking_out_tokens": 174917,
+        "non_thinking_out_tokens": 0,
+        "cost_usd": 0.13707,
+        "input_tokens": 193417,
+        "cache_read_tokens": 1035756,
+        "cache_write_tokens": 0,
+        "output_tokens": 174917,
+        "elapsed_ms": 831339.3999999998,
+        "first_turn_input_tokens": 578,
+        "first_turn_in_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "stream",
+          "system",
+          "thinking",
+          "tools"
+        ],
+        "non_thinking_in_keys": null,
+        "orig_models": {
+          "deepseek-v4p1-flash-1214": 30
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 30
+        },
+        "ts_min": "2026-12-23T13:13:31Z",
+        "ts_max": "2026-12-23T13:26:33Z",
+        "elapsed_min": 13.86,
+        "thinking_min": 13.86,
+        "non_thinking_min": 0.0,
+        "cache_hit_ratio": 0.8426
+      },
+      "clean": {
+        "requests": 30,
+        "errors": 0,
+        "status_counts": {
+          "200": 30
+        },
+        "thinking_reqs": 30,
+        "non_thinking_reqs": 0,
+        "thinking_errors": 0,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.13707,
+        "non_thinking_cost_usd": 0.0,
+        "thinking_ms": 831339.3999999998,
+        "non_thinking_ms": 0.0,
+        "thinking_out_tokens": 174917,
+        "non_thinking_out_tokens": 0,
+        "cost_usd": 0.13707,
+        "input_tokens": 193417,
+        "cache_read_tokens": 1035756,
+        "cache_write_tokens": 0,
+        "output_tokens": 174917,
+        "elapsed_ms": 831339.3999999998,
+        "first_turn_input_tokens": 578,
+        "first_turn_in_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "stream",
+          "system",
+          "thinking",
+          "tools"
+        ],
+        "non_thinking_in_keys": null,
+        "orig_models": {
+          "deepseek-v4p1-flash-1214": 30
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 30
+        },
+        "ts_min": "2026-12-23T13:13:31Z",
+        "ts_max": "2026-12-23T13:26:33Z",
+        "elapsed_min": 13.86,
+        "thinking_min": 13.86,
+        "non_thinking_min": 0.0,
+        "cache_hit_ratio": 0.8426
+      }
+    },
+    {
+      "job": "puku-cli__interleaved-vigenere",
+      "task": "interleaved-vigenere",
+      "harness": "puku-cli",
+      "status": "timeout_45m_no_verifier",
+      "reward": 0.0,
+      "reward_txt": null,
+      "exception_type": "CancelledError",
+      "n_completed_trials": 1,
+      "n_errors": 1,
+      "verifier_files": [],
+      "agy_verdict": "N/A (failed/timeout)",
+      "agy_duration_s": null,
+      "gross": {
+        "requests": 293,
+        "errors": 3,
+        "status_counts": {
+          "200": 290,
+          "403": 2,
+          "502": 1
+        },
+        "thinking_reqs": 147,
+        "non_thinking_reqs": 146,
+        "thinking_errors": 1,
+        "non_thinking_errors": 2,
+        "thinking_cost_usd": 0.363559,
+        "non_thinking_cost_usd": 0.010982,
+        "thinking_ms": 2613587.1999999997,
+        "non_thinking_ms": 113214.70000000001,
+        "thinking_out_tokens": 480840,
+        "non_thinking_out_tokens": 6153,
+        "cost_usd": 0.374541,
+        "input_tokens": 361793,
+        "cache_read_tokens": 9358616,
+        "cache_write_tokens": 0,
+        "output_tokens": 486993,
+        "elapsed_ms": 2726801.899999999,
+        "first_turn_input_tokens": 18108,
+        "first_turn_in_keys": [
+          "max_tokens",
+          "messages",
+          "metadata",
+          "model",
+          "output_config",
+          "stream",
+          "system",
+          "thinking",
+          "tools"
+        ],
+        "non_thinking_in_keys": [
+          "max_tokens",
+          "messages",
+          "metadata",
+          "model",
+          "stream",
+          "system",
+          "temperature",
+          "tools"
+        ],
+        "orig_models": {
+          "puku-ai-2.8": 293
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 290
+        },
+        "ts_min": "2026-12-23T13:13:19Z",
+        "ts_max": "2026-12-23T13:57:46Z",
+        "elapsed_min": 45.45,
+        "thinking_min": 43.56,
+        "non_thinking_min": 1.89,
+        "cache_hit_ratio": 0.9628
+      },
+      "clean": {
+        "requests": 293,
+        "errors": 3,
+        "status_counts": {
+          "200": 290,
+          "403": 2,
+          "502": 1
+        },
+        "thinking_reqs": 147,
+        "non_thinking_reqs": 146,
+        "thinking_errors": 1,
+        "non_thinking_errors": 2,
+        "thinking_cost_usd": 0.363559,
+        "non_thinking_cost_usd": 0.010982,
+        "thinking_ms": 2613587.1999999997,
+        "non_thinking_ms": 113214.70000000001,
+        "thinking_out_tokens": 480840,
+        "non_thinking_out_tokens": 6153,
+        "cost_usd": 0.374541,
+        "input_tokens": 361793,
+        "cache_read_tokens": 9358616,
+        "cache_write_tokens": 0,
+        "output_tokens": 486993,
+        "elapsed_ms": 2726801.899999999,
+        "first_turn_input_tokens": 18108,
+        "first_turn_in_keys": [
+          "max_tokens",
+          "messages",
+          "metadata",
+          "model",
+          "output_config",
+          "stream",
+          "system",
+          "thinking",
+          "tools"
+        ],
+        "non_thinking_in_keys": [
+          "max_tokens",
+          "messages",
+          "metadata",
+          "model",
+          "stream",
+          "system",
+          "temperature",
+          "tools"
+        ],
+        "orig_models": {
+          "puku-ai-2.8": 293
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 290
+        },
+        "ts_min": "2026-12-23T13:13:19Z",
+        "ts_max": "2026-12-23T13:57:46Z",
+        "elapsed_min": 45.45,
+        "thinking_min": 43.56,
+        "non_thinking_min": 1.89,
+        "cache_hit_ratio": 0.9628
+      }
+    },
+    {
+      "job": "claude-code__embedding-drift-monitor",
+      "task": "embedding-drift-monitor",
+      "harness": "claude-code",
+      "status": "pass",
+      "reward": 1.0,
+      "reward_txt": "1",
+      "exception_type": null,
+      "n_completed_trials": 1,
+      "n_errors": 0,
+      "verifier_files": [
+        "ctrf.json",
+        "reward-details.json",
+        "reward.json",
+        "reward.txt",
+        "test-stdout.txt"
+      ],
+      "agy_verdict": "PASS",
+      "agy_duration_s": 50.266869859,
+      "gross": {
+        "requests": 30,
+        "errors": 0,
+        "status_counts": {
+          "200": 30
+        },
+        "thinking_reqs": 30,
+        "non_thinking_reqs": 0,
+        "thinking_errors": 0,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.046751,
+        "non_thinking_cost_usd": 0.0,
+        "thinking_ms": 222898.90000000008,
+        "non_thinking_ms": 0.0,
+        "thinking_out_tokens": 50582,
+        "non_thinking_out_tokens": 0,
+        "cost_usd": 0.046751,
+        "input_tokens": 82411,
+        "cache_read_tokens": 1346570,
+        "cache_write_tokens": 0,
+        "output_tokens": 50582,
+        "elapsed_ms": 222898.90000000008,
+        "first_turn_input_tokens": 12146,
+        "first_turn_in_keys": [
+          "context_management",
+          "max_tokens",
+          "messages",
+          "metadata",
+          "model",
+          "output_config",
+          "stream",
+          "system",
+          "thinking",
+          "tools"
+        ],
+        "non_thinking_in_keys": null,
+        "orig_models": {
+          "deepseek-v4p1-flash-1214": 30
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 30
+        },
+        "ts_min": "2026-12-23T14:01:15Z",
+        "ts_max": "2026-12-23T14:07:06Z",
+        "elapsed_min": 3.71,
+        "thinking_min": 3.71,
+        "non_thinking_min": 0.0,
+        "cache_hit_ratio": 0.9423
+      },
+      "clean": {
+        "requests": 30,
+        "errors": 0,
+        "status_counts": {
+          "200": 30
+        },
+        "thinking_reqs": 30,
+        "non_thinking_reqs": 0,
+        "thinking_errors": 0,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.046751,
+        "non_thinking_cost_usd": 0.0,
+        "thinking_ms": 222898.90000000008,
+        "non_thinking_ms": 0.0,
+        "thinking_out_tokens": 50582,
+        "non_thinking_out_tokens": 0,
+        "cost_usd": 0.046751,
+        "input_tokens": 82411,
+        "cache_read_tokens": 1346570,
+        "cache_write_tokens": 0,
+        "output_tokens": 50582,
+        "elapsed_ms": 222898.90000000008,
+        "first_turn_input_tokens": 12146,
+        "first_turn_in_keys": [
+          "context_management",
+          "max_tokens",
+          "messages",
+          "metadata",
+          "model",
+          "output_config",
+          "stream",
+          "system",
+          "thinking",
+          "tools"
+        ],
+        "non_thinking_in_keys": null,
+        "orig_models": {
+          "deepseek-v4p1-flash-1214": 30
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 30
+        },
+        "ts_min": "2026-12-23T14:01:15Z",
+        "ts_max": "2026-12-23T14:07:06Z",
+        "elapsed_min": 3.71,
+        "thinking_min": 3.71,
+        "non_thinking_min": 0.0,
+        "cache_hit_ratio": 0.9423
+      }
+    },
+    {
+      "job": "opencode-v2__embedding-drift-monitor",
+      "task": "embedding-drift-monitor",
+      "harness": "opencode-v2",
+      "status": "pass",
+      "reward": 1.0,
+      "reward_txt": "1",
+      "exception_type": null,
+      "n_completed_trials": 1,
+      "n_errors": 0,
+      "verifier_files": [
+        "ctrf.json",
+        "reward-details.json",
+        "reward.json",
+        "reward.txt",
+        "test-stdout.txt"
+      ],
+      "agy_verdict": "PASS",
+      "agy_duration_s": 41.239489981,
+      "gross": {
+        "requests": 24,
+        "errors": 0,
+        "status_counts": {
+          "200": 24
+        },
+        "thinking_reqs": 24,
+        "non_thinking_reqs": 0,
+        "thinking_errors": 0,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.041215,
+        "non_thinking_cost_usd": 0.0,
+        "thinking_ms": 269737.49999999994,
+        "non_thinking_ms": 0.0,
+        "thinking_out_tokens": 48235,
+        "non_thinking_out_tokens": 0,
+        "cost_usd": 0.041215,
+        "input_tokens": 65700,
+        "cache_read_tokens": 806258,
+        "cache_write_tokens": 0,
+        "output_tokens": 48235,
+        "elapsed_ms": 269737.49999999994,
+        "first_turn_input_tokens": 598,
+        "first_turn_in_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "stream",
+          "system",
+          "thinking"
+        ],
+        "non_thinking_in_keys": null,
+        "orig_models": {
+          "claude-haiku-5-5": 1,
+          "deepseek-v4p1-flash-1214": 23
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 24
+        },
+        "ts_min": "2026-12-23T14:00:28Z",
+        "ts_max": "2026-12-23T14:05:38Z",
+        "elapsed_min": 4.5,
+        "thinking_min": 4.5,
+        "non_thinking_min": 0.0,
+        "cache_hit_ratio": 0.9247
+      },
+      "clean": {
+        "requests": 24,
+        "errors": 0,
+        "status_counts": {
+          "200": 24
+        },
+        "thinking_reqs": 24,
+        "non_thinking_reqs": 0,
+        "thinking_errors": 0,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.041215,
+        "non_thinking_cost_usd": 0.0,
+        "thinking_ms": 269737.49999999994,
+        "non_thinking_ms": 0.0,
+        "thinking_out_tokens": 48235,
+        "non_thinking_out_tokens": 0,
+        "cost_usd": 0.041215,
+        "input_tokens": 65700,
+        "cache_read_tokens": 806258,
+        "cache_write_tokens": 0,
+        "output_tokens": 48235,
+        "elapsed_ms": 269737.49999999994,
+        "first_turn_input_tokens": 598,
+        "first_turn_in_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "stream",
+          "system",
+          "thinking"
+        ],
+        "non_thinking_in_keys": null,
+        "orig_models": {
+          "claude-haiku-5-5": 1,
+          "deepseek-v4p1-flash-1214": 23
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 24
+        },
+        "ts_min": "2026-12-23T14:00:28Z",
+        "ts_max": "2026-12-23T14:05:38Z",
+        "elapsed_min": 4.5,
+        "thinking_min": 4.5,
+        "non_thinking_min": 0.0,
+        "cache_hit_ratio": 0.9247
+      }
+    },
+    {
+      "job": "pi__embedding-drift-monitor",
+      "task": "embedding-drift-monitor",
+      "harness": "pi",
+      "status": "pass",
+      "reward": 1.0,
+      "reward_txt": "1",
+      "exception_type": null,
+      "n_completed_trials": 1,
+      "n_errors": 0,
+      "verifier_files": [
+        "ctrf.json",
+        "reward-details.json",
+        "reward.json",
+        "reward.txt",
+        "test-stdout.txt"
+      ],
+      "agy_verdict": "PASS",
+      "agy_duration_s": 46.750008183,
+      "gross": {
+        "requests": 18,
+        "errors": 0,
+        "status_counts": {
+          "200": 18
+        },
+        "thinking_reqs": 18,
+        "non_thinking_reqs": 0,
+        "thinking_errors": 0,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.033642,
+        "non_thinking_cost_usd": 0.0,
+        "thinking_ms": 197754.40000000002,
+        "non_thinking_ms": 0.0,
+        "thinking_out_tokens": 35231,
+        "non_thinking_out_tokens": 0,
+        "cost_usd": 0.033642,
+        "input_tokens": 75701,
+        "cache_read_tokens": 382758,
+        "cache_write_tokens": 0,
+        "output_tokens": 35231,
+        "elapsed_ms": 197754.40000000002,
+        "first_turn_input_tokens": 289,
+        "first_turn_in_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "stream",
+          "system",
+          "thinking",
+          "tools"
+        ],
+        "non_thinking_in_keys": null,
+        "orig_models": {
+          "deepseek-v4p1-flash-1214": 18
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 18
+        },
+        "ts_min": "2026-12-23T14:00:27Z",
+        "ts_max": "2026-12-23T14:04:38Z",
+        "elapsed_min": 3.3,
+        "thinking_min": 3.3,
+        "non_thinking_min": 0.0,
+        "cache_hit_ratio": 0.8349
+      },
+      "clean": {
+        "requests": 18,
+        "errors": 0,
+        "status_counts": {
+          "200": 18
+        },
+        "thinking_reqs": 18,
+        "non_thinking_reqs": 0,
+        "thinking_errors": 0,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.033642,
+        "non_thinking_cost_usd": 0.0,
+        "thinking_ms": 197754.40000000002,
+        "non_thinking_ms": 0.0,
+        "thinking_out_tokens": 35231,
+        "non_thinking_out_tokens": 0,
+        "cost_usd": 0.033642,
+        "input_tokens": 75701,
+        "cache_read_tokens": 382758,
+        "cache_write_tokens": 0,
+        "output_tokens": 35231,
+        "elapsed_ms": 197754.40000000002,
+        "first_turn_input_tokens": 289,
+        "first_turn_in_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "stream",
+          "system",
+          "thinking",
+          "tools"
+        ],
+        "non_thinking_in_keys": null,
+        "orig_models": {
+          "deepseek-v4p1-flash-1214": 18
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 18
+        },
+        "ts_min": "2026-12-23T14:00:27Z",
+        "ts_max": "2026-12-23T14:04:38Z",
+        "elapsed_min": 3.3,
+        "thinking_min": 3.3,
+        "non_thinking_min": 0.0,
+        "cache_hit_ratio": 0.8349
+      }
+    },
+    {
+      "job": "puku-cli__embedding-drift-monitor",
+      "task": "embedding-drift-monitor",
+      "harness": "puku-cli",
+      "status": "pass",
+      "reward": 1.0,
+      "reward_txt": "1",
+      "exception_type": null,
+      "n_completed_trials": 1,
+      "n_errors": 0,
+      "verifier_files": [
+        "ctrf.json",
+        "reward-details.json",
+        "reward.json",
+        "reward.txt",
+        "test-stdout.txt"
+      ],
+      "agy_verdict": "PASS",
+      "agy_duration_s": 56.677148034,
+      "gross": {
+        "requests": 29,
+        "errors": 0,
+        "status_counts": {
+          "200": 29
+        },
+        "thinking_reqs": 15,
+        "non_thinking_reqs": 14,
+        "thinking_errors": 0,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.042643,
+        "non_thinking_cost_usd": 0.001136,
+        "thinking_ms": 293246.89999999997,
+        "non_thinking_ms": 10020.3,
+        "thinking_out_tokens": 51566,
+        "non_thinking_out_tokens": 288,
+        "cost_usd": 0.043779,
+        "input_tokens": 76579,
+        "cache_read_tokens": 393318,
+        "cache_write_tokens": 0,
+        "output_tokens": 51854,
+        "elapsed_ms": 303267.20000000007,
+        "first_turn_input_tokens": 17816,
+        "first_turn_in_keys": [
+          "max_tokens",
+          "messages",
+          "metadata",
+          "model",
+          "output_config",
+          "stream",
+          "system",
+          "thinking",
+          "tools"
+        ],
+        "non_thinking_in_keys": [
+          "max_tokens",
+          "messages",
+          "metadata",
+          "model",
+          "stream",
+          "system",
+          "temperature",
+          "tools"
+        ],
+        "orig_models": {
+          "puku-ai-2.8": 29
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 29
+        },
+        "ts_min": "2026-12-23T14:00:22Z",
+        "ts_max": "2026-12-23T14:06:15Z",
+        "elapsed_min": 5.05,
+        "thinking_min": 4.89,
+        "non_thinking_min": 0.17,
+        "cache_hit_ratio": 0.837
+      },
+      "clean": {
+        "requests": 29,
+        "errors": 0,
+        "status_counts": {
+          "200": 29
+        },
+        "thinking_reqs": 15,
+        "non_thinking_reqs": 14,
+        "thinking_errors": 0,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.042643,
+        "non_thinking_cost_usd": 0.001136,
+        "thinking_ms": 293246.89999999997,
+        "non_thinking_ms": 10020.3,
+        "thinking_out_tokens": 51566,
+        "non_thinking_out_tokens": 288,
+        "cost_usd": 0.043779,
+        "input_tokens": 76579,
+        "cache_read_tokens": 393318,
+        "cache_write_tokens": 0,
+        "output_tokens": 51854,
+        "elapsed_ms": 303267.20000000007,
+        "first_turn_input_tokens": 17816,
+        "first_turn_in_keys": [
+          "max_tokens",
+          "messages",
+          "metadata",
+          "model",
+          "output_config",
+          "stream",
+          "system",
+          "thinking",
+          "tools"
+        ],
+        "non_thinking_in_keys": [
+          "max_tokens",
+          "messages",
+          "metadata",
+          "model",
+          "stream",
+          "system",
+          "temperature",
+          "tools"
+        ],
+        "orig_models": {
+          "puku-ai-2.8": 29
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 29
+        },
+        "ts_min": "2026-12-23T14:00:22Z",
+        "ts_max": "2026-12-23T14:06:15Z",
+        "elapsed_min": 5.05,
+        "thinking_min": 4.89,
+        "non_thinking_min": 0.17,
+        "cache_hit_ratio": 0.837
+      }
+    },
+    {
+      "job": "claude-code__sound-change-cascade",
+      "task": "sound-change-cascade",
+      "harness": "claude-code",
+      "status": "pass",
+      "reward": 1.0,
+      "reward_txt": "1",
+      "exception_type": null,
+      "n_completed_trials": 1,
+      "n_errors": 0,
+      "verifier_files": [
+        "ctrf.json",
+        "reward-details.json",
+        "reward.json",
+        "reward.txt",
+        "test-stdout.txt"
+      ],
+      "agy_verdict": "PASS",
+      "agy_duration_s": 44.868503923,
+      "gross": {
+        "requests": 121,
+        "errors": 0,
+        "status_counts": {
+          "200": 121
+        },
+        "thinking_reqs": 121,
+        "non_thinking_reqs": 0,
+        "thinking_errors": 0,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.324412,
+        "non_thinking_cost_usd": 0.0,
+        "thinking_ms": 1581872.8,
+        "non_thinking_ms": 0.0,
+        "thinking_out_tokens": 270185,
+        "non_thinking_out_tokens": 0,
+        "cost_usd": 0.324412,
+        "input_tokens": 638729,
+        "cache_read_tokens": 22163928,
+        "cache_write_tokens": 0,
+        "output_tokens": 270185,
+        "elapsed_ms": 1581872.8,
+        "first_turn_input_tokens": 12410,
+        "first_turn_in_keys": [
+          "context_management",
+          "max_tokens",
+          "messages",
+          "metadata",
+          "model",
+          "output_config",
+          "stream",
+          "system",
+          "thinking",
+          "tools"
+        ],
+        "non_thinking_in_keys": null,
+        "orig_models": {
+          "deepseek-v4p1-flash-1214": 121
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 121
+        },
+        "ts_min": "2026-12-23T14:09:59Z",
+        "ts_max": "2026-12-23T14:38:40Z",
+        "elapsed_min": 26.36,
+        "thinking_min": 26.36,
+        "non_thinking_min": 0.0,
+        "cache_hit_ratio": 0.972
+      },
+      "clean": {
+        "requests": 121,
+        "errors": 0,
+        "status_counts": {
+          "200": 121
+        },
+        "thinking_reqs": 121,
+        "non_thinking_reqs": 0,
+        "thinking_errors": 0,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.324412,
+        "non_thinking_cost_usd": 0.0,
+        "thinking_ms": 1581872.8,
+        "non_thinking_ms": 0.0,
+        "thinking_out_tokens": 270185,
+        "non_thinking_out_tokens": 0,
+        "cost_usd": 0.324412,
+        "input_tokens": 638729,
+        "cache_read_tokens": 22163928,
+        "cache_write_tokens": 0,
+        "output_tokens": 270185,
+        "elapsed_ms": 1581872.8,
+        "first_turn_input_tokens": 12410,
+        "first_turn_in_keys": [
+          "context_management",
+          "max_tokens",
+          "messages",
+          "metadata",
+          "model",
+          "output_config",
+          "stream",
+          "system",
+          "thinking",
+          "tools"
+        ],
+        "non_thinking_in_keys": null,
+        "orig_models": {
+          "deepseek-v4p1-flash-1214": 121
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 121
+        },
+        "ts_min": "2026-12-23T14:09:59Z",
+        "ts_max": "2026-12-23T14:38:40Z",
+        "elapsed_min": 26.36,
+        "thinking_min": 26.36,
+        "non_thinking_min": 0.0,
+        "cache_hit_ratio": 0.972
+      }
+    },
+    {
+      "job": "opencode-v2__sound-change-cascade",
+      "task": "sound-change-cascade",
+      "harness": "opencode-v2",
+      "status": "pass",
+      "reward": 1.0,
+      "reward_txt": "1",
+      "exception_type": null,
+      "n_completed_trials": 1,
+      "n_errors": 0,
+      "verifier_files": [
+        "ctrf.json",
+        "reward-details.json",
+        "reward.json",
+        "reward.txt",
+        "test-stdout.txt"
+      ],
+      "agy_verdict": "PASS",
+      "agy_duration_s": 147.497660286,
+      "gross": {
+        "requests": 82,
+        "errors": 0,
+        "status_counts": {
+          "200": 82
+        },
+        "thinking_reqs": 82,
+        "non_thinking_reqs": 0,
+        "thinking_errors": 0,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.239831,
+        "non_thinking_cost_usd": 0.0,
+        "thinking_ms": 1518143.0999999999,
+        "non_thinking_ms": 0.0,
+        "thinking_out_tokens": 267188,
+        "non_thinking_out_tokens": 0,
+        "cost_usd": 0.239831,
+        "input_tokens": 393793,
+        "cache_read_tokens": 6816518,
+        "cache_write_tokens": 0,
+        "output_tokens": 267188,
+        "elapsed_ms": 1518143.0999999999,
+        "first_turn_input_tokens": 861,
+        "first_turn_in_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "stream",
+          "system",
+          "thinking"
+        ],
+        "non_thinking_in_keys": null,
+        "orig_models": {
+          "claude-haiku-5-5": 1,
+          "deepseek-v4p1-flash-1214": 81
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 82
+        },
+        "ts_min": "2026-12-23T14:09:31Z",
+        "ts_max": "2026-12-23T14:33:54Z",
+        "elapsed_min": 25.3,
+        "thinking_min": 25.3,
+        "non_thinking_min": 0.0,
+        "cache_hit_ratio": 0.9454
+      },
+      "clean": {
+        "requests": 82,
+        "errors": 0,
+        "status_counts": {
+          "200": 82
+        },
+        "thinking_reqs": 82,
+        "non_thinking_reqs": 0,
+        "thinking_errors": 0,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.239831,
+        "non_thinking_cost_usd": 0.0,
+        "thinking_ms": 1518143.0999999999,
+        "non_thinking_ms": 0.0,
+        "thinking_out_tokens": 267188,
+        "non_thinking_out_tokens": 0,
+        "cost_usd": 0.239831,
+        "input_tokens": 393793,
+        "cache_read_tokens": 6816518,
+        "cache_write_tokens": 0,
+        "output_tokens": 267188,
+        "elapsed_ms": 1518143.0999999999,
+        "first_turn_input_tokens": 861,
+        "first_turn_in_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "stream",
+          "system",
+          "thinking"
+        ],
+        "non_thinking_in_keys": null,
+        "orig_models": {
+          "claude-haiku-5-5": 1,
+          "deepseek-v4p1-flash-1214": 81
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 82
+        },
+        "ts_min": "2026-12-23T14:09:31Z",
+        "ts_max": "2026-12-23T14:33:54Z",
+        "elapsed_min": 25.3,
+        "thinking_min": 25.3,
+        "non_thinking_min": 0.0,
+        "cache_hit_ratio": 0.9454
+      }
+    },
+    {
+      "job": "pi__sound-change-cascade",
+      "task": "sound-change-cascade",
+      "harness": "pi",
+      "status": "fail",
+      "reward": 0.0,
+      "reward_txt": "0",
+      "exception_type": null,
+      "n_completed_trials": 1,
+      "n_errors": 0,
+      "verifier_files": [
+        "ctrf.json",
+        "reward-details.json",
+        "reward.json",
+        "reward.txt",
+        "test-stdout.txt"
+      ],
+      "agy_verdict": "N/A (failed/timeout)",
+      "agy_duration_s": null,
+      "gross": {
+        "requests": 44,
+        "errors": 0,
+        "status_counts": {
+          "200": 44
+        },
+        "thinking_reqs": 44,
+        "non_thinking_reqs": 0,
+        "thinking_errors": 0,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.274234,
+        "non_thinking_cost_usd": 0.0,
+        "thinking_ms": 1357007.2999999998,
+        "non_thinking_ms": 0.0,
+        "thinking_out_tokens": 291885,
+        "non_thinking_out_tokens": 0,
+        "cost_usd": 0.274234,
+        "input_tokens": 624316,
+        "cache_read_tokens": 1818468,
+        "cache_write_tokens": 0,
+        "output_tokens": 291885,
+        "elapsed_ms": 1357007.2999999998,
+        "first_turn_input_tokens": 552,
+        "first_turn_in_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "stream",
+          "system",
+          "thinking",
+          "tools"
+        ],
+        "non_thinking_in_keys": null,
+        "orig_models": {
+          "deepseek-v4p1-flash-1214": 44
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 44
+        },
+        "ts_min": "2026-12-23T14:15:00Z",
+        "ts_max": "2026-12-23T14:37:26Z",
+        "elapsed_min": 22.62,
+        "thinking_min": 22.62,
+        "non_thinking_min": 0.0,
+        "cache_hit_ratio": 0.7444
+      },
+      "clean": {
+        "requests": 44,
+        "errors": 0,
+        "status_counts": {
+          "200": 44
+        },
+        "thinking_reqs": 44,
+        "non_thinking_reqs": 0,
+        "thinking_errors": 0,
+        "non_thinking_errors": 0,
+        "thinking_cost_usd": 0.274234,
+        "non_thinking_cost_usd": 0.0,
+        "thinking_ms": 1357007.2999999998,
+        "non_thinking_ms": 0.0,
+        "thinking_out_tokens": 291885,
+        "non_thinking_out_tokens": 0,
+        "cost_usd": 0.274234,
+        "input_tokens": 624316,
+        "cache_read_tokens": 1818468,
+        "cache_write_tokens": 0,
+        "output_tokens": 291885,
+        "elapsed_ms": 1357007.2999999998,
+        "first_turn_input_tokens": 552,
+        "first_turn_in_keys": [
+          "max_tokens",
+          "messages",
+          "model",
+          "stream",
+          "system",
+          "thinking",
+          "tools"
+        ],
+        "non_thinking_in_keys": null,
+        "orig_models": {
+          "deepseek-v4p1-flash-1214": 44
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 44
+        },
+        "ts_min": "2026-12-23T14:15:00Z",
+        "ts_max": "2026-12-23T14:37:26Z",
+        "elapsed_min": 22.62,
+        "thinking_min": 22.62,
+        "non_thinking_min": 0.0,
+        "cache_hit_ratio": 0.7444
+      }
+    },
+    {
+      "job": "puku-cli__sound-change-cascade",
+      "task": "sound-change-cascade",
+      "harness": "puku-cli",
+      "status": "timeout_45m_no_verifier",
+      "reward": 0.0,
+      "reward_txt": null,
+      "exception_type": "CancelledError",
+      "n_completed_trials": 1,
+      "n_errors": 1,
+      "verifier_files": [],
+      "agy_verdict": "N/A (failed/timeout)",
+      "agy_duration_s": null,
+      "gross": {
+        "requests": 341,
+        "errors": 31,
+        "status_counts": {
+          "200": 310,
+          "403": 30,
+          "502": 1
+        },
+        "thinking_reqs": 171,
+        "non_thinking_reqs": 170,
+        "thinking_errors": 1,
+        "non_thinking_errors": 30,
+        "thinking_cost_usd": 0.484603,
+        "non_thinking_cost_usd": 0.011031,
+        "thinking_ms": 2687489.9,
+        "non_thinking_ms": 109252.09999999999,
+        "thinking_out_tokens": 513620,
+        "non_thinking_out_tokens": 5268,
+        "cost_usd": 0.495634,
+        "input_tokens": 929010,
+        "cache_read_tokens": 14983220,
+        "cache_write_tokens": 0,
+        "output_tokens": 518888,
+        "elapsed_ms": 2796742.0000000005,
+        "first_turn_input_tokens": 16452,
+        "first_turn_in_keys": [
+          "max_tokens",
+          "messages",
+          "metadata",
+          "model",
+          "output_config",
+          "stream",
+          "system",
+          "thinking",
+          "tools"
+        ],
+        "non_thinking_in_keys": [
+          "max_tokens",
+          "messages",
+          "metadata",
+          "model",
+          "stream",
+          "system",
+          "temperature",
+          "tools"
+        ],
+        "orig_models": {
+          "puku-ai-2.8": 341
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 310
+        },
+        "ts_min": "2026-12-23T14:09:26Z",
+        "ts_max": "2026-12-23T14:54:02Z",
+        "elapsed_min": 46.61,
+        "thinking_min": 44.79,
+        "non_thinking_min": 1.82,
+        "cache_hit_ratio": 0.9416
+      },
+      "clean": {
+        "requests": 341,
+        "errors": 31,
+        "status_counts": {
+          "200": 310,
+          "403": 30,
+          "502": 1
+        },
+        "thinking_reqs": 171,
+        "non_thinking_reqs": 170,
+        "thinking_errors": 1,
+        "non_thinking_errors": 30,
+        "thinking_cost_usd": 0.484603,
+        "non_thinking_cost_usd": 0.011031,
+        "thinking_ms": 2687489.9,
+        "non_thinking_ms": 109252.09999999999,
+        "thinking_out_tokens": 513620,
+        "non_thinking_out_tokens": 5268,
+        "cost_usd": 0.495634,
+        "input_tokens": 929010,
+        "cache_read_tokens": 14983220,
+        "cache_write_tokens": 0,
+        "output_tokens": 518888,
+        "elapsed_ms": 2796742.0000000005,
+        "first_turn_input_tokens": 16452,
+        "first_turn_in_keys": [
+          "max_tokens",
+          "messages",
+          "metadata",
+          "model",
+          "output_config",
+          "stream",
+          "system",
+          "thinking",
+          "tools"
+        ],
+        "non_thinking_in_keys": [
+          "max_tokens",
+          "messages",
+          "metadata",
+          "model",
+          "stream",
+          "system",
+          "temperature",
+          "tools"
+        ],
+        "orig_models": {
+          "puku-ai-2.8": 341
+        },
+        "response_models": {
+          "accounts/fireworks/models/deepseek-v4p1-flash-1214": 310
+        },
+        "ts_min": "2026-12-23T14:09:26Z",
+        "ts_max": "2026-12-23T14:54:02Z",
+        "elapsed_min": 46.61,
+        "thinking_min": 44.79,
+        "non_thinking_min": 1.82,
+        "cache_hit_ratio": 0.9416
+      }
+    }
+  ]
+}

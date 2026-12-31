@@ -1,0 +1,48 @@
+=== PI ABLATION START (2026-12-25T05:42:26Z) model_api=openai-completions max_output_tokens=32000 pi_version=1.11.0 STOP_BEFORE_EPOCH=1798181700 tasks=25 ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  43% /
+/dev/vdb         20G   18G  2.4G  88% /data
+>>> SKIP (already complete): pi-openai32k__sound-change-cascade
+
+>>> LAUNCH: pi-openai32k__risk-scorer-replay (cpus=2 host=4 eff_agent_to=3600s outer_to=5400s 2026-12-25T05:42:26Z)
+>>> RESULT: pi-openai32k__risk-scorer-replay rc=0 reward=0.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 0.489504, 'max_total_usd': 15.0, 'remaining_usd': 14.510496, 'total_requests': 157, 'error_requests': 0, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  43% /
+/dev/vdb         20G   18G  2.4G  88% /data
+
+>>> LAUNCH: pi-openai32k__mp-checkpoint-consolidation (cpus=4 host=4 eff_agent_to=3600s outer_to=5400s 2026-12-25T05:55:57Z)
+>>> RESULT: pi-openai32k__mp-checkpoint-consolidation rc=0 reward=1.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 0.654005, 'max_total_usd': 15.0, 'remaining_usd': 14.345995, 'total_requests': 213, 'error_requests': 0, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  43% /
+/dev/vdb         20G   18G  2.3G  89% /data
+
+>>> LAUNCH: pi-openai32k__rs-archive-clone (cpus=4 host=4 eff_agent_to=3600s outer_to=6000s 2026-12-25T06:13:29Z)
+>>> RESULT: pi-openai32k__rs-archive-clone rc=0 reward=0.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 0.654901, 'max_total_usd': 15.0, 'remaining_usd': 14.345099, 'total_requests': 217, 'error_requests': 1, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  43% /
+/dev/vdb         20G   18G  2.3G  89% /data
+
+>>> LAUNCH: pi-openai32k__batched-eval-parity (cpus=2 host=4 eff_agent_to=3600s outer_to=5700s 2026-12-25T06:15:14Z)
+>>> RESULT: pi-openai32k__batched-eval-parity rc=0 reward=1.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 0.843417, 'max_total_usd': 15.0, 'remaining_usd': 14.156583, 'total_requests': 310, 'error_requests': 1, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  43% /
+/dev/vdb         20G   18G  2.2G  89% /data
+
+>>> LAUNCH: pi-openai32k__photonic-waveguide-routing (cpus=2 host=4 eff_agent_to=3600s outer_to=5400s 2026-12-25T06:35:02Z)
+>>> RESULT: pi-openai32k__photonic-waveguide-routing rc=0 reward=0.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 0.878381, 'max_total_usd': 15.0, 'remaining_usd': 14.121619, 'total_requests': 314, 'error_requests': 1, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  43% /
+/dev/vdb         20G   18G  2.2G  89% /data
+
+>>> LAUNCH: pi-openai32k__fin-saccr-rwa (cpus=2 host=4 eff_agent_to=3600s outer_to=5400s 2026-12-25T06:42:33Z)
+>>> RESULT: pi-openai32k__fin-saccr-rwa rc=0 reward=1.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 1.116629, 'max_total_usd': 15.0, 'remaining_usd': 13.883371, 'total_requests': 433, 'error_requests': 1, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  43% /
+/dev/vdb         20G   18G  2.2G  89% /data
+=== WINDOW BOUNDARY REACHED (now=1798182330 >= stop=1798181700) at 2026-12-25T07:05:30Z ===

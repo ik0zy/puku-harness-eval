@@ -1,0 +1,34 @@
+{
+    "schema_version": 1,
+    "id": "d0e77f13-1b9f-4230-a483-c47c278f142a",
+    "started_at": "2026-12-24T20:32:42.106978",
+    "updated_at": "2026-12-25T02:23:03.027845",
+    "finished_at": "2026-12-25T02:23:03.027845",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 1,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "puku-cli__deepseek-v4p1-flash-1214__adhoc": {
+                "n_trials": 0,
+                "n_errors": 1,
+                "metrics": [],
+                "pass_at_k": {},
+                "reward_stats": {},
+                "exception_stats": {
+                    "UnknownApiError": [
+                        "freecad-platform-drawing__hZfPU3U"
+                    ]
+                }
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

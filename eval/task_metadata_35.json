@@ -1,0 +1,670 @@
+{
+  "count": 35,
+  "missing": [],
+  "tasks": {
+    "heat-pump-warranty": {
+      "task": "heat-pump-warranty",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/heat-pump-warranty/task.toml",
+      "category": "Operations",
+      "tags": [
+        "warranty",
+        "heat-pumps",
+        "after-sales",
+        "asset-lineage",
+        "ocr",
+        "manufacturing",
+        "compliance",
+        "domain-reasoning"
+      ],
+      "difficulty": null,
+      "cpus": 2,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 300,
+      "instruction_chars": 574
+    },
+    "mvcc-lsm-compaction": {
+      "task": "mvcc-lsm-compaction",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/mvcc-lsm-compaction/task.toml",
+      "category": "Software",
+      "tags": [
+        "storage-engine",
+        "rocksdb",
+        "mvcc",
+        "lsm",
+        "compaction",
+        "debugging"
+      ],
+      "difficulty": null,
+      "cpus": 2,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 900.0,
+      "instruction_chars": 846
+    },
+    "bun-sourcemap-leak": {
+      "task": "bun-sourcemap-leak",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/bun-sourcemap-leak/task.toml",
+      "category": "Software",
+      "tags": [
+        "bun",
+        "source-maps",
+        "release-security"
+      ],
+      "difficulty": null,
+      "cpus": 2,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 600.0,
+      "instruction_chars": 2643
+    },
+    "cargo-flight-dispatch": {
+      "task": "cargo-flight-dispatch",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/cargo-flight-dispatch/task.toml",
+      "category": "Operations",
+      "tags": [
+        "aviation",
+        "python",
+        "flight-planning",
+        "weight-balance",
+        "fuel-planning"
+      ],
+      "difficulty": null,
+      "cpus": 2,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 600.0,
+      "instruction_chars": 2351
+    },
+    "nextjs-performance": {
+      "task": "nextjs-performance",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/nextjs-performance/task.toml",
+      "category": "Software",
+      "tags": [
+        "nextjs",
+        "performance",
+        "react",
+        "frontend"
+      ],
+      "difficulty": null,
+      "cpus": 2,
+      "memory_mb": 4096,
+      "storage_mb": 15360,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 300.0,
+      "instruction_chars": 1068
+    },
+    "production-planning": {
+      "task": "production-planning",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/production-planning/task.toml",
+      "category": "Operations",
+      "tags": [
+        "production planning",
+        "data engineering",
+        "ERP",
+        "MES",
+        "WMS"
+      ],
+      "difficulty": null,
+      "cpus": 2,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 120.0,
+      "instruction_chars": 2909
+    },
+    "session-window-debug": {
+      "task": "session-window-debug",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/session-window-debug/task.toml",
+      "category": "Software",
+      "tags": [
+        "stream-processing",
+        "session-windows",
+        "watermarks",
+        "event-time",
+        "aggregation"
+      ],
+      "difficulty": null,
+      "cpus": 2,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 300.0,
+      "instruction_chars": 1003
+    },
+    "atrx-vep-crispr": {
+      "task": "atrx-vep-crispr",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/atrx-vep-crispr/task.toml",
+      "category": "Science",
+      "tags": [
+        "genomics",
+        "ensembl-vep",
+        "hgvs",
+        "spcas9"
+      ],
+      "difficulty": null,
+      "cpus": 2,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 600.0,
+      "instruction_chars": 3963
+    },
+    "music-harmony": {
+      "task": "music-harmony",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/music-harmony/task.toml",
+      "category": "Media",
+      "tags": [
+        "satb",
+        "harmony",
+        "voice-leading"
+      ],
+      "difficulty": null,
+      "cpus": 2,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 60.0,
+      "instruction_chars": 827
+    },
+    "freight-dispatch-shift": {
+      "task": "freight-dispatch-shift",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/freight-dispatch-shift/task.toml",
+      "category": "Operations",
+      "tags": [
+        "dispatch",
+        "logistics",
+        "stateful-cli",
+        "planning",
+        "driver-hours",
+        "dangerous-goods",
+        "optimization"
+      ],
+      "difficulty": null,
+      "cpus": 2,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 300,
+      "instruction_chars": 1634
+    },
+    "roy-polymorph-cn": {
+      "task": "roy-polymorph-cn",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/roy-polymorph-cn/task.toml",
+      "category": "Science",
+      "tags": [
+        "cheminformatics",
+        "spectroscopy",
+        "data-analysis",
+        "physical-chemistry"
+      ],
+      "difficulty": null,
+      "cpus": 2,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 300.0,
+      "instruction_chars": 1611
+    },
+    "react-lead-form": {
+      "task": "react-lead-form",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/react-lead-form/task.toml",
+      "category": "Software",
+      "tags": [
+        "react",
+        "typescript",
+        "forms",
+        "validation",
+        "crm"
+      ],
+      "difficulty": null,
+      "cpus": 2,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 900.0,
+      "instruction_chars": 3470
+    },
+    "sound-change-cascade": {
+      "task": "sound-change-cascade",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/sound-change-cascade/task.toml",
+      "category": "Science",
+      "tags": [
+        "phonology",
+        "inverse-problem",
+        "rule-induction",
+        "string-rewriting",
+        "historical-linguistics"
+      ],
+      "difficulty": null,
+      "cpus": 2,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 300.0,
+      "instruction_chars": 1772
+    },
+    "wal-recovery-ordering": {
+      "task": "wal-recovery-ordering",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/wal-recovery-ordering/task.toml",
+      "category": "Software",
+      "tags": [
+        "python",
+        "wal",
+        "recovery",
+        "concurrency",
+        "storage-engine"
+      ],
+      "difficulty": null,
+      "cpus": 2,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 1800.0,
+      "instruction_chars": 3345
+    },
+    "glycan-ms2-elucidation": {
+      "task": "glycan-ms2-elucidation",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/glycan-ms2-elucidation/task.toml",
+      "category": "Science",
+      "tags": [
+        "mass-spectrometry",
+        "glycomics",
+        "tandem-ms",
+        "structural-elucidation"
+      ],
+      "difficulty": null,
+      "cpus": 2,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 300.0,
+      "instruction_chars": 2103
+    },
+    "photonic-waveguide-routing": {
+      "task": "photonic-waveguide-routing",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/photonic-waveguide-routing/task.toml",
+      "category": "Software",
+      "tags": [
+        "routing",
+        "pathfinding",
+        "geometry",
+        "optimization",
+        "spatial-reasoning"
+      ],
+      "difficulty": null,
+      "cpus": 2,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 300.0,
+      "instruction_chars": 2037
+    },
+    "mp-checkpoint-consolidation": {
+      "task": "mp-checkpoint-consolidation",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/mp-checkpoint-consolidation/task.toml",
+      "category": "ML",
+      "tags": [
+        "distributed-training",
+        "checkpoint-conversion",
+        "tensor-parallelism",
+        "pipeline-parallelism",
+        "mixture-of-experts",
+        "megatron"
+      ],
+      "difficulty": null,
+      "cpus": 4,
+      "memory_mb": 4096,
+      "storage_mb": 5120,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 300.0,
+      "instruction_chars": 1367
+    },
+    "foodstuff-beta-activity": {
+      "task": "foodstuff-beta-activity",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/foodstuff-beta-activity/task.toml",
+      "category": "Science",
+      "tags": [
+        "chemistry",
+        "radiochemistry",
+        "liquid_scintillation_counting"
+      ],
+      "difficulty": null,
+      "cpus": 2,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 120.0,
+      "instruction_chars": 1403
+    },
+    "batched-eval-parity": {
+      "task": "batched-eval-parity",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/batched-eval-parity/task.toml",
+      "category": "ML",
+      "tags": [
+        "evaluation",
+        "batching",
+        "python",
+        "debugging"
+      ],
+      "difficulty": null,
+      "cpus": 2,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 900.0,
+      "instruction_chars": 3747
+    },
+    "retro-console-soc": {
+      "task": "retro-console-soc",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/retro-console-soc/task.toml",
+      "category": "Hardware",
+      "tags": [
+        "verilog",
+        "cpu",
+        "retro-console",
+        "digital-design",
+        "system-on-chip"
+      ],
+      "difficulty": null,
+      "cpus": 2,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 1200.0,
+      "instruction_chars": 2111
+    },
+    "kv-live-surgery": {
+      "task": "kv-live-surgery",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/kv-live-surgery/task.toml",
+      "category": "Software",
+      "tags": [
+        "networking",
+        "performance",
+        "live-surgery",
+        "c",
+        "linux",
+        "ptrace"
+      ],
+      "difficulty": null,
+      "cpus": 2,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 600.0,
+      "instruction_chars": 1183
+    },
+    "interleaved-vigenere": {
+      "task": "interleaved-vigenere",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/interleaved-vigenere/task.toml",
+      "category": "Security",
+      "tags": [
+        "cryptography",
+        "cryptanalysis",
+        "vigenere",
+        "autokey-cipher",
+        "python",
+        "security",
+        "cli"
+      ],
+      "difficulty": null,
+      "cpus": 4,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 900.0,
+      "instruction_chars": 2218
+    },
+    "rs-archive-clone": {
+      "task": "rs-archive-clone",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/rs-archive-clone/task.toml",
+      "category": "Software",
+      "tags": [
+        "reimplementation",
+        "reed-solomon",
+        "list-decoding",
+        "algorithms"
+      ],
+      "difficulty": null,
+      "cpus": 4,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 1200.0,
+      "instruction_chars": 2309
+    },
+    "embedding-drift-monitor": {
+      "task": "embedding-drift-monitor",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/embedding-drift-monitor/task.toml",
+      "category": "ML",
+      "tags": [
+        "python",
+        "numpy",
+        "scipy",
+        "drift-detection",
+        "ml-monitoring",
+        "statistics"
+      ],
+      "difficulty": null,
+      "cpus": 2,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 300.0,
+      "instruction_chars": 810
+    },
+    "ontology-kg-querying": {
+      "task": "ontology-kg-querying",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/ontology-kg-querying/task.toml",
+      "category": "Software",
+      "tags": [
+        "rdf",
+        "owl",
+        "sparql",
+        "knowledge-graphs",
+        "reasoning",
+        "data-integration"
+      ],
+      "difficulty": null,
+      "cpus": 2,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 1500.0,
+      "instruction_chars": 4015
+    },
+    "freecad-platform-drawing": {
+      "task": "freecad-platform-drawing",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/freecad-platform-drawing/task.toml",
+      "category": "Hardware",
+      "tags": [
+        "cad",
+        "freecad",
+        "parametric",
+        "geometry",
+        "python",
+        "drawing",
+        "vision"
+      ],
+      "difficulty": null,
+      "cpus": 2,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 600.0,
+      "instruction_chars": 758
+    },
+    "formal-crypto": {
+      "task": "formal-crypto",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/formal-crypto/task.toml",
+      "category": "Security",
+      "tags": [
+        "cryptanalysis",
+        "formal methods"
+      ],
+      "difficulty": null,
+      "cpus": 8,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 5400.0,
+      "instruction_chars": 1536
+    },
+    "vllm-deepseek-streaming": {
+      "task": "vllm-deepseek-streaming",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/vllm-deepseek-streaming/task.toml",
+      "category": "ML",
+      "tags": [
+        "vllm",
+        "streaming",
+        "deepseek-r1",
+        "reasoning-model"
+      ],
+      "difficulty": null,
+      "cpus": 2,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 300.0,
+      "instruction_chars": 475
+    },
+    "freecad-impeller": {
+      "task": "freecad-impeller",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/freecad-impeller/task.toml",
+      "category": "Hardware",
+      "tags": [
+        "cad",
+        "freecad",
+        "parametric",
+        "geometry",
+        "python",
+        "impeller"
+      ],
+      "difficulty": null,
+      "cpus": 2,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 600.0,
+      "instruction_chars": 1341
+    },
+    "shadow-relay": {
+      "task": "shadow-relay",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/shadow-relay/task.toml",
+      "category": "Security",
+      "tags": [
+        "forensics",
+        "reverse-engineering",
+        "cryptography",
+        "network-analysis",
+        "virtual-machine",
+        "custom-protocol"
+      ],
+      "difficulty": null,
+      "cpus": 8,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 300.0,
+      "instruction_chars": 760
+    },
+    "freecad-spring-clip": {
+      "task": "freecad-spring-clip",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/freecad-spring-clip/task.toml",
+      "category": "Hardware",
+      "tags": [
+        "cad",
+        "freecad",
+        "parametric",
+        "geometry",
+        "python",
+        "spring_clip"
+      ],
+      "difficulty": null,
+      "cpus": 2,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 600.0,
+      "instruction_chars": 2672
+    },
+    "risk-scorer-replay": {
+      "task": "risk-scorer-replay",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/risk-scorer-replay/task.toml",
+      "category": "ML",
+      "tags": [
+        "model-risk",
+        "ml-platform",
+        "black-box-parity",
+        "offline-evaluation",
+        "audit-provenance"
+      ],
+      "difficulty": null,
+      "cpus": 2,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 300.0,
+      "instruction_chars": 2263
+    },
+    "gsea-proteomics": {
+      "task": "gsea-proteomics",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/gsea-proteomics/task.toml",
+      "category": "Science",
+      "tags": [
+        "proteomics",
+        "GSEA",
+        "mass-spectrometry",
+        "differential-expression",
+        "TMT"
+      ],
+      "difficulty": null,
+      "cpus": 4,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 300.0,
+      "instruction_chars": 2790
+    },
+    "fin-saccr-rwa": {
+      "task": "fin-saccr-rwa",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/fin-saccr-rwa/task.toml",
+      "category": "Operations",
+      "tags": [
+        "sa-ccr",
+        "bcbs-279",
+        "counterparty-credit-risk"
+      ],
+      "difficulty": null,
+      "cpus": 2,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 600.0,
+      "instruction_chars": 3532
+    },
+    "coq-block-bound": {
+      "task": "coq-block-bound",
+      "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/coq-block-bound/task.toml",
+      "category": "Science",
+      "tags": [
+        "coq",
+        "theorem-proving",
+        "formal-mathematics",
+        "combinatorics",
+        "imo"
+      ],
+      "difficulty": null,
+      "cpus": 2,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "agent_timeout_sec": 28800.0,
+      "verifier_timeout_sec": 1200.0,
+      "instruction_chars": 922
+    }
+  }
+}

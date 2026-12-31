@@ -1,0 +1,44 @@
+{
+    "schema_version": 1,
+    "id": "f1d741f0-ee2f-42c6-8918-e6bc3912f8f3",
+    "started_at": "2026-12-23T17:40:44.793507",
+    "updated_at": "2026-12-23T18:12:46.934537",
+    "finished_at": "2026-12-23T18:12:46.934537",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 1,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "opencode-v2__deepseek-v4p1-flash-1214__adhoc": {
+                "n_trials": 1,
+                "n_errors": 1,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "music-harmony__H9E4PCK"
+                        ]
+                    }
+                },
+                "exception_stats": {
+                    "NonZeroAgentExitCodeError": [
+                        "music-harmony__H9E4PCK"
+                    ]
+                }
+            }
+        },
+        "n_input_tokens": 14459966,
+        "n_cache_tokens": 13802300,
+        "n_output_tokens": 390363,
+        "cost_usd": 0.37427459999999996
+    }
+}

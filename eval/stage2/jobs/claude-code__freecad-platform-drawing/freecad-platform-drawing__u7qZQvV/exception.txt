@@ -1,0 +1,1656 @@
+Traceback (most recent call last):
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 624, in run
+    await self._run()
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/single_step.py", line 52, in _run
+    await self._run_verifier()
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/single_step.py", line 102, in _run_verifier
+    self.result.verifier_result = await self._run_separate_verifier(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 1095, in _run_separate_verifier
+    async with self._separate_verifier_env(
+               ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        definition,
+        ^^^^^^^^^^^
+        key=key,
+        ^^^^^^^^
+        plan=plan,
+        ^^^^^^^^^^
+    ) as target_env:
+    ^
+  File "/usr/lib/python3.13/contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 1177, in _separate_verifier_env
+    await env.start(force_build=False)
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker.py", line 1198, in start
+    await self._run_docker_compose_command(["build"])
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker.py", line 898, in _run_docker_compose_command
+    raise RuntimeError(
+    ...<5 lines>...
+    )
+RuntimeError: Docker compose command failed for environment freecad-platform-drawing. Command: docker compose --project-name freecad-platform-drawing__u7qzqvv__verifier__trial --project-directory /data/home/puku-eval/terminal-bench-4.1/tasks/freecad-platform-drawing/tests -f /data/tmp/tmp0ow8ku7e/freecad-platform-drawing__u7qZQvV__verifier__trial-docker-compose-resources.json -f /data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f /data/tmp/tmp2lrhwsqv/docker-compose-environment.json -f /data/tmp/tmp31tcf416/docker-compose-mounts.json build. Return code: 1. Stdout:  Image freecad-platform-drawing__u7qzqvv__verifier__trial-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 682B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 2.56kB done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/mambaorg/micromamba:1.5@sha256:e3797091302382ea841498bc93a7b0a50f7c1448333d5e946d2d1608d0c5f43d
+#3 DONE 0.5s
+
+#4 [internal] load metadata for ghcr.io/astral-sh/uv@sha256:95f2aa1fe59274951cfe9b0cbc7972e879ff1004bc8945d130a32eb0dbd85945
+#4 DONE 0.9s
+
+#5 [internal] load .dockerignore
+#5 transferring context: 2B done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 1.49MB done
+#6 DONE 0.0s
+
+#7 [stage-0  1/14] FROM docker.io/mambaorg/micromamba:1.5@sha256:e3797091302382ea841498bc93a7b0a50f7c1448333d5e946d2d1608d0c5f43d
+#7 resolve docker.io/mambaorg/micromamba:1.5@sha256:e3797091302382ea841498bc93a7b0a50f7c1448333d5e946d2d1608d0c5f43d 0.0s done
+#7 CACHED
+
+#8 [stage-0  2/14] COPY conda-*.lock /tmp/
+#8 DONE 0.0s
+
+#9 FROM ghcr.io/astral-sh/uv@sha256:95f2aa1fe59274951cfe9b0cbc7972e879ff1004bc8945d130a32eb0dbd85945
+#9 resolve ghcr.io/astral-sh/uv@sha256:95f2aa1fe59274951cfe9b0cbc7972e879ff1004bc8945d130a32eb0dbd85945 0.0s done
+#9 sha256:d83b8e177a755c778076527af25ded906680235fb03e2b6fcebf10a0571a2fee 0B / 22.90MB 0.2s
+#9 sha256:4ca6048656a65ae329c392f8655df388fad02ffd22871df88153b5f52fa86089 0B / 98B 0.2s
+#9 sha256:4ca6048656a65ae329c392f8655df388fad02ffd22871df88153b5f52fa86089 98B / 98B 0.3s done
+#9 sha256:d83b8e177a755c778076527af25ded906680235fb03e2b6fcebf10a0571a2fee 19.92MB / 22.90MB 0.5s
+#9 sha256:d83b8e177a755c778076527af25ded906680235fb03e2b6fcebf10a0571a2fee 22.90MB / 22.90MB 0.6s done
+#9 extracting sha256:d83b8e177a755c778076527af25ded906680235fb03e2b6fcebf10a0571a2fee
+#9 extracting sha256:d83b8e177a755c778076527af25ded906680235fb03e2b6fcebf10a0571a2fee 0.3s done
+#9 extracting sha256:4ca6048656a65ae329c392f8655df388fad02ffd22871df88153b5f52fa86089
+#9 extracting sha256:4ca6048656a65ae329c392f8655df388fad02ffd22871df88153b5f52fa86089 done
+#9 DONE 0.9s
+
+#10 [stage-0  3/14] RUN case "$(uname -m)" in       x86_64) lock=/tmp/conda-linux-64.lock ;;       aarch64) lock=/tmp/conda-linux-aarch64.lock ;;       *) exit 1 ;;     esac  && micromamba install -y -n base -f "$lock"  && micromamba clean --all --yes  && rm /tmp/conda-*.lock
+#10 1.225 Transaction
+#10 1.225 
+#10 1.225   Prefix: /opt/conda
+#10 1.225 
+#10 1.225   Updating specs:
+#10 1.225 
+#10 1.225    - conda-forge/noarch::python_abi==3.11=9_cp311[md5=18e91a03be08122180f208723e42a52e]
+#10 1.225    - conda-forge/noarch::tzdata==2026c=h151e31d_0[md5=fcb489df604d100968b737f2cb6076c6]
+#10 1.225    - conda-forge/noarch::ca-certificates==2026.7.22=hbd8a1cb_0[md5=0f51e2391ade309db462a55611263e9c]
+#10 1.225    - conda-forge/noarch::font-ttf-dejavu-sans-mono==2.37=hab24e00_0[md5=0c96522c6bdaed4b1566d11387caaf45]
+#10 1.225    - conda-forge/noarch::font-ttf-inconsolata==3.000=h77eed37_0[md5=34893075a5c9e55cdafac56607368fc6]
+#10 1.225    - conda-forge/noarch::font-ttf-source-code-pro==2.038=h77eed37_0[md5=4d59c254e01d9cde7957100457e2d5fb]
+#10 1.225    - conda-forge/noarch::font-ttf-ubuntu==0.83=h77eed37_3[md5=49023d73832ef61042f6a237cb2687e7]
+#10 1.225    - conda-forge/noarch::fonts-conda-forge==1=hc364b38_1[md5=a7970cd949a077b7cb9696379d338681]
+#10 1.225    - conda-forge/noarch::fonts-conda-ecosystem==1=0[md5=fee5683a3f04bd15cbd8318b096a27ab]
+#10 1.225    - conda-forge/linux-64::libzlib==1.3.2=h25fd6f3_3[md5=0de0122d9570a8ab637c6b73db268389]
+#10 1.225    - conda-forge/linux-64::libgomp==16.2.0=he0feb66_6[md5=266eca65f6becf3a46fa238ed82eada5]
+#10 1.225    - conda-forge/linux-64::xorg-util-macros==1.20.2=ha770c72_2[md5=ba0568f1707be84a5d0be61a50d0590c]
+#10 1.225    - conda-forge/linux-64::nlohmann_json==3.12.0=h54a6638_2[md5=fe93be7dd9209e6ae673962e3031ff51]
+#10 1.225    - conda-forge/linux-64::utfcpp==4.09=ha770c72_0[md5=99884244028fe76046e3914f90d4ad05]
+#10 1.225    - conda-forge/linux-64::eigen-abi==3.4.0.100=h3bcb7cf_2[md5=aca8e2d59adae20b4715ab372b8d9b9f]
+#10 1.225    - conda-forge/linux-64::libglvnd==1.7.0=ha4b6fd6_5[md5=cfcf11edcfd4acf0094771a9c3b8587f]
+#10 1.225    - conda-forge/linux-64::zstd==1.5.7=hb78ec9c_7[md5=aa459086047c0e5e27023ab19f8cb86a]
+#10 1.225    - conda-forge/linux-64::zlib==1.3.2=h25fd6f3_3[md5=6acb86426229f96f93e5468d1df3a5e8]
+#10 1.225    - conda-forge/linux-64::_openmp_mutex==4.5=20_gnu[md5=a9f577daf3de00bca7c3c76c0ecbd1de]
+#10 1.225    - conda-forge/linux-64::libopengl==1.7.0=ha4b6fd6_5[md5=d207a2e9bae9da476bc0a603215d5167]
+#10 1.225    - conda-forge/linux-64::ld_impl_linux-64==2.46.1=default_hbd61a6d_102[md5=449500f2c089da11c40f5c21312e3e07]
+#10 1.225    - conda-forge/linux-64::libgcc==16.2.0=ha9f2e26_6[md5=93be17b7bcbaeb2d6c1a0ab8f845be29]
+#10 1.225    - conda-forge/linux-64::yaml==0.2.5=hebe6cf0_3[md5=e741576fb8f89821ac7c1c537322a33d]
+#10 1.225    - conda-forge/linux-64::xorg-libxdmcp==1.1.5=h7cc23a3_2[md5=eabfc45786244de252090cf8d55128a8]
+#10 1.225    - conda-forge/linux-64::xorg-libxau==1.0.12=h7cc23a3_2[md5=da33efee1a93603d92e06d4a2b68def6]
+#10 1.225    - conda-forge/linux-64::xorg-libice==1.1.2=h280c20c_0[md5=85c9442aec283b4e464fa9ecc484a2f3]
+#10 1.225    - conda-forge/linux-64::libpciaccess==0.19=hb03c661_1[md5=35fa2b34bbced424e6976d30f5fde576]
+#10 1.225    - conda-forge/linux-64::c-ares==1.34.8=hebe6cf0_2[md5=3ad2b403be8fc5612b9159e2ce621f69]
+#10 1.225    - conda-forge/linux-64::libev==4.33=h280c20c_3[md5=7bc31538d6e3fb349e897353969237ec]
+#10 1.225    - conda-forge/linux-64::xorg-compositeproto==0.4.2=hb9d3cd8_1002[md5=317d35860cab6c16d91a81f67303023d]
+#10 1.225    - conda-forge/linux-64::xorg-recordproto==1.14.2=hb9d3cd8_1003[md5=1d600d113f3e22a7eddd7e7d574be3fa]
+#10 1.225    - conda-forge/linux-64::xorg-inputproto==2.3.2=hb9d3cd8_1003[md5=32623b33f2047dbc9ae2f2e8fd3880e9]
+#10 1.225    - conda-forge/linux-64::x264==1!164.3095=h7cc23a3_3[md5=45246ea280bd334e4413ec0125ce6797]
+#10 1.225    - conda-forge/linux-64::keyutils==1.6.3=h7cc23a3_1[md5=ba55d1b89fd7775e67de8291029b4059]
+#10 1.225    - conda-forge/linux-64::fribidi==1.0.17=h7cc23a3_0[md5=f9d5302bca196ee87e62f393f2626562]
+#10 1.225    - conda-forge/linux-64::libcap==2.78=h084b8d7_1[md5=5db514adf5f843126ff846d1510f22a4]
+#10 1.225    - conda-forge/linux-64::libdeflate==1.25=hd45a770_1[md5=40f9b31aa9cf007789867df0decd0492]
+#10 1.225    - conda-forge/linux-64::giflib==6.1.3=hebe6cf0_2[md5=07bdd65afe03df3fb5dbcaa8257c64a3]
+#10 1.225    - conda-forge/linux-64::pthread-stubs==0.4=h7cc23a3_1004[md5=bb66b610707b811e3c65181a6431e7a8]
+#10 1.225    - conda-forge/linux-64::xorg-xf86vidmodeproto==2.3.1=hb9d3cd8_1005[md5=1c08f67e3406550eef135e17263f8154]
+#10 1.225    - conda-forge/linux-64::libwebp-base==1.6.0=hd42ef1d_1[md5=9332b53d0ea93c5d39e33be03a0c611a]
+#10 1.225    - conda-forge/linux-64::alsa-lib==1.2.16.1=h7cc23a3_1[md5=7094e0d8d14de0eff6d83f0d2f1f661e]
+#10 1.225    - conda-forge/linux-64::libopus==1.6.1=hebe6cf0_1[md5=8a1d977c3d77666406a40c0ab648ff52]
+#10 1.225    - conda-forge/linux-64::libiconv==1.18=h0cb94f2_3[md5=f92233bf33e24a25668bb2119e2c51f9]
+#10 1.225    - conda-forge/linux-64::tk==8.6.13=noxft_hd72426e_102[md5=a0116df4f4ed05c303811a837d5b39d8]
+#10 1.225    - conda-forge/linux-64::libjpeg-turbo==3.2.0=hb03c661_1[md5=898d1c9793eaa52efc4727bd84d2e39a]
+#10 1.225    - conda-forge/linux-64::libsqlite==3.53.4=h0737f62_1[md5=17b328272d5caa0994678529be5b86ab]
+#10 1.225    - conda-forge/linux-64::libogg==1.3.5=hd0c01bc_1[md5=68e52064ed3897463c0e958ab5c8f91b]
+#10 1.225    - conda-forge/linux-64::xorg-kbproto==1.0.7=hb9d3cd8_1003[md5=e87bfacb110d85e1eb6099c9ed8e7236]
+#10 1.225    - conda-forge/linux-64::libtasn1==4.21.0=hb03c661_1[md5=e9268f0d59cc7559d0e910b402cd437a]
+#10 1.225    - conda-forge/linux-64::libffi==3.4.6=h2dba641_1[md5=ede4673863426c0883c0063d853bbd85]
+#10 1.225    - conda-forge/linux-64::xorg-xproto==7.0.31=hb9d3cd8_1008[md5=a63f5b66876bb1ec734ab4bdc4d11e86]
+#10 1.225    - conda-forge/linux-64::xorg-damageproto==1.2.1=hb9d3cd8_1003[md5=5135d24c55235da88c2fe48a8662927a]
+#10 1.225    - conda-forge/linux-64::xorg-xextproto==7.3.0=hb9d3cd8_1004[md5=bc4cd53a083b6720d61a1519a1900878]
+#10 1.225    - conda-forge/linux-64::xorg-renderproto==0.11.1=hb9d3cd8_1003[md5=bf90782559bce8447609933a7d45995a]
+#10 1.225    - conda-forge/linux-64::xorg-randrproto==1.5.0=hb9d3cd8_1002[md5=b9485267c7eb6b8601b378e06a9e44d3]
+#10 1.225    - conda-forge/linux-64::libpng==1.6.58=h922cc85_1[md5=fcf71c8d979148873f6f8ad4cfc73d86]
+#10 1.225    - conda-forge/linux-64::openssl==3.6.4=h781a0a9_0[md5=16e3034a330cc625f2c685edec60cf4e]
+#10 1.225    - conda-forge/linux-64::ncurses==6.6=hdb14827_1[md5=ee6c0cd80a60961a1f48aa3e0b91f986]
+#10 1.225    - conda-forge/linux-64::libxcrypt==4.4.38=h280c20c_0[md5=f7a7ff5a6ab331e037abd34f379a631d]
+#10 1.225    - conda-forge/linux-64::libuuid==2.42.4=hcfc3c73_0[md5=54a948337e66706380ff24d6b5fde63f]
+#10 1.225    - conda-forge/linux-64::libnsl==2.0.1=hb9d3cd8_1[md5=d864d34357c3b65a4b731f78c0801dc4]
+#10 1.225    - conda-forge/linux-64::liblzma==5.8.3=hb03c661_1[md5=1390b7c5ac0b1d8e447bc5efa6d3c8c2]
+#10 1.225    - conda-forge/linux-64::bzip2==1.0.8=hda65f42_10[md5=e675fabcf81499adc7edf58124fb1e01]
+#10 1.225    - conda-forge/linux-64::libstdcxx==16.2.0=h934c35e_6[md5=93375d892bd8e996e584c929c1223445]
+#10 1.225    - conda-forge/linux-64::libgcc-ng==16.2.0=h69a702a_6[md5=d3ea2d14e5740281891f104e1e269854]
+#10 1.225    - conda-forge/linux-64::libgfortran5==16.2.0=h6b99dfc_6[md5=dff8d8bfa662c90d55dd0db5233c4e5b]
+#10 1.225    - conda-forge/linux-64::libdrm==2.4.129=h7cc23a3_0[md5=64cc91512b6278c315349dc13c53f680]
+#10 1.225    - conda-forge/linux-64::libsystemd0==262=h26e0ef7_0[md5=23d0d39067b6cabf9ed9139064df500e]
+#10 1.225    - conda-forge/linux-64::libgettextpo==0.25.1=h0e23cf9_2[md5=de2346aa9d78288e6924b01a2db091c1]
+#10 1.225    - conda-forge/linux-64::gettext-tools==0.25.1=h0e23cf9_2[md5=34cbda88de5f6fb5b1b967510b9c1df3]
+#10 1.225    - conda-forge/linux-64::xorg-fixesproto==5.0=hb9d3cd8_1003[md5=19fe37721037acc0a1ed76b8cf937359]
+#10 1.225    - conda-forge/linux-64::libfreetype6==2.14.3=h5e6c136_2[md5=b72a266a9317036fd0464cb98b027cd0]
+#10 1.225    - conda-forge/linux-64::libssh2==1.11.1=h6154650_1[md5=5c526561e1d2a2e071941174eae84557]
+#10 1.225    - conda-forge/linux-64::libevent==2.1.12=h5348a74_2[md5=2e699c6e151045b2cfea34b53ed69439]
+#10 1.225    - conda-forge/linux-64::libedit==3.1.20250104=pl5321h373387f_1[md5=50708d3b951d0f8e2d7f2df5b5edc040]
+#10 1.225    - conda-forge/linux-64::readline==8.3=hd6e31c0_1[md5=69c01c781e7c8190bbdaf79e3848c5ca]
+#10 1.225    - conda-forge/linux-64::xorg-libsm==1.2.6=h0d788c3_1[md5=aa7459ed9ad086ba11dda843d764b33d]
+#10 1.225    - conda-forge/linux-64::xz-tools==5.8.3=hb03c661_1[md5=10d693a2db6e8339e4eebcb3a3dae88d]
+#10 1.225    - conda-forge/linux-64::xz-gpl-tools==5.8.3=ha02ee65_1[md5=137db930adb0b3c5407485e0e1a50cfa]
+#10 1.225    - conda-forge/linux-64::liblzma-devel==5.8.3=hb03c661_1[md5=6d83d6a332c19424e9e66b69b180ec11]
+#10 1.225    - conda-forge/linux-64::libzip==1.11.4=h6008cf6_0[md5=05adf41813469e50f2103db6eba38edb]
+#10 1.225    - conda-forge/linux-64::pcre2==10.46=h1321c63_0[md5=7fa07cb0fb1b625a089ccc01218ee5b1]
+#10 1.225    - conda-forge/linux-64::graphite2==1.3.15=h54a6638_1[md5=f9fe2984587fa8235a6af6004760cd18]
+#10 1.225    - conda-forge/linux-64::mpg123==1.32.9=h8142553_0[md5=0dae03fd088c1ca13a8f6c9e5508e36c]
+#10 1.225    - conda-forge/linux-64::opencl-headers==2025.06.13=hecca717_0[md5=c930c8052d780caa41216af7de472226]
+#10 1.225    - conda-forge/linux-64::gmp==6.3.0=hfd2156b_3[md5=576e32739f323438bf69ab006c21be7b]
+#10 1.225    - conda-forge/linux-64::x265==3.5=h73f68a7_4[md5=5b049cd7e2149701a5e4e7dc90f00075]
+#10 1.225    - conda-forge/linux-64::libglu==9.0.3=h5888daf_1[md5=8422fcc9e5e172c91e99aef703b3ce65]
+#10 1.225    - conda-forge/linux-64::libasprintf==0.25.1=h0e23cf9_2[md5=708966b4a89392fe7b7d348f41501ffc]
+#10 1.225    - conda-forge/linux-64::libnghttp2==1.68.1=h74cf4be_1[md5=75d211f04ac87506f1f43420712a69fe]
+#10 1.225    - conda-forge/linux-64::libaec==1.1.5=h088129d_0[md5=86f7414544ae606282352fa1e116b41f]
+#10 1.225    - conda-forge/linux-64::snappy==1.2.2=h34e00bb_2[md5=2b7e31ffbd476eecf33b3b833692339c]
+#10 1.225    - conda-forge/linux-64::libflac==1.5.0=he200343_1[md5=47595b9d53054907a00d95e4d47af1d6]
+#10 1.225    - conda-forge/linux-64::libvorbis==1.3.7=h54a6638_2[md5=b4ecbefe517ed0157c37f8182768271c]
+#10 1.225    - conda-forge/linux-64::rapidjson==1.1.0.post20250205=h54a6638_0[md5=faad3215cbf35faa42a37a77d44374c9]
+#10 1.225    - conda-forge/linux-64::imath==3.2.2=hde8ca8f_0[md5=c427448c6f3972c76e8a4474e0fe367b]
+#10 1.225    - conda-forge/linux-64::nspr==4.40=h29cc59b_0[md5=4ebda462e16da6e6164cb82b9d58fcea]
+#10 1.225    - conda-forge/linux-64::lerc==4.2.0=hdb68285_0[md5=fb9d356b1a57d6d54768be7ebd5fce09]
+#10 1.225    - conda-forge/linux-64::double-conversion==3.3.1=h5888daf_0[md5=bfd56492d8346d669010eccafe0ba058]
+#10 1.225    - conda-forge/linux-64::eigen==3.4.0=h54a6638_2[md5=00f77958419a22c6a41568c6decd4719]
+#10 1.225    - conda-forge/linux-64::pixman==0.46.4=h54a6638_3[md5=0ee5bb30034b081a1386c1e2c98ab0a7]
+#10 1.225    - conda-forge/linux-64::libstdcxx-ng==16.2.0=hdf11a46_6[md5=32765fce0a013a6614dc1ac624ec81e6]
+#10 1.225    - conda-forge/linux-64::libunistring==0.9.10=h7f98852_0[md5=7245a044b4a1980ed83196176b78b73a]
+#10 1.225    - conda-forge/linux-64::jxrlib==1.1=hd590300_3[md5=5aeabe88534ea4169d4c49998f293d6c]
+#10 1.225    - conda-forge/linux-64::lame==3.100=h166bdaf_1003[md5=a8832b479f93521a9e7b5b743803be51]
+#10 1.225    - conda-forge/linux-64::nettle==3.9.1=h7ab15ed_0[md5=2bf1915cc107738811368afcb0993a59]
+#10 1.225    - conda-forge/linux-64::dav1d==1.2.1=hd590300_0[md5=418c6ca5929a611cbd69204907a83995]
+#10 1.225    - conda-forge/linux-64::gl2ps==1.4.2=hae5d5c5_1[md5=00e642ec191a19bf806a3915800e9524]
+#10 1.226    - conda-forge/linux-64::libxcb==1.15=h0b41bf4_0[md5=33277193f5b92bad9fdd230eb700929c]
+#10 1.226    - conda-forge/linux-64::p11-kit==0.24.1=hc5aa10d_0[md5=56ee94e34b71742bbdfa832c974e47a8]
+#10 1.226    - conda-forge/linux-64::libexpat==2.5.0=hcb278e6_1[md5=6305a3dd2752c76335295da4e581f2fd]
+#10 1.226    - conda-forge/linux-64::libgfortran==16.2.0=h69a702a_6[md5=1c8764918545f14e13e813e792ffdbe3]
+#10 1.226    - conda-forge/linux-64::libgettextpo-devel==0.25.1=h0e23cf9_2[md5=e98641c8a9e77ee9825c3064d96df89d]
+#10 1.226    - conda-forge/linux-64::libfreetype==2.14.3=ha770c72_2[md5=f8054e759d0ddddaf34a5c8fedc900a1]
+#10 1.226    - conda-forge/linux-64::sqlite==3.53.4=h6e79ffa_1[md5=237875bda674b2da7ca68765ffb22645]
+#10 1.226    - conda-forge/linux-64::xz==5.8.3=ha02ee65_1[md5=36a079606b3aaf9d726211825f182452]
+#10 1.226    - conda-forge/linux-64::libglib==2.86.0=h1fed272_0[md5=b8e4c93f4ab70c3b6f6499299627dbdc]
+#10 1.226    - conda-forge/linux-64::ocl-icd==2.3.4=hb03c661_1[md5=c2871ba95727fd1382c05db66048b64c]
+#10 1.226    - conda-forge/linux-64::libasprintf-devel==0.25.1=h0e23cf9_2[md5=c0dd9a89527063ff9b238987c428eb2d]
+#10 1.226    - conda-forge/linux-64::libtheora==1.1.1=h4ab18f5_1006[md5=553281a034e9cf8693c9df49f6c78ea1]
+#10 1.226    - conda-forge/linux-64::nss==3.118=h445c969_0[md5=567fbeed956c200c1db5782a424e58ee]
+#10 1.226    - conda-forge/linux-64::libtiff==4.7.2=hcc2c06a_1[md5=0907d876f460ebc941ae590338b6102f]
+#10 1.226    - conda-forge/linux-64::libabseil==20240116.2=cxx17_he02047a_1[md5=c48fc56ec03229f294176923c3265c05]
+#10 1.226    - conda-forge/linux-64::qhull==2020.2=h434a139_5[md5=353823361b1d27eb3960efb076dfcaf6]
+#10 1.226    - conda-forge/linux-64::mysql-common==8.0.33=hf1915f5_6[md5=80bf3b277c120dd294b51d404b931a75]
+#10 1.226    - conda-forge/linux-64::hdf4==4.2.15=h2a13503_7[md5=bd77f8da987968ec3927990495dc22e4]
+#10 1.226    - conda-forge/linux-64::lz4-c==1.9.4=hcb278e6_0[md5=318b08df404f9c9be5712aaa5a6f0bb0]
+#10 1.226    - conda-forge/linux-64::jsoncpp==1.9.5=h4bd325d_1[md5=ae7f50dd1e78c7e78b5d2cf7062e559d]
+#10 1.226    - conda-forge/linux-64::svt-av1==2.1.0=hac33072_0[md5=2a08edb7cd75e56623f2712292a97325]
+#10 1.226    - conda-forge/linux-64::openh264==2.4.1=h59595ed_0[md5=3dfcf61b8e78af08110f5229f79580af]
+#10 1.226    - conda-forge/linux-64::libvpx==1.14.1=hac33072_0[md5=cde393f461e0c169d9ffb2fc70f81c33]
+#10 1.226    - conda-forge/linux-64::aom==3.9.1=hac33072_0[md5=346722a0be40f6edc53f12640d301338]
+#10 1.226    - conda-forge/linux-64::krb5==1.21.3=h659f571_0[md5=3f43953b7d3fb3aaa1d0d0723d91e368]
+#10 1.226    - conda-forge/linux-64::pugixml==1.14=h59595ed_0[md5=2c97dd90633508b422c11bd3018206ab]
+#10 1.226    - conda-forge/linux-64::icu==73.2=h59595ed_0[md5=cc47e1facc155f91abd89b11e48e72ff]
+#10 1.226    - conda-forge/linux-64::libidn2==2.3.8=hfac485b_1[md5=842a81de672ddcf476337c8bde3cad33]
+#10 1.226    - conda-forge/linux-64::libsndfile==1.2.2=hc7d488a_2[md5=067590f061c9f6ea7e61e3b2112ed6b3]
+#10 1.226    - conda-forge/linux-64::xcb-util-wm==0.4.1=h8ee46fc_1[md5=90108a432fb5c6150ccfee3f03388656]
+#10 1.226    - conda-forge/linux-64::xcb-util-keysyms==0.4.0=h8ee46fc_1[md5=632413adcd8bc16b515cab87a2932913]
+#10 1.226    - conda-forge/linux-64::xcb-util==0.4.0=hd590300_1[md5=9bfac7ccd94d54fd21a0501296d60424]
+#10 1.226    - conda-forge/linux-64::xorg-libx11==1.8.9=h8ee46fc_0[md5=077b6e8ad6a3ddb741fce2496dd01bec]
+#10 1.226    - conda-forge/linux-64::xcb-util-renderutil==0.3.9=hd590300_1[md5=e995b155d938b6779da6ace6c6b13816]
+#10 1.226    - conda-forge/linux-64::expat==2.5.0=hcb278e6_1[md5=8b9b5aca60558d02ddaa09d599e55920]
+#10 1.226    - conda-forge/linux-64::libopenblas==0.3.34=pthreads_hf13c14d_2[md5=7e19fcd73d7f0997d3cb3326d2586a86]
+#10 1.226    - conda-forge/linux-64::freetype==2.14.3=ha770c72_2[md5=2d0ea23b23603e07ca47f23f949f67b6]
+#10 1.226    - conda-forge/linux-64::python==3.11.8=hab00c5b_0_cpython[md5=2fdc314ee058eda0114738a9309d3683]
+#10 1.226    - conda-forge/linux-64::atk-1.0==2.38.0=h04ea711_2[md5=f730d54ba9cd543666d7220c9f7ed563]
+#10 1.226    - conda-forge/linux-64::gts==0.7.6=h977cf35_4[md5=4d8df0b0db060d33c9a702ada998a8fe]
+#10 1.226    - conda-forge/linux-64::glib-tools==2.86.0=hf516916_0[md5=1a8e49615381c381659de1bc6a3bf9ec]
+#10 1.226    - conda-forge/linux-64::gettext==0.25.1=h0e23cf9_2[md5=9b6567ae3ec9c82e453d1a1c289746c9]
+#10 1.226    - conda-forge/linux-64::lcms2==2.19.1=h9073bf1_3[md5=596464faa06e0b656b35416188ef9bba]
+#10 1.226    - conda-forge/linux-64::openjpeg==2.5.4=heb1ab33_2[md5=a3f3ac7a68d01c198e276dbb99e62032]
+#10 1.226    - conda-forge/linux-64::openjph==0.31.0=h8d634f6_0[md5=49ca947333c62d5985a88cbdd8f59468]
+#10 1.226    - conda-forge/linux-64::gdk-pixbuf==2.44.4=h2b0a6b4_0[md5=c379d67c686fb83475c1a6ed41cc41ff]
+#10 1.226    - conda-forge/linux-64::libwebp==1.6.0=hb3daedd_2[md5=404f362d420d9c5199103aadf5867fc2]
+#10 1.226    - conda-forge/linux-64::libprotobuf==4.25.3=hd5b35b9_1[md5=06def97690ef90781a91b786cb48a0a9]
+#10 1.226    - conda-forge/linux-64::mysql-libs==8.0.33=hca2cd23_6[md5=e87530d1b12dd7f4e0f856dc07358d60]
+#10 1.226    - conda-forge/linux-64::blosc==1.21.6=hef167b5_0[md5=54fe76ab3d0189acaef95156874db7f9]
+#10 1.226    - conda-forge/linux-64::libpq==16.12=hc183893_0[md5=b5fd3629c2b84ad66f4df615279ddb90]
+#10 1.226    - conda-forge/linux-64::libcups==2.3.3=hb8b1518_5[md5=d4a250da4737ee127fb1fa6452a9002e]
+#10 1.226    - conda-forge/linux-64::libcurl==8.18.0=h4e3cde8_0[md5=0a5563efed19ca4461cf927419b6eb73]
+#10 1.226    - conda-forge/linux-64::libxml2==2.12.7=h4c95cb1_3[md5=0ac9aff6010a7751961c8e4b863a40e7]
+#10 1.226    - conda-forge/linux-64::libboost==1.82.0=h6fcfa73_6[md5=05c40141d4184953616797d5c3d7947f]
+#10 1.226    - conda-forge/linux-64::gnutls==3.7.9=hb077bed_0[md5=33eded89024f21659b1975886a4acf70]
+#10 1.226    - conda-forge/linux-64::xcb-util-image==0.4.0=h8ee46fc_1[md5=9d7bcddf49cbf727730af10e71022c73]
+#10 1.226    - conda-forge/linux-64::xkeyboard-config==2.42=h4ab18f5_0[md5=b193af204da1bfb8c13882d131a14bd2]
+#10 1.226    - conda-forge/linux-64::xorg-libxt==1.3.0=hd590300_1[md5=ae92aab42726eb29d16488924f7312cb]
+#10 1.226    - conda-forge/linux-64::xorg-libxext==1.3.4=h0b41bf4_2[md5=82b6df12252e6f32402b96dacc656fec]
+#10 1.226    - conda-forge/linux-64::xorg-libxfixes==5.0.3=h7f98852_1004[md5=e9a21aa4d5e3e5f1aed71e8cefd46b6a]
+#10 1.226    - conda-forge/linux-64::xorg-libxrender==0.9.11=hd590300_0[md5=ed67c36f215b310412b2af935bf3e530]
+#10 1.226    - conda-forge/linux-64::libspnav==1.1=h4ab18f5_2[md5=e2b57c40774ddd61f112d66d8323b157]
+#10 1.226    - conda-forge/linux-64::dbus==1.13.6=h5008d03_3[md5=ecfff944ba3960ecb334b9a2663d708d]
+#10 1.226    - conda-forge/linux-64::libblas==3.11.0=11_h4a7cf45_openblas[md5=b8cce1486f3c62f33291d6318c193d0d]
+#10 1.226    - conda-forge/linux-64::fontconfig==2.14.2=h14ed4e7_0[md5=0f69b688f52ff6da70bccb7ff7001d1d]
+#10 1.226    - conda-forge/linux-64::openexr==3.4.15=ha9edf89_0[md5=c9800c3c6d231e777ca98ac9024cb5cc]
+#10 1.226    - conda-forge/linux-64::hdf5==1.14.3=nompi_h2d575fe_109[md5=e7a7a6e6f70553a31e6e79c65768d089]
+#10 1.226    - conda-forge/linux-64::proj==9.3.1=h1d62c97_0[md5=44ec51d0857d9be26158bb85caa74fdb]
+#10 1.226    - conda-forge/linux-64::xerces-c==3.2.5=hac6953d_0[md5=63b80ca78d29380fe69e69412dcbe4ac]
+#10 1.226    - conda-forge/linux-64::libllvm15==15.0.7=hb3ce162_4[md5=8a35df3cbc0c8b12cc8af9473ae75eef]
+#10 1.226    - conda-forge/linux-64::libhwloc==2.11.2=default_he43201b_1000[md5=36247217c4e1018085bd9db41eb3526a]
+#10 1.226    - conda-forge/linux-64::libxslt==1.1.39=h76b75d6_0[md5=e71f31f8cfb0a91439f2086fc8aa0461]
+#10 1.226    - conda-forge/linux-64::libxkbcommon==1.7.0=h662e7e4_0[md5=b32c0da42b1f24a98577bb3d7fc0b995]
+#10 1.226    - conda-forge/linux-64::xorg-libxmu==1.1.3=h4ab18f5_1[md5=4d6c9925cdcda27e9d022e40eb3eac05]
+#10 1.226    - conda-forge/linux-64::glew==2.1.0=h9c3ff4c_2[md5=fb05eb5c47590b247658243d27fc32f1]
+#10 1.226    - conda-forge/linux-64::libva==2.21.0=h4ab18f5_2[md5=109300f4eeeb8a61498283565106b474]
+#10 1.226    - conda-forge/linux-64::xorg-libxi==1.7.10=h4bc722e_1[md5=749baebe7e2ff3360630e069175e528b]
+#10 1.226    - conda-forge/linux-64::xorg-libxcomposite==0.4.6=h0b41bf4_1[md5=ada6777364a0ea2407a1894e54779cc4]
+#10 1.226    - conda-forge/linux-64::xorg-libxdamage==1.1.5=h7f98852_1[md5=bebd3814ec2355fab6a474b07ed73093]
+#10 1.226    - conda-forge/linux-64::fltk==1.3.9=hea138e6_0[md5=ddcdbcc4fb8918767d6145239c1965bd]
+#10 1.226    - conda-forge/linux-64::xorg-libxrandr==1.5.2=h7f98852_1[md5=5b0f7da25a4556c9619c3e4b4a98ab07]
+#10 1.226    - conda-forge/linux-64::pulseaudio-client==16.1=hb77b528_5[md5=ac902ff3c1c6d750dd0dfc93a974ab74]
+#10 1.226    - conda-forge/linux-64::libcblas==3.11.0=11_h0358290_openblas[md5=73a248c30811075059b5aeda766c2624]
+#10 1.226    - conda-forge/linux-64::liblapack==3.11.0=11_h47877c9_openblas[md5=5622a13917855ce4b953b9e655cf9262]
+#10 1.226    - conda-forge/linux-64::libgd==2.3.3=h119a65a_9[md5=cfebc557e54905dadc355c0e9f003004]
+#10 1.226    - conda-forge/linux-64::cairo==1.18.0=h3faef2a_0[md5=f907bb958910dc404647326ca80c263e]
+#10 1.226    - conda-forge/linux-64::flann==1.9.2=h776a335_3[md5=ba80b547621ef03339157ebd25cef8bc]
+#10 1.226    - conda-forge/linux-64::libnetcdf==4.9.2=nompi_h135f659_114[md5=a908e463c710bd6b10a9eaa89fdf003c]
+#10 1.226    - conda-forge/linux-64::libclang13==15.0.7=default_h5d6823c_5[md5=2d694a9ffdcc30e89dea34a8dcdab6ae]
+#10 1.226    - conda-forge/linux-64::tbb==2022.1.0=h4ce085d_0[md5=f0afd0c7509f6c1b8d77ee64d7ba64b8]
+#10 1.226    - conda-forge/linux-64::freeglut==3.2.2=hac7e632_2[md5=6e553df297f6e64668efb54302e0f139]
+#10 1.226    - conda-forge/linux-64::xorg-libxtst==1.2.5=h4bc722e_0[md5=185159d666308204eca00295599b0a5c]
+#10 1.226    - conda-forge/linux-64::coin3d==4.0.2=ha2d195d_1[md5=606b0eb4f9997419b0214fca086035b8]
+#10 1.226    - conda-forge/linux-64::harfbuzz==9.0.0=hfac3d4d_0[md5=c7b47c64af53e8ecee01d101eeab2342]
+#10 1.226    - conda-forge/linux-64::libclang==15.0.7=default_h127d8a8_5[md5=09b94dd3a7e304df5b83176239347920]
+#10 1.226    - conda-forge/linux-64::tbb-devel==2022.1.0=h1f99690_0[md5=c74ce0b7a1d2e7a38409b0b0a6cd2df8]
+#10 1.226    - conda-forge/linux-64::libopenvino==2024.2.0=h2da1b83_1[md5=9511859bf5221238a2d3fb5322af01d5]
+#10 1.226    - conda-forge/linux-64::jasper==4.2.9=he3c4edf_0[md5=5455c1a77c2aa337f04d94ff0ef413c3]
+#10 1.226    - conda-forge/linux-64::pango==1.54.0=h4c5309f_1[md5=7df02e445367703cd87a574046e3a6f0]
+#10 1.226    - conda-forge/linux-64::libass==0.17.1=h8fe9dca_1[md5=c306fd9cc90c0585171167d09135a827]
+#10 1.226    - conda-forge/linux-64::libopenvino-tensorflow-lite-frontend==2024.2.0=he02047a_1[md5=e7f91b35e3aa7abe880fc9192a761fc0]
+#10 1.226    - conda-forge/linux-64::libopenvino-tensorflow-frontend==2024.2.0=h39126c6_1[md5=11acf52cac790edcf087b89e83834f7d]
+#10 1.226    - conda-forge/linux-64::libopenvino-pytorch-frontend==2024.2.0=he02047a_1[md5=ac43b516c128411f84f1e19c875998f1]
+#10 1.226    - conda-forge/linux-64::libopenvino-paddle-frontend==2024.2.0=h07e8aee_1[md5=7b3680d3fd00e1f91d5faf9c97c7ae78]
+#10 1.226    - conda-forge/linux-64::libopenvino-onnx-frontend==2024.2.0=h07e8aee_1[md5=9b0a13989b35302e47da13842683804d]
+#10 1.226    - conda-forge/linux-64::libopenvino-ir-frontend==2024.2.0=h5c03a75_1[md5=89addf0fc0f489fa0c076f1c8c0d62bf]
+#10 1.226    - conda-forge/linux-64::libopenvino-intel-npu-plugin==2024.2.0=he02047a_1[md5=5c2d064181e686cf5cfac6f1a1ee4e91]
+#10 1.226    - conda-forge/linux-64::libopenvino-intel-gpu-plugin==2024.2.0=h2da1b83_1[md5=a9712fae44d01d906e228c49235e3b89]
+#10 1.226    - conda-forge/linux-64::libopenvino-intel-cpu-plugin==2024.2.0=h2da1b83_1[md5=9e49f87d8f99dc9724f52b3fac904106]
+#10 1.226    - conda-forge/linux-64::libopenvino-hetero-plugin==2024.2.0=h5c03a75_1[md5=95d2d3baaa1e456ef65c713a5d99b815]
+#10 1.226    - conda-forge/linux-64::libopenvino-auto-plugin==2024.2.0=hb045406_1[md5=f1e2a8ded23cef03804c4edb2edfb986]
+#10 1.226    - conda-forge/linux-64::libopenvino-auto-batch-plugin==2024.2.0=hb045406_1[md5=70d82a64e6d07f4d6e07cae6b0bd4bd1]
+#10 1.226    - conda-forge/linux-64::libraw==0.22.2=h074291d_0[md5=a11f92bd6dd6721cce01564c7c9fdb25]
+#10 1.226    - conda-forge/linux-64::librsvg==2.58.4=hc0ffecb_0[md5=83f045969988f5c7a65f3950b95a8b35]
+#10 1.226    - conda-forge/linux-64::gtk2==2.24.33=h6470451_5[md5=1483ba046164be27df7f6eddbcec3a12]
+#10 1.226    - conda-forge/linux-64::ffmpeg==6.1.1=gpl_h853fe30_113[md5=802f1dc6254553bdb53765d6f8f34147]
+#10 1.226    - conda-forge/linux-64::freeimage==3.18.0=hd1b7436_25[md5=75a0f76fd746271305b8769ce860632e]
+#10 1.226    - conda-forge/linux-64::graphviz==9.0.0=h78e8752_1[md5=a3f4cd4a512ec5db35ffbf25ba11f537]
+#10 1.226    - conda-forge/noarch::packaging==26.3=pyhc364b38_0[md5=936687ed80f295a1f5dbcf8bd34c252c]
+#10 1.226    - conda-forge/noarch::setuptools==84.0.0=pyh332efcf_0[md5=62ac906f1cd582c6c264c95625cb9d6f]
+#10 1.226    - conda-forge/noarch::wheel==0.48.0=pyhd8ed1ab_0[md5=9a2124517bfd5d792e0f7b86eefdfeb8]
+#10 1.226    - conda-forge/noarch::pip==26.2.1=pyh8b19718_0[md5=77b6cf3b0689d9fc68561df0db9b856d]
+#10 1.226    - conda-forge/noarch::idna==3.20=pyh5ded981_0[md5=ee73be987f9de9ea5c2fdaeefa7b6491]
+#10 1.226    - conda-forge/noarch::aiohappyeyeballs==2.7.1=pyhd8ed1ab_0[md5=e51e09bf3b91c62b7461a9f94e92c2c9]
+#10 1.226    - conda-forge/noarch::attrs==26.1.0=pyhcf101f3_0[md5=c6b0543676ecb1fb2d7643941fe375f2]
+#10 1.226    - conda-forge/noarch::loguru==0.7.3=pyh707e725_0[md5=49647ac1de4d1e4b49124aedf3934e02]
+#10 1.226    - conda-forge/noarch::six==1.17.0=pyhe01879c_1[md5=3339e3b65d58accf4ca4fb8748ab16b3]
+#10 1.226    - conda-forge/noarch::ply==3.11=pyhd8ed1ab_3[md5=fd5062942bfa1b0bd5e0d2a4397b099e]
+#10 1.226    - conda-forge/noarch::typing_extensions==4.16.0=pyhcf101f3_0[md5=c70ad746c22219b9700931707482992c]
+#10 1.226    - conda-forge/noarch::typing-extensions==4.16.0=h69aa097_0[md5=c680b5747e8c4c8f23dca0bb7042a8fc]
+#10 1.226    - conda-forge/noarch::typing-inspection==0.4.4=pyhcf101f3_0[md5=880e91eac5d926568ef278e20554148e]
+#10 1.226    - conda-forge/noarch::annotated-types==0.8.0=pyhd8ed1ab_0[md5=108c928d2a8551832dbc762b535e90bb]
+#10 1.226    - conda-forge/linux-64::propcache==0.5.2=py311h3778330_0[md5=a7465a61562f01c2efd02d6af7b21ee7]
+#10 1.226    - conda-forge/linux-64::multidict==6.7.1=py311h3778330_0[md5=657ac3fca589a3da15a287868a146524]
+#10 1.226    - conda-forge/linux-64::frozenlist==1.8.0=py311h52bc045_0[md5=6f0bb7a70fe713df47cabcc72bfbcd8e]
+#10 1.226    - conda-forge/linux-64::msgpack-python==1.2.2=py311h4c6fd42_2[md5=980466a8d71ee28ab17b2ec628111746]
+#10 1.226    - conda-forge/linux-64::glib==2.86.0=he175458_0[md5=1891353ef1a104cff6d51de55a60c9c0]
+#10 1.226    - conda-forge/linux-64::pyyaml==6.0.3=py311h3778330_1[md5=a24add9a3bababee946f3bc1c829acfe]
+#10 1.226    - conda-forge/linux-64::numpy==2.4.6=py311h2e04523_0[md5=5d4e35d7097b88c8b1455ef9f6ddf511]
+#10 1.226    - conda-forge/linux-64::pydantic-core==2.46.4=py311h902ca64_0[md5=b6cfa054aec29586d383f9e666bd0e9a]
+#10 1.226    - conda-forge/linux-64::yarl==1.24.5=py311h3778330_0[md5=63c08dc16a8ef875ba32bbc2494f1108]
+#10 1.226    - conda-forge/linux-64::gstreamer==1.22.9=h98fc4e7_0[md5=bcc7157b06fce7f5e055402a8135dfd8]
+#10 1.226    - conda-forge/linux-64::scipy==1.17.1=py311hbe70eeb_1[md5=089de2ee37e4e19885c985a4fe4aaf14]
+#10 1.226    - conda-forge/linux-64::gst-plugins-base==1.22.9=h8e1006c_0[md5=614b81f8ed66c56b640faee7076ad14a]
+#10 1.226    - conda-forge/linux-64::qt-main==5.15.8=h5810be5_19[md5=54866f708d43002a514d0b9b0f84bc11]
+#10 1.226    - conda-forge/linux-64::soqt==1.6.2=h154535a_2[md5=07c7285a664b4d8949caad7b53216d3c]
+#10 1.226    - conda-forge/linux-64::qt-webengine==5.15.8=h7517aa4_5[md5=29b8e388564c4eb5c1d2c74d0c23d739]
+#10 1.226    - conda-forge/linux-64::pyside2==5.15.8=py311h1cd374f_4[md5=546deaa8261367cf12d7354d85208d58]
+#10 1.226    - conda-forge/linux-64::qt==5.15.8=hf11cfaa_0[md5=07b16a5678dd6c4de2c7b0c6dac23a73]
+#10 1.226    - conda-forge/linux-64::pivy==0.6.8=py311h4dd048b_2[md5=6ede59abd7c3dfb69fcdde9b0a9d6e4a]
+#10 1.226    - conda-forge/noarch::aiosignal==1.4.0=pyhd8ed1ab_0[md5=421a865222cd0c9d83ff08bc78bf3a61]
+#10 1.226    - conda-forge/noarch::pydantic==2.13.4=pyhcf101f3_0[md5=729843edafc0899b3348bd3f19525b9d]
+#10 1.226    - conda-forge/linux-64::aiohttp==3.14.3=py311h55b9665_0[md5=4cd9ca8498df95c75519a46c4bd0d13b]
+#10 1.226    - conda-forge/noarch::wslink==2.5.7=pyhd8ed1ab_0[md5=410dee7cbee308f33b01645f16f11efc]
+#10 1.226    - conda-forge/linux-64::vtk-base==9.2.6=qt_py311h1234567_223[md5=a56641ba949edbff7853fa87e76f8bd1]
+#10 1.226    - conda-forge/linux-64::vtk-io-ffmpeg==9.2.6=qt_py311h1234567_223[md5=213bbd7ae56f6de0ba0cbadf79817efc]
+#10 1.226    - conda-forge/linux-64::vtk==9.2.6=qt_py311h1234567_223[md5=d99987ec1cb6acf093ef21198a885a92]
+#10 1.226    - conda-forge/linux-64::pcl==1.13.1=h4836831_3[md5=da2eee03660ac2726576c17a52b13570]
+#10 1.226    - conda-forge/linux-64::occt==7.7.2=all_h4c9f3c6_201[md5=c3433e65219e92395cba0cc048a45746]
+#10 1.226    - conda-forge/linux-64::gmsh==4.12.2=h6b98cf8_0[md5=fe4f54ab589df77b84fecc3b7991fed6]
+#10 1.226    - conda-forge/linux-64::smesh==9.9.0.0=h31ffc25_8[md5=f721cf0b74daad630e4f97e68f5102de]
+#10 1.226    - conda-forge/linux-64::freecad==0.21.2=py311h94c7332_1[md5=8a28d876a414b6111d126bc383487bac]
+#10 1.226 
+#10 1.226 
+#10 1.227   Package                                            Version  Build                  Channel         Size
+#10 1.227 ───────────────────────────────────────────────────────────────────────────────────────────────────────────
+#10 1.227   Install:
+#10 1.227 ───────────────────────────────────────────────────────────────────────────────────────────────────────────
+#10 1.227 
+#10 1.227   + python_abi                                          3.11  9_cp311                conda-forge         
+#10 1.227   + tzdata                                             2026c  h151e31d_0             conda-forge         
+#10 1.227   + ca-certificates                                2026.7.22  hbd8a1cb_0             conda-forge         
+#10 1.227   + font-ttf-dejavu-sans-mono                           2.37  hab24e00_0             conda-forge         
+#10 1.227   + font-ttf-inconsolata                               3.000  h77eed37_0             conda-forge         
+#10 1.227   + font-ttf-source-code-pro                           2.038  h77eed37_0             conda-forge         
+#10 1.227   + font-ttf-ubuntu                                     0.83  h77eed37_3             conda-forge         
+#10 1.227   + fonts-conda-forge                                      1  hc364b38_1             conda-forge         
+#10 1.227   + fonts-conda-ecosystem                                  1  0                      conda-forge         
+#10 1.227   + libzlib                                            1.3.2  h25fd6f3_3             conda-forge         
+#10 1.227   + libgomp                                           16.2.0  he0feb66_6             conda-forge         
+#10 1.227   + xorg-util-macros                                  1.20.2  ha770c72_2             conda-forge         
+#10 1.227   + nlohmann_json                                     3.12.0  h54a6638_2             conda-forge         
+#10 1.227   + utfcpp                                              4.09  ha770c72_0             conda-forge         
+#10 1.227   + eigen-abi                                      3.4.0.100  h3bcb7cf_2             conda-forge         
+#10 1.227   + libglvnd                                           1.7.0  ha4b6fd6_5             conda-forge         
+#10 1.227   + zstd                                               1.5.7  hb78ec9c_7             conda-forge         
+#10 1.227   + zlib                                               1.3.2  h25fd6f3_3             conda-forge         
+#10 1.227   + _openmp_mutex                                        4.5  20_gnu                 conda-forge         
+#10 1.227   + libopengl                                          1.7.0  ha4b6fd6_5             conda-forge         
+#10 1.227   + ld_impl_linux-64                                  2.46.1  default_hbd61a6d_102   conda-forge         
+#10 1.227   + libgcc                                            16.2.0  ha9f2e26_6             conda-forge         
+#10 1.227   + yaml                                               0.2.5  hebe6cf0_3             conda-forge         
+#10 1.227   + xorg-libxdmcp                                      1.1.5  h7cc23a3_2             conda-forge         
+#10 1.227   + xorg-libxau                                       1.0.12  h7cc23a3_2             conda-forge         
+#10 1.227   + xorg-libice                                        1.1.2  h280c20c_0             conda-forge         
+#10 1.227   + libpciaccess                                        0.19  hb03c661_1             conda-forge         
+#10 1.227   + c-ares                                            1.34.8  hebe6cf0_2             conda-forge         
+#10 1.227   + libev                                               4.33  h280c20c_3             conda-forge         
+#10 1.227   + xorg-compositeproto                                0.4.2  hb9d3cd8_1002          conda-forge         
+#10 1.227   + xorg-recordproto                                  1.14.2  hb9d3cd8_1003          conda-forge         
+#10 1.227   + xorg-inputproto                                    2.3.2  hb9d3cd8_1003          conda-forge         
+#10 1.227   + x264                                          1!164.3095  h7cc23a3_3             conda-forge         
+#10 1.227   + keyutils                                           1.6.3  h7cc23a3_1             conda-forge         
+#10 1.227   + fribidi                                           1.0.17  h7cc23a3_0             conda-forge         
+#10 1.227   + libcap                                              2.78  h084b8d7_1             conda-forge         
+#10 1.227   + libdeflate                                          1.25  hd45a770_1             conda-forge         
+#10 1.227   + giflib                                             6.1.3  hebe6cf0_2             conda-forge         
+#10 1.227   + pthread-stubs                                        0.4  h7cc23a3_1004          conda-forge         
+#10 1.227   + xorg-xf86vidmodeproto                              2.3.1  hb9d3cd8_1005          conda-forge         
+#10 1.227   + libwebp-base                                       1.6.0  hd42ef1d_1             conda-forge         
+#10 1.227   + alsa-lib                                        1.2.16.1  h7cc23a3_1             conda-forge         
+#10 1.227   + libopus                                            1.6.1  hebe6cf0_1             conda-forge         
+#10 1.227   + libiconv                                            1.18  h0cb94f2_3             conda-forge         
+#10 1.227   + tk                                                8.6.13  noxft_hd72426e_102     conda-forge         
+#10 1.227   + libjpeg-turbo                                      3.2.0  hb03c661_1             conda-forge         
+#10 1.227   + libsqlite                                         3.53.4  h0737f62_1             conda-forge         
+#10 1.227   + libogg                                             1.3.5  hd0c01bc_1             conda-forge         
+#10 1.227   + xorg-kbproto                                       1.0.7  hb9d3cd8_1003          conda-forge         
+#10 1.227   + libtasn1                                          4.21.0  hb03c661_1             conda-forge         
+#10 1.227   + libffi                                             3.4.6  h2dba641_1             conda-forge         
+#10 1.227   + xorg-xproto                                       7.0.31  hb9d3cd8_1008          conda-forge         
+#10 1.227   + xorg-damageproto                                   1.2.1  hb9d3cd8_1003          conda-forge         
+#10 1.227   + xorg-xextproto                                     7.3.0  hb9d3cd8_1004          conda-forge         
+#10 1.227   + xorg-renderproto                                  0.11.1  hb9d3cd8_1003          conda-forge         
+#10 1.227   + xorg-randrproto                                    1.5.0  hb9d3cd8_1002          conda-forge         
+#10 1.227   + libpng                                            1.6.58  h922cc85_1             conda-forge         
+#10 1.227   + openssl                                            3.6.4  h781a0a9_0             conda-forge         
+#10 1.227   + ncurses                                              6.6  hdb14827_1             conda-forge         
+#10 1.227   + libxcrypt                                         4.4.38  h280c20c_0             conda-forge         
+#10 1.227   + libuuid                                           2.42.4  hcfc3c73_0             conda-forge         
+#10 1.227   + libnsl                                             2.0.1  hb9d3cd8_1             conda-forge         
+#10 1.227   + liblzma                                            5.8.3  hb03c661_1             conda-forge         
+#10 1.227   + bzip2                                              1.0.8  hda65f42_10            conda-forge         
+#10 1.227   + libstdcxx                                         16.2.0  h934c35e_6             conda-forge         
+#10 1.227   + libgcc-ng                                         16.2.0  h69a702a_6             conda-forge         
+#10 1.227   + libgfortran5                                      16.2.0  h6b99dfc_6             conda-forge         
+#10 1.227   + libdrm                                           2.4.129  h7cc23a3_0             conda-forge         
+#10 1.227   + libsystemd0                                          262  h26e0ef7_0             conda-forge         
+#10 1.227   + libgettextpo                                      0.25.1  h0e23cf9_2             conda-forge         
+#10 1.227   + gettext-tools                                     0.25.1  h0e23cf9_2             conda-forge         
+#10 1.227   + xorg-fixesproto                                      5.0  hb9d3cd8_1003          conda-forge         
+#10 1.227   + libfreetype6                                      2.14.3  h5e6c136_2             conda-forge         
+#10 1.227   + libssh2                                           1.11.1  h6154650_1             conda-forge         
+#10 1.227   + libevent                                          2.1.12  h5348a74_2             conda-forge         
+#10 1.227   + libedit                                     3.1.20250104  pl5321h373387f_1       conda-forge         
+#10 1.227   + readline                                             8.3  hd6e31c0_1             conda-forge         
+#10 1.227   + xorg-libsm                                         1.2.6  h0d788c3_1             conda-forge         
+#10 1.227   + xz-tools                                           5.8.3  hb03c661_1             conda-forge         
+#10 1.227   + xz-gpl-tools                                       5.8.3  ha02ee65_1             conda-forge         
+#10 1.227   + liblzma-devel                                      5.8.3  hb03c661_1             conda-forge         
+#10 1.227   + libzip                                            1.11.4  h6008cf6_0             conda-forge         
+#10 1.227   + pcre2                                              10.46  h1321c63_0             conda-forge         
+#10 1.227   + graphite2                                         1.3.15  h54a6638_1             conda-forge         
+#10 1.227   + mpg123                                            1.32.9  h8142553_0             conda-forge         
+#10 1.227   + opencl-headers                                2025.06.13  hecca717_0             conda-forge         
+#10 1.227   + gmp                                                6.3.0  hfd2156b_3             conda-forge         
+#10 1.227   + x265                                                 3.5  h73f68a7_4             conda-forge         
+#10 1.227   + libglu                                             9.0.3  h5888daf_1             conda-forge         
+#10 1.227   + libasprintf                                       0.25.1  h0e23cf9_2             conda-forge         
+#10 1.227   + libnghttp2                                        1.68.1  h74cf4be_1             conda-forge         
+#10 1.227   + libaec                                             1.1.5  h088129d_0             conda-forge         
+#10 1.227   + snappy                                             1.2.2  h34e00bb_2             conda-forge         
+#10 1.227   + libflac                                            1.5.0  he200343_1             conda-forge         
+#10 1.227   + libvorbis                                          1.3.7  h54a6638_2             conda-forge         
+#10 1.227   + rapidjson                             1.1.0.post20250205  h54a6638_0             conda-forge         
+#10 1.227   + imath                                              3.2.2  hde8ca8f_0             conda-forge         
+#10 1.227   + nspr                                                4.40  h29cc59b_0             conda-forge         
+#10 1.227   + lerc                                               4.2.0  hdb68285_0             conda-forge         
+#10 1.227   + double-conversion                                  3.3.1  h5888daf_0             conda-forge         
+#10 1.227   + eigen                                              3.4.0  h54a6638_2             conda-forge         
+#10 1.227   + pixman                                            0.46.4  h54a6638_3             conda-forge         
+#10 1.227   + libstdcxx-ng                                      16.2.0  hdf11a46_6             conda-forge         
+#10 1.227   + libunistring                                      0.9.10  h7f98852_0             conda-forge         
+#10 1.227   + jxrlib                                               1.1  hd590300_3             conda-forge         
+#10 1.227   + lame                                               3.100  h166bdaf_1003          conda-forge         
+#10 1.227   + nettle                                             3.9.1  h7ab15ed_0             conda-forge         
+#10 1.227   + dav1d                                              1.2.1  hd590300_0             conda-forge         
+#10 1.227   + gl2ps                                              1.4.2  hae5d5c5_1             conda-forge         
+#10 1.227   + libxcb                                              1.15  h0b41bf4_0             conda-forge         
+#10 1.227   + p11-kit                                           0.24.1  hc5aa10d_0             conda-forge         
+#10 1.227   + libexpat                                           2.5.0  hcb278e6_1             conda-forge         
+#10 1.227   + libgfortran                                       16.2.0  h69a702a_6             conda-forge         
+#10 1.227   + libgettextpo-devel                                0.25.1  h0e23cf9_2             conda-forge         
+#10 1.227   + libfreetype                                       2.14.3  ha770c72_2             conda-forge         
+#10 1.227   + sqlite                                            3.53.4  h6e79ffa_1             conda-forge         
+#10 1.227   + xz                                                 5.8.3  ha02ee65_1             conda-forge         
+#10 1.227   + libglib                                           2.86.0  h1fed272_0             conda-forge         
+#10 1.227   + ocl-icd                                            2.3.4  hb03c661_1             conda-forge         
+#10 1.227   + libasprintf-devel                                 0.25.1  h0e23cf9_2             conda-forge         
+#10 1.227   + libtheora                                          1.1.1  h4ab18f5_1006          conda-forge         
+#10 1.227   + nss                                                3.118  h445c969_0             conda-forge         
+#10 1.227   + libtiff                                            4.7.2  hcc2c06a_1             conda-forge         
+#10 1.227   + libabseil                                     20240116.2  cxx17_he02047a_1       conda-forge         
+#10 1.227   + qhull                                             2020.2  h434a139_5             conda-forge         
+#10 1.227   + mysql-common                                      8.0.33  hf1915f5_6             conda-forge         
+#10 1.227   + hdf4                                              4.2.15  h2a13503_7             conda-forge         
+#10 1.227   + lz4-c                                              1.9.4  hcb278e6_0             conda-forge         
+#10 1.227   + jsoncpp                                            1.9.5  h4bd325d_1             conda-forge         
+#10 1.227   + svt-av1                                            2.1.0  hac33072_0             conda-forge         
+#10 1.227   + openh264                                           2.4.1  h59595ed_0             conda-forge         
+#10 1.227   + libvpx                                            1.14.1  hac33072_0             conda-forge         
+#10 1.227   + aom                                                3.9.1  hac33072_0             conda-forge         
+#10 1.227   + krb5                                              1.21.3  h659f571_0             conda-forge         
+#10 1.227   + pugixml                                             1.14  h59595ed_0             conda-forge         
+#10 1.227   + icu                                                 73.2  h59595ed_0             conda-forge         
+#10 1.227   + libidn2                                            2.3.8  hfac485b_1             conda-forge         
+#10 1.227   + libsndfile                                         1.2.2  hc7d488a_2             conda-forge         
+#10 1.227   + xcb-util-wm                                        0.4.1  h8ee46fc_1             conda-forge         
+#10 1.227   + xcb-util-keysyms                                   0.4.0  h8ee46fc_1             conda-forge         
+#10 1.227   + xcb-util                                           0.4.0  hd590300_1             conda-forge         
+#10 1.227   + xorg-libx11                                        1.8.9  h8ee46fc_0             conda-forge         
+#10 1.227   + xcb-util-renderutil                                0.3.9  hd590300_1             conda-forge         
+#10 1.227   + expat                                              2.5.0  hcb278e6_1             conda-forge         
+#10 1.227   + libopenblas                                       0.3.34  pthreads_hf13c14d_2    conda-forge         
+#10 1.227   + freetype                                          2.14.3  ha770c72_2             conda-forge         
+#10 1.227   + python                                            3.11.8  hab00c5b_0_cpython     conda-forge         
+#10 1.227   + atk-1.0                                           2.38.0  h04ea711_2             conda-forge         
+#10 1.227   + gts                                                0.7.6  h977cf35_4             conda-forge         
+#10 1.227   + glib-tools                                        2.86.0  hf516916_0             conda-forge         
+#10 1.227   + gettext                                           0.25.1  h0e23cf9_2             conda-forge         
+#10 1.227   + lcms2                                             2.19.1  h9073bf1_3             conda-forge         
+#10 1.227   + openjpeg                                           2.5.4  heb1ab33_2             conda-forge         
+#10 1.227   + openjph                                           0.31.0  h8d634f6_0             conda-forge         
+#10 1.227   + gdk-pixbuf                                        2.44.4  h2b0a6b4_0             conda-forge         
+#10 1.227   + libwebp                                            1.6.0  hb3daedd_2             conda-forge         
+#10 1.227   + libprotobuf                                       4.25.3  hd5b35b9_1             conda-forge         
+#10 1.227   + mysql-libs                                        8.0.33  hca2cd23_6             conda-forge         
+#10 1.227   + blosc                                             1.21.6  hef167b5_0             conda-forge         
+#10 1.227   + libpq                                              16.12  hc183893_0             conda-forge         
+#10 1.227   + libcups                                            2.3.3  hb8b1518_5             conda-forge         
+#10 1.227   + libcurl                                           8.18.0  h4e3cde8_0             conda-forge         
+#10 1.227   + libxml2                                           2.12.7  h4c95cb1_3             conda-forge         
+#10 1.227   + libboost                                          1.82.0  h6fcfa73_6             conda-forge         
+#10 1.227   + gnutls                                             3.7.9  hb077bed_0             conda-forge         
+#10 1.227   + xcb-util-image                                     0.4.0  h8ee46fc_1             conda-forge         
+#10 1.227   + xkeyboard-config                                    2.42  h4ab18f5_0             conda-forge         
+#10 1.227   + xorg-libxt                                         1.3.0  hd590300_1             conda-forge         
+#10 1.227   + xorg-libxext                                       1.3.4  h0b41bf4_2             conda-forge         
+#10 1.227   + xorg-libxfixes                                     5.0.3  h7f98852_1004          conda-forge         
+#10 1.227   + xorg-libxrender                                   0.9.11  hd590300_0             conda-forge         
+#10 1.227   + libspnav                                             1.1  h4ab18f5_2             conda-forge         
+#10 1.227   + dbus                                              1.13.6  h5008d03_3             conda-forge         
+#10 1.227   + libblas                                           3.11.0  11_h4a7cf45_openblas   conda-forge         
+#10 1.227   + fontconfig                                        2.14.2  h14ed4e7_0             conda-forge         
+#10 1.227   + openexr                                           3.4.15  ha9edf89_0             conda-forge         
+#10 1.227   + hdf5                                              1.14.3  nompi_h2d575fe_109     conda-forge         
+#10 1.227   + proj                                               9.3.1  h1d62c97_0             conda-forge         
+#10 1.227   + xerces-c                                           3.2.5  hac6953d_0             conda-forge         
+#10 1.227   + libllvm15                                         15.0.7  hb3ce162_4             conda-forge         
+#10 1.227   + libhwloc                                          2.11.2  default_he43201b_1000  conda-forge         
+#10 1.227   + libxslt                                           1.1.39  h76b75d6_0             conda-forge         
+#10 1.227   + libxkbcommon                                       1.7.0  h662e7e4_0             conda-forge         
+#10 1.227   + xorg-libxmu                                        1.1.3  h4ab18f5_1             conda-forge         
+#10 1.227   + glew                                               2.1.0  h9c3ff4c_2             conda-forge         
+#10 1.227   + libva                                             2.21.0  h4ab18f5_2             conda-forge         
+#10 1.227   + xorg-libxi                                        1.7.10  h4bc722e_1             conda-forge         
+#10 1.227   + xorg-libxcomposite                                 0.4.6  h0b41bf4_1             conda-forge         
+#10 1.227   + xorg-libxdamage                                    1.1.5  h7f98852_1             conda-forge         
+#10 1.227   + fltk                                               1.3.9  hea138e6_0             conda-forge         
+#10 1.227   + xorg-libxrandr                                     1.5.2  h7f98852_1             conda-forge         
+#10 1.227   + pulseaudio-client                                   16.1  hb77b528_5             conda-forge         
+#10 1.227   + libcblas                                          3.11.0  11_h0358290_openblas   conda-forge         
+#10 1.227   + liblapack                                         3.11.0  11_h47877c9_openblas   conda-forge         
+#10 1.227   + libgd                                              2.3.3  h119a65a_9             conda-forge         
+#10 1.227   + cairo                                             1.18.0  h3faef2a_0             conda-forge         
+#10 1.227   + flann                                              1.9.2  h776a335_3             conda-forge         
+#10 1.227   + libnetcdf                                          4.9.2  nompi_h135f659_114     conda-forge         
+#10 1.227   + libclang13                                        15.0.7  default_h5d6823c_5     conda-forge         
+#10 1.227   + tbb                                             2022.1.0  h4ce085d_0             conda-forge         
+#10 1.227   + freeglut                                           3.2.2  hac7e632_2             conda-forge         
+#10 1.227   + xorg-libxtst                                       1.2.5  h4bc722e_0             conda-forge         
+#10 1.227   + coin3d                                             4.0.2  ha2d195d_1             conda-forge         
+#10 1.227   + harfbuzz                                           9.0.0  hfac3d4d_0             conda-forge         
+#10 1.227   + libclang                                          15.0.7  default_h127d8a8_5     conda-forge         
+#10 1.227   + tbb-devel                                       2022.1.0  h1f99690_0             conda-forge         
+#10 1.227   + libopenvino                                     2024.2.0  h2da1b83_1             conda-forge         
+#10 1.227   + jasper                                             4.2.9  he3c4edf_0             conda-forge         
+#10 1.227   + pango                                             1.54.0  h4c5309f_1             conda-forge         
+#10 1.227   + libass                                            0.17.1  h8fe9dca_1             conda-forge         
+#10 1.227   + libopenvino-tensorflow-lite-frontend            2024.2.0  he02047a_1             conda-forge         
+#10 1.227   + libopenvino-tensorflow-frontend                 2024.2.0  h39126c6_1             conda-forge         
+#10 1.227   + libopenvino-pytorch-frontend                    2024.2.0  he02047a_1             conda-forge         
+#10 1.227   + libopenvino-paddle-frontend                     2024.2.0  h07e8aee_1             conda-forge         
+#10 1.227   + libopenvino-onnx-frontend                       2024.2.0  h07e8aee_1             conda-forge         
+#10 1.227   + libopenvino-ir-frontend                         2024.2.0  h5c03a75_1             conda-forge         
+#10 1.227   + libopenvino-intel-npu-plugin                    2024.2.0  he02047a_1             conda-forge         
+#10 1.227   + libopenvino-intel-gpu-plugin                    2024.2.0  h2da1b83_1             conda-forge         
+#10 1.227   + libopenvino-intel-cpu-plugin                    2024.2.0  h2da1b83_1             conda-forge         
+#10 1.227   + libopenvino-hetero-plugin                       2024.2.0  h5c03a75_1             conda-forge         
+#10 1.227   + libopenvino-auto-plugin                         2024.2.0  hb045406_1             conda-forge         
+#10 1.227   + libopenvino-auto-batch-plugin                   2024.2.0  hb045406_1             conda-forge         
+#10 1.227   + libraw                                            0.22.2  h074291d_0             conda-forge         
+#10 1.227   + librsvg                                           2.58.4  hc0ffecb_0             conda-forge         
+#10 1.227   + gtk2                                             2.24.33  h6470451_5             conda-forge         
+#10 1.227   + ffmpeg                                             6.1.1  gpl_h853fe30_113       conda-forge         
+#10 1.227   + freeimage                                         3.18.0  hd1b7436_25            conda-forge         
+#10 1.227   + graphviz                                           9.0.0  h78e8752_1             conda-forge         
+#10 1.227   + packaging                                           26.3  pyhc364b38_0           conda-forge         
+#10 1.227   + setuptools                                        84.0.0  pyh332efcf_0           conda-forge         
+#10 1.227   + wheel                                             0.48.0  pyhd8ed1ab_0           conda-forge         
+#10 1.227   + pip                                               26.2.1  pyh8b19718_0           conda-forge         
+#10 1.227   + idna                                                3.20  pyh5ded981_0           conda-forge         
+#10 1.227   + aiohappyeyeballs                                   2.7.1  pyhd8ed1ab_0           conda-forge         
+#10 1.227   + attrs                                             26.1.0  pyhcf101f3_0           conda-forge         
+#10 1.227   + loguru                                             0.7.3  pyh707e725_0           conda-forge         
+#10 1.227   + six                                               1.17.0  pyhe01879c_1           conda-forge         
+#10 1.227   + ply                                                 3.11  pyhd8ed1ab_3           conda-forge         
+#10 1.227   + typing_extensions                                 4.16.0  pyhcf101f3_0           conda-forge         
+#10 1.227   + typing-extensions                                 4.16.0  h69aa097_0             conda-forge         
+#10 1.227   + typing-inspection                                  0.4.4  pyhcf101f3_0           conda-forge         
+#10 1.227   + annotated-types                                    0.8.0  pyhd8ed1ab_0           conda-forge         
+#10 1.227   + propcache                                          0.5.2  py311h3778330_0        conda-forge         
+#10 1.227   + multidict                                          6.7.1  py311h3778330_0        conda-forge         
+#10 1.227   + frozenlist                                         1.8.0  py311h52bc045_0        conda-forge         
+#10 1.227   + msgpack-python                                     1.2.2  py311h4c6fd42_2        conda-forge         
+#10 1.227   + glib                                              2.86.0  he175458_0             conda-forge         
+#10 1.227   + pyyaml                                             6.0.3  py311h3778330_1        conda-forge         
+#10 1.227   + numpy                                              2.4.6  py311h2e04523_0        conda-forge         
+#10 1.227   + pydantic-core                                     2.46.4  py311h902ca64_0        conda-forge         
+#10 1.227   + yarl                                              1.24.5  py311h3778330_0        conda-forge         
+#10 1.227   + gstreamer                                         1.22.9  h98fc4e7_0             conda-forge         
+#10 1.227   + scipy                                             1.17.1  py311hbe70eeb_1        conda-forge         
+#10 1.227   + gst-plugins-base                                  1.22.9  h8e1006c_0             conda-forge         
+#10 1.227   + qt-main                                           5.15.8  h5810be5_19            conda-forge         
+#10 1.227   + soqt                                               1.6.2  h154535a_2             conda-forge         
+#10 1.227   + qt-webengine                                      5.15.8  h7517aa4_5             conda-forge         
+#10 1.227   + pyside2                                           5.15.8  py311h1cd374f_4        conda-forge         
+#10 1.227   + qt                                                5.15.8  hf11cfaa_0             conda-forge         
+#10 1.227   + pivy                                               0.6.8  py311h4dd048b_2        conda-forge         
+#10 1.227   + aiosignal                                          1.4.0  pyhd8ed1ab_0           conda-forge         
+#10 1.227   + pydantic                                          2.13.4  pyhcf101f3_0           conda-forge         
+#10 1.227   + aiohttp                                           3.14.3  py311h55b9665_0        conda-forge         
+#10 1.227   + wslink                                             2.5.7  pyhd8ed1ab_0           conda-forge         
+#10 1.227   + vtk-base                                           9.2.6  qt_py311h1234567_223   conda-forge         
+#10 1.227   + vtk-io-ffmpeg                                      9.2.6  qt_py311h1234567_223   conda-forge         
+#10 1.227   + vtk                                                9.2.6  qt_py311h1234567_223   conda-forge         
+#10 1.227   + pcl                                               1.13.1  h4836831_3             conda-forge         
+#10 1.227   + occt                                               7.7.2  all_h4c9f3c6_201       conda-forge         
+#10 1.227   + gmsh                                              4.12.2  h6b98cf8_0             conda-forge         
+#10 1.227   + smesh                                            9.9.0.0  h31ffc25_8             conda-forge         
+#10 1.227   + freecad                                           0.21.2  py311h94c7332_1        conda-forge         
+#10 1.227 
+#10 1.227   Summary:
+#10 1.227 
+#10 1.227   Install: 272 packages
+#10 1.227 
+#10 1.227   Total download: 0 B
+#10 1.227 
+#10 1.227 ───────────────────────────────────────────────────────────────────────────────────────────────────────────
+#10 1.227 
+#10 1.227 
+#10 1.227 
+#10 1.227 Transaction starting
+#10 6.377 
+#10 6.882 
+#10 6.987 
+#10 9.915 
+#10 9.915 Transaction finished
+#10 9.915 
+#10 9.915 To activate this environment, use:
+#10 9.915 
+#10 9.915     micromamba activate base
+#10 9.915 
+#10 9.915 Or to execute a single command in this environment, use:
+#10 9.915 
+#10 9.915     micromamba run -n base mycommand
+#10 9.915 
+#10 9.930 Collect information..
+#10 9.930 Cleaning index cache..
+#10 9.930 Cleaning lock files..
+#10 9.932   Package file                                                       Size
+#10 9.932 ───────────────────────────────────────────────────────────────────────────
+#10 9.932   /opt/conda/pkgs
+#10 9.932 ───────────────────────────────────────────────────────────────────────────
+#10 9.932 
+#10 9.932   _openmp_mutex-4.5-20_gnu.conda                                     29kB
+#10 9.932   aiohappyeyeballs-2.7.1-pyhd8ed1ab_0.conda                          25kB
+#10 9.932   aiohttp-3.14.3-py311h55b9665_0.conda                                1MB
+#10 9.932   aiosignal-1.4.0-pyhd8ed1ab_0.conda                                 14kB
+#10 9.932   alsa-lib-1.2.16.1-h7cc23a3_1.conda                                595kB
+#10 9.932   annotated-types-0.8.0-pyhd8ed1ab_0.conda                           19kB
+#10 9.932   aom-3.9.1-hac33072_0.conda                                          3MB
+#10 9.932   atk-1.0-2.38.0-h04ea711_2.conda                                   356kB
+#10 9.932   attrs-26.1.0-pyhcf101f3_0.conda                                    65kB
+#10 9.932   blosc-1.21.6-hef167b5_0.conda                                      49kB
+#10 9.932   bzip2-1.0.8-hda65f42_10.conda                                     258kB
+#10 9.932   c-ares-1.34.8-hebe6cf0_2.conda                                    229kB
+#10 9.932   ca-certificates-2026.7.22-hbd8a1cb_0.conda                        132kB
+#10 9.932   cairo-1.18.0-h3faef2a_0.conda                                     982kB
+#10 9.932   coin3d-4.0.2-ha2d195d_1.conda                                       3MB
+#10 9.932   dav1d-1.2.1-hd590300_0.conda                                      760kB
+#10 9.932   dbus-1.13.6-h5008d03_3.tar.bz2                                    619kB
+#10 9.932   double-conversion-3.3.1-h5888daf_0.conda                           70kB
+#10 9.932   eigen-3.4.0-h54a6638_2.conda                                        1MB
+#10 9.932   eigen-abi-3.4.0.100-h3bcb7cf_2.conda                               13kB
+#10 9.932   expat-2.5.0-hcb278e6_1.conda                                      137kB
+#10 9.932   ffmpeg-6.1.1-gpl_h853fe30_113.conda                                10MB
+#10 9.932   flann-1.9.2-h776a335_3.conda                                        2MB
+#10 9.932   fltk-1.3.9-hea138e6_0.conda                                         2MB
+#10 9.932   font-ttf-dejavu-sans-mono-2.37-hab24e00_0.tar.bz2                 397kB
+#10 9.932   font-ttf-inconsolata-3.000-h77eed37_0.tar.bz2                      97kB
+#10 9.932   font-ttf-source-code-pro-2.038-h77eed37_0.tar.bz2                 701kB
+#10 9.932   font-ttf-ubuntu-0.83-h77eed37_3.conda                               2MB
+#10 9.932   fontconfig-2.14.2-h14ed4e7_0.conda                                272kB
+#10 9.932   fonts-conda-ecosystem-1-0.tar.bz2                                   4kB
+#10 9.932   fonts-conda-forge-1-hc364b38_1.conda                                4kB
+#10 9.932   freecad-0.21.2-py311h94c7332_1.conda                               77MB
+#10 9.932   freeglut-3.2.2-hac7e632_2.conda                                   143kB
+#10 9.932   freeimage-3.18.0-hd1b7436_25.conda                                470kB
+#10 9.932   freetype-2.14.3-ha770c72_2.conda                                  175kB
+#10 9.932   fribidi-1.0.17-h7cc23a3_0.conda                                    64kB
+#10 9.932   frozenlist-1.8.0-py311h52bc045_0.conda                             54kB
+#10 9.932   gdk-pixbuf-2.44.4-h2b0a6b4_0.conda                                572kB
+#10 9.932   gettext-0.25.1-h0e23cf9_2.conda                                   553kB
+#10 9.932   gettext-tools-0.25.1-h0e23cf9_2.conda                               4MB
+#10 9.932   giflib-6.1.3-hebe6cf0_2.conda                                      86kB
+#10 9.932   gl2ps-1.4.2-hae5d5c5_1.conda                                       74kB
+#10 9.932   glew-2.1.0-h9c3ff4c_2.tar.bz2                                     663kB
+#10 9.932   glib-2.86.0-he175458_0.conda                                      611kB
+#10 9.932   glib-tools-2.86.0-hf516916_0.conda                                117kB
+#10 9.932   gmp-6.3.0-hfd2156b_3.conda                                        493kB
+#10 9.932   gmsh-4.12.2-h6b98cf8_0.conda                                        8MB
+#10 9.932   gnutls-3.7.9-hb077bed_0.conda                                       2MB
+#10 9.932   graphite2-1.3.15-h54a6638_1.conda                                 103kB
+#10 9.932   graphviz-9.0.0-h78e8752_1.conda                                     2MB
+#10 9.932   gst-plugins-base-1.22.9-h8e1006c_0.conda                            3MB
+#10 9.932   gstreamer-1.22.9-h98fc4e7_0.conda                                   2MB
+#10 9.932   gtk2-2.24.33-h6470451_5.conda                                       7MB
+#10 9.932   gts-0.7.6-h977cf35_4.conda                                        318kB
+#10 9.932   harfbuzz-9.0.0-hfac3d4d_0.conda                                     2MB
+#10 9.932   hdf4-4.2.15-h2a13503_7.conda                                      757kB
+#10 9.932   hdf5-1.14.3-nompi_h2d575fe_109.conda                                4MB
+#10 9.932   icu-73.2-h59595ed_0.conda                                          12MB
+#10 9.932   idna-3.20-pyh5ded981_0.conda                                      179kB
+#10 9.932   imath-3.2.2-hde8ca8f_0.conda                                      160kB
+#10 9.932   jasper-4.2.9-he3c4edf_0.conda                                     683kB
+#10 9.932   jsoncpp-1.9.5-h4bd325d_1.tar.bz2                                  195kB
+#10 9.932   jxrlib-1.1-hd590300_3.conda                                       239kB
+#10 9.932   keyutils-1.6.3-h7cc23a3_1.conda                                   135kB
+#10 9.932   krb5-1.21.3-h659f571_0.conda                                        1MB
+#10 9.932   lame-3.100-h166bdaf_1003.tar.bz2                                  508kB
+#10 9.932   lcms2-2.19.1-h9073bf1_3.conda                                     254kB
+#10 9.932   ld_impl_linux-64-2.46.1-default_hbd61a6d_102.conda                745kB
+#10 9.932   lerc-4.2.0-hdb68285_0.conda                                       271kB
+#10 9.932   libabseil-20240116.2-cxx17_he02047a_1.conda                         1MB
+#10 9.932   libaec-1.1.5-h088129d_0.conda                                      37kB
+#10 9.932   libasprintf-0.25.1-h0e23cf9_2.conda                                53kB
+#10 9.932   libasprintf-devel-0.25.1-h0e23cf9_2.conda                          36kB
+#10 9.932   libass-0.17.1-h8fe9dca_1.conda                                    127kB
+#10 9.932   libblas-3.11.0-11_h4a7cf45_openblas.conda                          18kB
+#10 9.932   libboost-1.82.0-h6fcfa73_6.conda                                    3MB
+#10 9.932   libcap-2.78-h084b8d7_1.conda                                      124kB
+#10 9.932   libcblas-3.11.0-11_h0358290_openblas.conda                         18kB
+#10 9.932   libclang-15.0.7-default_h127d8a8_5.conda                          133kB
+#10 9.932   libclang13-15.0.7-default_h5d6823c_5.conda                         10MB
+#10 9.932   libcups-2.3.3-hb8b1518_5.conda                                      5MB
+#10 9.932   libcurl-8.18.0-h4e3cde8_0.conda                                   463kB
+#10 9.932   libdeflate-1.25-hd45a770_1.conda                                   74kB
+#10 9.932   libdrm-2.4.129-h7cc23a3_0.conda                                   313kB
+#10 9.932   libedit-3.1.20250104-pl5321h373387f_1.conda                       135kB
+#10 9.932   libev-4.33-h280c20c_3.conda                                        43kB
+#10 9.932   libevent-2.1.12-h5348a74_2.conda                                  431kB
+#10 9.932   libexpat-2.5.0-hcb278e6_1.conda                                    78kB
+#10 9.932   libffi-3.4.6-h2dba641_1.conda                                      57kB
+#10 9.932   libflac-1.5.0-he200343_1.conda                                    425kB
+#10 9.932   libfreetype-2.14.3-ha770c72_2.conda                                 8kB
+#10 9.932   libfreetype6-2.14.3-h5e6c136_2.conda                              388kB
+#10 9.932   libgcc-16.2.0-ha9f2e26_6.conda                                      1MB
+#10 9.932   libgcc-ng-16.2.0-h69a702a_6.conda                                  28kB
+#10 9.932   libgd-2.3.3-h119a65a_9.conda                                      224kB
+#10 9.932   libgettextpo-0.25.1-h0e23cf9_2.conda                              187kB
+#10 9.932   libgettextpo-devel-0.25.1-h0e23cf9_2.conda                         38kB
+#10 9.932   libgfortran-16.2.0-h69a702a_6.conda                                28kB
+#10 9.932   libgfortran5-16.2.0-h6b99dfc_6.conda                                3MB
+#10 9.932   libglib-2.86.0-h1fed272_0.conda                                     4MB
+#10 9.932   libglu-9.0.3-h5888daf_1.conda                                     325kB
+#10 9.932   libglvnd-1.7.0-ha4b6fd6_5.conda                                   134kB
+#10 9.932   libgomp-16.2.0-he0feb66_6.conda                                   640kB
+#10 9.932   libhwloc-2.11.2-default_he43201b_1000.conda                         2MB
+#10 9.932   libiconv-1.18-h0cb94f2_3.conda                                    789kB
+#10 9.932   libidn2-2.3.8-hfac485b_1.conda                                    139kB
+#10 9.932   libjpeg-turbo-3.2.0-hb03c661_1.conda                              650kB
+#10 9.932   liblapack-3.11.0-11_h47877c9_openblas.conda                        18kB
+#10 9.932   libllvm15-15.0.7-hb3ce162_4.conda                                  33MB
+#10 9.932   liblzma-5.8.3-hb03c661_1.conda                                    113kB
+#10 9.932   liblzma-devel-5.8.3-hb03c661_1.conda                              492kB
+#10 9.932   libnetcdf-4.9.2-nompi_h135f659_114.conda                          849kB
+#10 9.932   libnghttp2-1.68.1-h74cf4be_1.conda                                650kB
+#10 9.932   libnsl-2.0.1-hb9d3cd8_1.conda                                      34kB
+#10 9.932   libogg-1.3.5-hd0c01bc_1.conda                                     218kB
+#10 9.932   libopenblas-0.3.34-pthreads_hf13c14d_2.conda                        7MB
+#10 9.932   libopengl-1.7.0-ha4b6fd6_5.conda                                   51kB
+#10 9.932   libopenvino-2024.2.0-h2da1b83_1.conda                               5MB
+#10 9.932   libopenvino-auto-batch-plugin-2024.2.0-hb045406_1.conda           110kB
+#10 9.932   libopenvino-auto-plugin-2024.2.0-hb045406_1.conda                 232kB
+#10 9.932   libopenvino-hetero-plugin-2024.2.0-h5c03a75_1.conda               192kB
+#10 9.932   libopenvino-intel-cpu-plugin-2024.2.0-h2da1b83_1.conda             11MB
+#10 9.932   libopenvino-intel-gpu-plugin-2024.2.0-h2da1b83_1.conda              9MB
+#10 9.932   libopenvino-intel-npu-plugin-2024.2.0-he02047a_1.conda            344kB
+#10 9.932   libopenvino-ir-frontend-2024.2.0-h5c03a75_1.conda                 199kB
+#10 9.932   libopenvino-onnx-frontend-2024.2.0-h07e8aee_1.conda                 2MB
+#10 9.932   libopenvino-paddle-frontend-2024.2.0-h07e8aee_1.conda             688kB
+#10 9.932   libopenvino-pytorch-frontend-2024.2.0-he02047a_1.conda              1MB
+#10 9.932   libopenvino-tensorflow-frontend-2024.2.0-h39126c6_1.conda           1MB
+#10 9.932   libopenvino-tensorflow-lite-frontend-2024.2.0-he02047a_1.conda    475kB
+#10 9.932   libopus-1.6.1-hebe6cf0_1.conda                                    330kB
+#10 9.932   libpciaccess-0.19-hb03c661_1.conda                                 30kB
+#10 9.932   libpng-1.6.58-h922cc85_1.conda                                    317kB
+#10 9.932   libpq-16.12-hc183893_0.conda                                        3MB
+#10 9.932   libprotobuf-4.25.3-hd5b35b9_1.conda                                 3MB
+#10 9.932   libraw-0.22.2-h074291d_0.conda                                    743kB
+#10 9.932   librsvg-2.58.4-hc0ffecb_0.conda                                     6MB
+#10 9.932   libsndfile-1.2.2-hc7d488a_2.conda                                 356kB
+#10 9.932   libspnav-1.1-h4ab18f5_2.conda                                      93kB
+#10 9.932   libsqlite-3.53.4-h0737f62_1.conda                                 969kB
+#10 9.932   libssh2-1.11.1-h6154650_1.conda                                   306kB
+#10 9.932   libstdcxx-16.2.0-h934c35e_6.conda                                   7MB
+#10 9.932   libstdcxx-ng-16.2.0-hdf11a46_6.conda                               29kB
+#10 9.932   libsystemd0-262-h26e0ef7_0.conda                                  573kB
+#10 9.932   libtasn1-4.21.0-hb03c661_1.conda                                  119kB
+#10 9.932   libtheora-1.1.1-h4ab18f5_1006.conda                               329kB
+#10 9.932   libtiff-4.7.2-hcc2c06a_1.conda                                    460kB
+#10 9.932   libunistring-0.9.10-h7f98852_0.tar.bz2                              1MB
+#10 9.932   libuuid-2.42.4-hcfc3c73_0.conda                                    34kB
+#10 9.932   libva-2.21.0-h4ab18f5_2.conda                                     190kB
+#10 9.932   libvorbis-1.3.7-h54a6638_2.conda                                  286kB
+#10 9.932   libvpx-1.14.1-hac33072_0.conda                                      1MB
+#10 9.932   libwebp-1.6.0-hb3daedd_2.conda                                     93kB
+#10 9.932   libwebp-base-1.6.0-hd42ef1d_1.conda                               428kB
+#10 9.932   libxcb-1.15-h0b41bf4_0.conda                                      384kB
+#10 9.932   libxcrypt-4.4.38-h280c20c_0.conda                                 102kB
+#10 9.932   libxkbcommon-1.7.0-h662e7e4_0.conda                               594kB
+#10 9.932   libxml2-2.12.7-h4c95cb1_3.conda                                   706kB
+#10 9.932   libxslt-1.1.39-h76b75d6_0.conda                                   254kB
+#10 9.932   libzip-1.11.4-h6008cf6_0.conda                                    113kB
+#10 9.932   libzlib-1.3.2-h25fd6f3_3.conda                                     64kB
+#10 9.932   loguru-0.7.3-pyh707e725_0.conda                                    60kB
+#10 9.932   lz4-c-1.9.4-hcb278e6_0.conda                                      143kB
+#10 9.932   mpg123-1.32.9-h8142553_0.conda                                    487kB
+#10 9.932   msgpack-python-1.2.2-py311h4c6fd42_2.conda                        114kB
+#10 9.932   multidict-6.7.1-py311h3778330_0.conda                             101kB
+#10 9.932   mysql-common-8.0.33-hf1915f5_6.conda                              753kB
+#10 9.932   mysql-libs-8.0.33-hca2cd23_6.conda                                  2MB
+#10 9.932   ncurses-6.6-hdb14827_1.conda                                      911kB
+#10 9.932   nettle-3.9.1-h7ab15ed_0.conda                                       1MB
+#10 9.932   nlohmann_json-3.12.0-h54a6638_2.conda                             136kB
+#10 9.932   nspr-4.40-h29cc59b_0.conda                                        231kB
+#10 9.932   nss-3.118-h445c969_0.conda                                          2MB
+#10 9.932   numpy-2.4.6-py311h2e04523_0.conda                                   9MB
+#10 9.932   occt-7.7.2-all_h4c9f3c6_201.conda                                  28MB
+#10 9.932   ocl-icd-2.3.4-hb03c661_1.conda                                    110kB
+#10 9.932   opencl-headers-2025.06.13-hecca717_0.conda                         56kB
+#10 9.932   openexr-3.4.15-ha9edf89_0.conda                                     1MB
+#10 9.932   openh264-2.4.1-h59595ed_0.conda                                   735kB
+#10 9.932   openjpeg-2.5.4-heb1ab33_2.conda                                   391kB
+#10 9.932   openjph-0.31.0-h8d634f6_0.conda                                   295kB
+#10 9.932   openssl-3.6.4-h781a0a9_0.conda                                      3MB
+#10 9.932   p11-kit-0.24.1-hc5aa10d_0.tar.bz2                                   5MB
+#10 9.932   packaging-26.3-pyhc364b38_0.conda                                 116kB
+#10 9.932   pango-1.54.0-h4c5309f_1.conda                                     447kB
+#10 9.932   pcl-1.13.1-h4836831_3.conda                                        20MB
+#10 9.932   pcre2-10.46-h1321c63_0.conda                                        1MB
+#10 9.932   pip-26.2.1-pyh8b19718_0.conda                                       1MB
+#10 9.932   pivy-0.6.8-py311h4dd048b_2.tar.bz2                                  3MB
+#10 9.932   pixman-0.46.4-h54a6638_3.conda                                    377kB
+#10 9.932   ply-3.11-pyhd8ed1ab_3.conda                                        49kB
+#10 9.932   proj-9.3.1-h1d62c97_0.conda                                         3MB
+#10 9.932   propcache-0.5.2-py311h3778330_0.conda                              51kB
+#10 9.932   pthread-stubs-0.4-h7cc23a3_1004.conda                              10kB
+#10 9.932   pugixml-1.14-h59595ed_0.conda                                     115kB
+#10 9.932   pulseaudio-client-16.1-hb77b528_5.conda                           755kB
+#10 9.932   pydantic-2.13.4-pyhcf101f3_0.conda                                347kB
+#10 9.932   pydantic-core-2.46.4-py311h902ca64_0.conda                          2MB
+#10 9.932   pyside2-5.15.8-py311h1cd374f_4.conda                               13MB
+#10 9.932   python-3.11.8-hab00c5b_0_cpython.conda                             31MB
+#10 9.932   python_abi-3.11-9_cp311.conda                                       7kB
+#10 9.932   pyyaml-6.0.3-py311h3778330_1.conda                                206kB
+#10 9.932   qhull-2020.2-h434a139_5.conda                                     553kB
+#10 9.932   qt-5.15.8-hf11cfaa_0.conda                                         17kB
+#10 9.932   qt-main-5.15.8-h5810be5_19.conda                                   61MB
+#10 9.932   qt-webengine-5.15.8-h7517aa4_5.conda                               58MB
+#10 9.932   rapidjson-1.1.0.post20250205-h54a6638_0.conda                     156kB
+#10 9.932   readline-8.3-hd6e31c0_1.conda                                     349kB
+#10 9.932   scipy-1.17.1-py311hbe70eeb_1.conda                                 17MB
+#10 9.932   setuptools-84.0.0-pyh332efcf_0.conda                              524kB
+#10 9.932   six-1.17.0-pyhe01879c_1.conda                                      18kB
+#10 9.932   smesh-9.9.0.0-h31ffc25_8.conda                                      5MB
+#10 9.932   snappy-1.2.2-h34e00bb_2.conda                                      46kB
+#10 9.932   soqt-1.6.2-h154535a_2.conda                                       315kB
+#10 9.932   sqlite-3.53.4-h6e79ffa_1.conda                                    206kB
+#10 9.932   svt-av1-2.1.0-hac33072_0.conda                                      3MB
+#10 9.932   tbb-2022.1.0-h4ce085d_0.conda                                     180kB
+#10 9.932   tbb-devel-2022.1.0-h1f99690_0.conda                                 1MB
+#10 9.932   tk-8.6.13-noxft_hd72426e_102.conda                                  3MB
+#10 9.932   typing-extensions-4.16.0-h69aa097_0.conda                          94kB
+#10 9.932   typing-inspection-0.4.4-pyhcf101f3_0.conda                         21kB
+#10 9.932   typing_extensions-4.16.0-pyhcf101f3_0.conda                        53kB
+#10 9.932   tzdata-2026c-h151e31d_0.conda                                     119kB
+#10 9.932   utfcpp-4.09-ha770c72_0.conda                                       14kB
+#10 9.932   vtk-9.2.6-qt_py311h1234567_223.conda                               20kB
+#10 9.932   vtk-base-9.2.6-qt_py311h1234567_223.conda                          42MB
+#10 9.932   vtk-io-ffmpeg-9.2.6-qt_py311h1234567_223.conda                     78kB
+#10 9.932   wheel-0.48.0-pyhd8ed1ab_0.conda                                    35kB
+#10 9.932   wslink-2.5.7-pyhd8ed1ab_0.conda                                    37kB
+#10 9.932   x264-1!164.3095-h7cc23a3_3.conda                                  707kB
+#10 9.932   x265-3.5-h73f68a7_4.conda                                           2MB
+#10 9.932   xcb-util-0.4.0-hd590300_1.conda                                    20kB
+#10 9.932   xcb-util-image-0.4.0-h8ee46fc_1.conda                              24kB
+#10 9.932   xcb-util-keysyms-0.4.0-h8ee46fc_1.conda                            14kB
+#10 9.932   xcb-util-renderutil-0.3.9-hd590300_1.conda                         17kB
+#10 9.932   xcb-util-wm-0.4.1-h8ee46fc_1.conda                                 52kB
+#10 9.932   xerces-c-3.2.5-hac6953d_0.conda                                     2MB
+#10 9.932   xkeyboard-config-2.42-h4ab18f5_0.conda                            389kB
+#10 9.932   xorg-compositeproto-0.4.2-hb9d3cd8_1002.conda                      15kB
+#10 9.932   xorg-damageproto-1.2.1-hb9d3cd8_1003.conda                         28kB
+#10 9.932   xorg-fixesproto-5.0-hb9d3cd8_1003.conda                            11kB
+#10 9.932   xorg-inputproto-2.3.2-hb9d3cd8_1003.conda                          22kB
+#10 9.932   xorg-kbproto-1.0.7-hb9d3cd8_1003.conda                             30kB
+#10 9.932   xorg-libice-1.1.2-h280c20c_0.conda                                 63kB
+#10 9.932   xorg-libsm-1.2.6-h0d788c3_1.conda                                  31kB
+#10 9.932   xorg-libx11-1.8.9-h8ee46fc_0.conda                                828kB
+#10 9.932   xorg-libxau-1.0.12-h7cc23a3_2.conda                                19kB
+#10 9.932   xorg-libxcomposite-0.4.6-h0b41bf4_1.conda                          13kB
+#10 9.932   xorg-libxdamage-1.1.5-h7f98852_1.tar.bz2                           12kB
+#10 9.932   xorg-libxdmcp-1.1.5-h7cc23a3_2.conda                               23kB
+#10 9.932   xorg-libxext-1.3.4-h0b41bf4_2.conda                                50kB
+#10 9.932   xorg-libxfixes-5.0.3-h7f98852_1004.tar.bz2                         18kB
+#10 9.932   xorg-libxi-1.7.10-h4bc722e_1.conda                                 47kB
+#10 9.932   xorg-libxmu-1.1.3-h4ab18f5_1.conda                                 89kB
+#10 9.932   xorg-libxrandr-1.5.2-h7f98852_1.tar.bz2                            30kB
+#10 9.932   xorg-libxrender-0.9.11-hd590300_0.conda                            38kB
+#10 9.932   xorg-libxt-1.3.0-hd590300_1.conda                                 379kB
+#10 9.932   xorg-libxtst-1.2.5-h4bc722e_0.conda                                33kB
+#10 9.932   xorg-randrproto-1.5.0-hb9d3cd8_1002.conda                          36kB
+#10 9.932   xorg-recordproto-1.14.2-hb9d3cd8_1003.conda                        10kB
+#10 9.932   xorg-renderproto-0.11.1-hb9d3cd8_1003.conda                        12kB
+#10 9.932   xorg-util-macros-1.20.2-ha770c72_2.conda                           46kB
+#10 9.932   xorg-xextproto-7.3.0-hb9d3cd8_1004.conda                           31kB
+#10 9.932   xorg-xf86vidmodeproto-2.3.1-hb9d3cd8_1005.conda                    26kB
+#10 9.932   xorg-xproto-7.0.31-hb9d3cd8_1008.conda                             73kB
+#10 9.932   xz-5.8.3-ha02ee65_1.conda                                          24kB
+#10 9.932   xz-gpl-tools-5.8.3-ha02ee65_1.conda                                40kB
+#10 9.932   xz-tools-5.8.3-hb03c661_1.conda                                    96kB
+#10 9.932   yaml-0.2.5-hebe6cf0_3.conda                                        85kB
+#10 9.932   yarl-1.24.5-py311h3778330_0.conda                                 173kB
+#10 9.932   zlib-1.3.2-h25fd6f3_3.conda                                        96kB
+#10 9.932   zstd-1.5.7-hb78ec9c_7.conda                                       601kB
+#10 9.932 
+#10 9.932   /root/.mamba/pkgs
+#10 9.932 ───────────────────────────────────────────────────────────────────────────
+#10 9.932 
+#10 9.932 
+#10 9.932   
+#10 9.932 ───────────────────────────────────────────────────────────────────────────
+#10 9.932 
+#10 9.932   Total size:                                                       631MB
+#10 9.932 Cleaning tarballs..
+#10 9.993 Cleaning packages..
+#10 DONE 10.4s
+
+#11 [stage-0  4/14] RUN apt-get update  && apt-get install -y --no-install-recommends         libgl1 libxrender1 libxext6 libsm6 libice6 xvfb xauth  && apt-get clean && rm -rf /var/lib/apt/lists/*
+#11 0.819 Get:1 http://deb.debian.org/debian bookworm InRelease [151 kB]
+#11 0.874 Get:2 http://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
+#11 0.882 Get:3 http://deb.debian.org/debian-security bookworm-security InRelease [34.8 kB]
+#11 0.950 Get:4 http://deb.debian.org/debian bookworm/main amd64 Packages [8790 kB]
+#11 1.011 Get:5 http://deb.debian.org/debian bookworm-updates/main amd64 Packages [6924 B]
+#11 1.019 Get:6 http://deb.debian.org/debian-security bookworm-security/main amd64 Packages [388 kB]
+#11 1.609 Fetched 9427 kB in 1s (11.5 MB/s)
+#11 1.609 Reading package lists...
+#11 1.924 Reading package lists...
+#11 2.240 Building dependency tree...
+#11 2.335 Reading state information...
+#11 2.410 The following additional packages will be installed:
+#11 2.410   libbrotli1 libbsd0 libdrm-amdgpu1 libdrm-common libdrm-intel1
+#11 2.410   libdrm-nouveau2 libdrm-radeon1 libdrm2 libedit2 libelf1 libexpat1
+#11 2.410   libfontenc1 libfreetype6 libgl1-mesa-dri libglapi-mesa libglvnd0
+#11 2.410   libglx-mesa0 libglx0 libicu72 libllvm15 libpciaccess0 libpixman-1-0
+#11 2.410   libpng16-16 libsensors-config libsensors5 libunwind8 libx11-6 libx11-data
+#11 2.410   libx11-xcb1 libxau6 libxaw7 libxcb-dri2-0 libxcb-dri3-0 libxcb-glx0
+#11 2.410   libxcb-present0 libxcb-randr0 libxcb-shm0 libxcb-sync1 libxcb-xfixes0
+#11 2.410   libxcb1 libxdmcp6 libxfixes3 libxfont2 libxkbfile1 libxml2 libxmu6 libxmuu1
+#11 2.410   libxpm4 libxrandr2 libxshmfence1 libxt6 libxxf86vm1 libz3-4 x11-common
+#11 2.410   x11-xkb-utils xkb-data xserver-common
+#11 2.410 Suggested packages:
+#11 2.410   pciutils lm-sensors
+#11 2.410 Recommended packages:
+#11 2.410   xfonts-base
+#11 2.558 The following NEW packages will be installed:
+#11 2.558   libbrotli1 libbsd0 libdrm-amdgpu1 libdrm-common libdrm-intel1
+#11 2.558   libdrm-nouveau2 libdrm-radeon1 libdrm2 libedit2 libelf1 libexpat1
+#11 2.558   libfontenc1 libfreetype6 libgl1 libgl1-mesa-dri libglapi-mesa libglvnd0
+#11 2.558   libglx-mesa0 libglx0 libice6 libicu72 libllvm15 libpciaccess0 libpixman-1-0
+#11 2.558   libpng16-16 libsensors-config libsensors5 libsm6 libunwind8 libx11-6
+#11 2.558   libx11-data libx11-xcb1 libxau6 libxaw7 libxcb-dri2-0 libxcb-dri3-0
+#11 2.558   libxcb-glx0 libxcb-present0 libxcb-randr0 libxcb-shm0 libxcb-sync1
+#11 2.558   libxcb-xfixes0 libxcb1 libxdmcp6 libxext6 libxfixes3 libxfont2 libxkbfile1
+#11 2.558   libxml2 libxmu6 libxmuu1 libxpm4 libxrandr2 libxrender1 libxshmfence1 libxt6
+#11 2.558   libxxf86vm1 libz3-4 x11-common x11-xkb-utils xauth xkb-data xserver-common
+#11 2.558   xvfb
+#11 2.594 0 upgraded, 64 newly installed, 0 to remove and 45 not upgraded.
+#11 2.594 Need to get 60.4 MB of archives.
+#11 2.594 After this operation, 237 MB of additional disk space will be used.
+#11 2.594 Get:1 http://deb.debian.org/debian-security bookworm-security/main amd64 libbrotli1 amd64 1.0.9-2+deb12u1 [275 kB]
+#11 2.621 Get:2 http://deb.debian.org/debian bookworm/main amd64 libbsd0 amd64 0.11.7-2 [117 kB]
+#11 2.622 Get:3 http://deb.debian.org/debian bookworm/main amd64 libdrm-common all 2.4.114-1 [7112 B]
+#11 2.622 Get:4 http://deb.debian.org/debian bookworm/main amd64 libdrm2 amd64 2.4.114-1+b1 [37.5 kB]
+#11 2.623 Get:5 http://deb.debian.org/debian bookworm/main amd64 libdrm-amdgpu1 amd64 2.4.114-1+b1 [20.9 kB]
+#11 2.624 Get:6 http://deb.debian.org/debian bookworm/main amd64 libpciaccess0 amd64 0.17-2 [51.4 kB]
+#11 2.624 Get:7 http://deb.debian.org/debian bookworm/main amd64 libdrm-intel1 amd64 2.4.114-1+b1 [64.0 kB]
+#11 2.625 Get:8 http://deb.debian.org/debian bookworm/main amd64 libdrm-nouveau2 amd64 2.4.114-1+b1 [19.1 kB]
+#11 2.628 Get:9 http://deb.debian.org/debian bookworm/main amd64 libdrm-radeon1 amd64 2.4.114-1+b1 [21.8 kB]
+#11 2.628 Get:10 http://deb.debian.org/debian bookworm/main amd64 libedit2 amd64 3.1-20221030-2 [93.0 kB]
+#11 2.629 Get:11 http://deb.debian.org/debian bookworm/main amd64 libelf1 amd64 0.188-2.1 [174 kB]
+#11 2.636 Get:12 http://deb.debian.org/debian-security bookworm-security/main amd64 libexpat1 amd64 2.5.0-1+deb12u6 [111 kB]
+#11 2.637 Get:13 http://deb.debian.org/debian bookworm/main amd64 libfontenc1 amd64 1:1.1.4-1 [24.3 kB]
+#11 2.637 Get:14 http://deb.debian.org/debian-security bookworm-security/main amd64 libpng16-16 amd64 1.6.39-2+deb12u6 [277 kB]
+#11 2.639 Get:15 http://deb.debian.org/debian bookworm/main amd64 libfreetype6 amd64 2.12.1+dfsg-5+deb12u4 [398 kB]
+#11 2.641 Get:16 http://deb.debian.org/debian bookworm/main amd64 libglvnd0 amd64 1.6.0-1 [51.8 kB]
+#11 2.641 Get:17 http://deb.debian.org/debian bookworm/main amd64 libxau6 amd64 1:1.0.9-1 [19.7 kB]
+#11 2.643 Get:18 http://deb.debian.org/debian bookworm/main amd64 libxdmcp6 amd64 1:1.1.2-3 [26.3 kB]
+#11 2.644 Get:19 http://deb.debian.org/debian bookworm/main amd64 libxcb1 amd64 1.15-1 [144 kB]
+#11 2.645 Get:20 http://deb.debian.org/debian bookworm/main amd64 libx11-data all 2:1.8.4-2+deb12u2 [292 kB]
+#11 2.647 Get:21 http://deb.debian.org/debian bookworm/main amd64 libx11-6 amd64 2:1.8.4-2+deb12u2 [760 kB]
+#11 2.651 Get:22 http://deb.debian.org/debian bookworm/main amd64 libglapi-mesa amd64 22.3.6-1+deb12u2 [35.9 kB]
+#11 2.654 Get:23 http://deb.debian.org/debian bookworm/main amd64 libx11-xcb1 amd64 2:1.8.4-2+deb12u2 [192 kB]
+#11 2.654 Get:24 http://deb.debian.org/debian bookworm/main amd64 libxcb-dri2-0 amd64 1.15-1 [107 kB]
+#11 2.655 Get:25 http://deb.debian.org/debian bookworm/main amd64 libxcb-dri3-0 amd64 1.15-1 [107 kB]
+#11 2.656 Get:26 http://deb.debian.org/debian bookworm/main amd64 libxcb-glx0 amd64 1.15-1 [122 kB]
+#11 2.656 Get:27 http://deb.debian.org/debian bookworm/main amd64 libxcb-present0 amd64 1.15-1 [105 kB]
+#11 2.658 Get:28 http://deb.debian.org/debian bookworm/main amd64 libxcb-randr0 amd64 1.15-1 [117 kB]
+#11 2.660 Get:29 http://deb.debian.org/debian bookworm/main amd64 libxcb-shm0 amd64 1.15-1 [105 kB]
+#11 2.660 Get:30 http://deb.debian.org/debian bookworm/main amd64 libxcb-sync1 amd64 1.15-1 [109 kB]
+#11 2.661 Get:31 http://deb.debian.org/debian bookworm/main amd64 libxcb-xfixes0 amd64 1.15-1 [109 kB]
+#11 2.666 Get:32 http://deb.debian.org/debian bookworm/main amd64 libxext6 amd64 2:1.3.4-1+b1 [52.9 kB]
+#11 2.666 Get:33 http://deb.debian.org/debian bookworm/main amd64 libxfixes3 amd64 1:6.0.0-2 [22.7 kB]
+#11 2.667 Get:34 http://deb.debian.org/debian bookworm/main amd64 libxshmfence1 amd64 1.3-1 [8820 B]
+#11 2.667 Get:35 http://deb.debian.org/debian bookworm/main amd64 libxxf86vm1 amd64 1:1.1.4-1+b2 [20.8 kB]
+#11 2.675 Get:36 http://deb.debian.org/debian bookworm/main amd64 libicu72 amd64 72.1-3+deb12u1 [9376 kB]
+#11 2.718 Get:37 http://deb.debian.org/debian bookworm/main amd64 libxml2 amd64 2.9.14+dfsg-1.3~deb12u6 [689 kB]
+#11 2.721 Get:38 http://deb.debian.org/debian bookworm/main amd64 libz3-4 amd64 4.8.12-3.1 [7216 kB]
+#11 2.748 Get:39 http://deb.debian.org/debian bookworm/main amd64 libllvm15 amd64 1:15.0.6-4+b1 [23.1 MB]
+#11 2.814 Get:40 http://deb.debian.org/debian bookworm/main amd64 libsensors-config all 1:3.6.0-7.1 [14.3 kB]
+#11 2.814 Get:41 http://deb.debian.org/debian bookworm/main amd64 libsensors5 amd64 1:3.6.0-7.1 [34.2 kB]
+#11 2.815 Get:42 http://deb.debian.org/debian bookworm/main amd64 libgl1-mesa-dri amd64 22.3.6-1+deb12u2 [7240 kB]
+#11 2.834 Get:43 http://deb.debian.org/debian bookworm/main amd64 libglx-mesa0 amd64 22.3.6-1+deb12u2 [148 kB]
+#11 2.835 Get:44 http://deb.debian.org/debian bookworm/main amd64 libglx0 amd64 1.6.0-1 [34.4 kB]
+#11 2.835 Get:45 http://deb.debian.org/debian bookworm/main amd64 libgl1 amd64 1.6.0-1 [88.4 kB]
+#11 2.835 Get:46 http://deb.debian.org/debian bookworm/main amd64 x11-common all 1:7.7+23 [252 kB]
+#11 2.836 Get:47 http://deb.debian.org/debian bookworm/main amd64 libice6 amd64 2:1.0.10-1 [58.5 kB]
+#11 2.837 Get:48 http://deb.debian.org/debian bookworm/main amd64 libpixman-1-0 amd64 0.42.2-1 [546 kB]
+#11 2.837 Get:49 http://deb.debian.org/debian bookworm/main amd64 libsm6 amd64 2:1.2.3-1 [35.1 kB]
+#11 2.838 Get:50 http://deb.debian.org/debian bookworm/main amd64 libunwind8 amd64 1.6.2-3 [51.2 kB]
+#11 2.838 Get:51 http://deb.debian.org/debian bookworm/main amd64 libxt6 amd64 1:1.2.1-1.1 [186 kB]
+#11 2.843 Get:52 http://deb.debian.org/debian bookworm/main amd64 libxmu6 amd64 2:1.1.3-3 [60.1 kB]
+#11 2.850 Get:53 http://deb.debian.org/debian bookworm/main amd64 libxpm4 amd64 1:3.5.12-1.1+deb12u1 [48.6 kB]
+#11 2.851 Get:54 http://deb.debian.org/debian bookworm/main amd64 libxaw7 amd64 2:1.0.14-1 [201 kB]
+#11 2.852 Get:55 http://deb.debian.org/debian-security bookworm-security/main amd64 libxfont2 amd64 1:2.0.6-1+deb12u1 [132 kB]
+#11 2.852 Get:56 http://deb.debian.org/debian bookworm/main amd64 libxkbfile1 amd64 1:1.1.0-1 [75.2 kB]
+#11 2.853 Get:57 http://deb.debian.org/debian bookworm/main amd64 libxmuu1 amd64 2:1.1.3-3 [23.9 kB]
+#11 2.853 Get:58 http://deb.debian.org/debian bookworm/main amd64 libxrender1 amd64 1:0.9.10-1.1 [33.2 kB]
+#11 2.854 Get:59 http://deb.debian.org/debian bookworm/main amd64 libxrandr2 amd64 2:1.5.2-2+b1 [39.2 kB]
+#11 2.863 Get:60 http://deb.debian.org/debian bookworm/main amd64 x11-xkb-utils amd64 7.7+7 [165 kB]
+#11 2.865 Get:61 http://deb.debian.org/debian bookworm/main amd64 xauth amd64 1:1.1.2-1 [36.0 kB]
+#11 2.866 Get:62 http://deb.debian.org/debian bookworm/main amd64 xkb-data all 2.35.1-1 [764 kB]
+#11 2.870 Get:63 http://deb.debian.org/debian-security bookworm-security/main amd64 xserver-common all 2:21.1.7-3+deb12u13 [2384 kB]
+#11 2.875 Get:64 http://deb.debian.org/debian-security bookworm-security/main amd64 xvfb amd64 2:21.1.7-3+deb12u13 [3154 kB]
+#11 3.088 debconf: delaying package configuration, since apt-utils is not installed
+#11 3.113 Fetched 60.4 MB in 0s (189 MB/s)
+#11 3.139 Selecting previously unselected package libbrotli1:amd64.
+#11 3.139 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 6089 files and directories currently installed.)
+#11 3.205 Preparing to unpack .../00-libbrotli1_1.0.9-2+deb12u1_amd64.deb ...
+#11 3.207 Unpacking libbrotli1:amd64 (1.0.9-2+deb12u1) ...
+#11 3.234 Selecting previously unselected package libbsd0:amd64.
+#11 3.234 Preparing to unpack .../01-libbsd0_0.11.7-2_amd64.deb ...
+#11 3.235 Unpacking libbsd0:amd64 (0.11.7-2) ...
+#11 3.251 Selecting previously unselected package libdrm-common.
+#11 3.252 Preparing to unpack .../02-libdrm-common_2.4.114-1_all.deb ...
+#11 3.252 Unpacking libdrm-common (2.4.114-1) ...
+#11 3.263 Selecting previously unselected package libdrm2:amd64.
+#11 3.263 Preparing to unpack .../03-libdrm2_2.4.114-1+b1_amd64.deb ...
+#11 3.264 Unpacking libdrm2:amd64 (2.4.114-1+b1) ...
+#11 3.276 Selecting previously unselected package libdrm-amdgpu1:amd64.
+#11 3.276 Preparing to unpack .../04-libdrm-amdgpu1_2.4.114-1+b1_amd64.deb ...
+#11 3.277 Unpacking libdrm-amdgpu1:amd64 (2.4.114-1+b1) ...
+#11 3.288 Selecting previously unselected package libpciaccess0:amd64.
+#11 3.289 Preparing to unpack .../05-libpciaccess0_0.17-2_amd64.deb ...
+#11 3.289 Unpacking libpciaccess0:amd64 (0.17-2) ...
+#11 3.302 Selecting previously unselected package libdrm-intel1:amd64.
+#11 3.302 Preparing to unpack .../06-libdrm-intel1_2.4.114-1+b1_amd64.deb ...
+#11 3.303 Unpacking libdrm-intel1:amd64 (2.4.114-1+b1) ...
+#11 3.315 Selecting previously unselected package libdrm-nouveau2:amd64.
+#11 3.316 Preparing to unpack .../07-libdrm-nouveau2_2.4.114-1+b1_amd64.deb ...
+#11 3.317 Unpacking libdrm-nouveau2:amd64 (2.4.114-1+b1) ...
+#11 3.328 Selecting previously unselected package libdrm-radeon1:amd64.
+#11 3.328 Preparing to unpack .../08-libdrm-radeon1_2.4.114-1+b1_amd64.deb ...
+#11 3.329 Unpacking libdrm-radeon1:amd64 (2.4.114-1+b1) ...
+#11 3.339 Selecting previously unselected package libedit2:amd64.
+#11 3.340 Preparing to unpack .../09-libedit2_3.1-20221030-2_amd64.deb ...
+#11 3.341 Unpacking libedit2:amd64 (3.1-20221030-2) ...
+#11 3.355 Selecting previously unselected package libelf1:amd64.
+#11 3.356 Preparing to unpack .../10-libelf1_0.188-2.1_amd64.deb ...
+#11 3.356 Unpacking libelf1:amd64 (0.188-2.1) ...
+#11 3.375 Selecting previously unselected package libexpat1:amd64.
+#11 3.376 Preparing to unpack .../11-libexpat1_2.5.0-1+deb12u6_amd64.deb ...
+#11 3.376 Unpacking libexpat1:amd64 (2.5.0-1+deb12u6) ...
+#11 3.392 Selecting previously unselected package libfontenc1:amd64.
+#11 3.392 Preparing to unpack .../12-libfontenc1_1%3a1.1.4-1_amd64.deb ...
+#11 3.393 Unpacking libfontenc1:amd64 (1:1.1.4-1) ...
+#11 3.403 Selecting previously unselected package libpng16-16:amd64.
+#11 3.404 Preparing to unpack .../13-libpng16-16_1.6.39-2+deb12u6_amd64.deb ...
+#11 3.405 Unpacking libpng16-16:amd64 (1.6.39-2+deb12u6) ...
+#11 3.425 Selecting previously unselected package libfreetype6:amd64.
+#11 3.426 Preparing to unpack .../14-libfreetype6_2.12.1+dfsg-5+deb12u4_amd64.deb ...
+#11 3.427 Unpacking libfreetype6:amd64 (2.12.1+dfsg-5+deb12u4) ...
+#11 3.455 Selecting previously unselected package libglvnd0:amd64.
+#11 3.456 Preparing to unpack .../15-libglvnd0_1.6.0-1_amd64.deb ...
+#11 3.457 Unpacking libglvnd0:amd64 (1.6.0-1) ...
+#11 3.471 Selecting previously unselected package libxau6:amd64.
+#11 3.472 Preparing to unpack .../16-libxau6_1%3a1.0.9-1_amd64.deb ...
+#11 3.473 Unpacking libxau6:amd64 (1:1.0.9-1) ...
+#11 3.483 Selecting previously unselected package libxdmcp6:amd64.
+#11 3.484 Preparing to unpack .../17-libxdmcp6_1%3a1.1.2-3_amd64.deb ...
+#11 3.485 Unpacking libxdmcp6:amd64 (1:1.1.2-3) ...
+#11 3.497 Selecting previously unselected package libxcb1:amd64.
+#11 3.498 Preparing to unpack .../18-libxcb1_1.15-1_amd64.deb ...
+#11 3.498 Unpacking libxcb1:amd64 (1.15-1) ...
+#11 3.510 Selecting previously unselected package libx11-data.
+#11 3.511 Preparing to unpack .../19-libx11-data_2%3a1.8.4-2+deb12u2_all.deb ...
+#11 3.512 Unpacking libx11-data (2:1.8.4-2+deb12u2) ...
+#11 3.534 Selecting previously unselected package libx11-6:amd64.
+#11 3.535 Preparing to unpack .../20-libx11-6_2%3a1.8.4-2+deb12u2_amd64.deb ...
+#11 3.535 Unpacking libx11-6:amd64 (2:1.8.4-2+deb12u2) ...
+#11 3.577 Selecting previously unselected package libglapi-mesa:amd64.
+#11 3.578 Preparing to unpack .../21-libglapi-mesa_22.3.6-1+deb12u2_amd64.deb ...
+#11 3.578 Unpacking libglapi-mesa:amd64 (22.3.6-1+deb12u2) ...
+#11 3.591 Selecting previously unselected package libx11-xcb1:amd64.
+#11 3.592 Preparing to unpack .../22-libx11-xcb1_2%3a1.8.4-2+deb12u2_amd64.deb ...
+#11 3.592 Unpacking libx11-xcb1:amd64 (2:1.8.4-2+deb12u2) ...
+#11 3.607 Selecting previously unselected package libxcb-dri2-0:amd64.
+#11 3.607 Preparing to unpack .../23-libxcb-dri2-0_1.15-1_amd64.deb ...
+#11 3.608 Unpacking libxcb-dri2-0:amd64 (1.15-1) ...
+#11 3.623 Selecting previously unselected package libxcb-dri3-0:amd64.
+#11 3.624 Preparing to unpack .../24-libxcb-dri3-0_1.15-1_amd64.deb ...
+#11 3.625 Unpacking libxcb-dri3-0:amd64 (1.15-1) ...
+#11 3.640 Selecting previously unselected package libxcb-glx0:amd64.
+#11 3.641 Preparing to unpack .../25-libxcb-glx0_1.15-1_amd64.deb ...
+#11 3.641 Unpacking libxcb-glx0:amd64 (1.15-1) ...
+#11 3.658 Selecting previously unselected package libxcb-present0:amd64.
+#11 3.658 Preparing to unpack .../26-libxcb-present0_1.15-1_amd64.deb ...
+#11 3.659 Unpacking libxcb-present0:amd64 (1.15-1) ...
+#11 3.674 Selecting previously unselected package libxcb-randr0:amd64.
+#11 3.675 Preparing to unpack .../27-libxcb-randr0_1.15-1_amd64.deb ...
+#11 3.675 Unpacking libxcb-randr0:amd64 (1.15-1) ...
+#11 3.692 Selecting previously unselected package libxcb-shm0:amd64.
+#11 3.692 Preparing to unpack .../28-libxcb-shm0_1.15-1_amd64.deb ...
+#11 3.693 Unpacking libxcb-shm0:amd64 (1.15-1) ...
+#11 3.709 Selecting previously unselected package libxcb-sync1:amd64.
+#11 3.709 Preparing to unpack .../29-libxcb-sync1_1.15-1_amd64.deb ...
+#11 3.710 Unpacking libxcb-sync1:amd64 (1.15-1) ...
+#11 3.725 Selecting previously unselected package libxcb-xfixes0:amd64.
+#11 3.726 Preparing to unpack .../30-libxcb-xfixes0_1.15-1_amd64.deb ...
+#11 3.726 Unpacking libxcb-xfixes0:amd64 (1.15-1) ...
+#11 3.742 Selecting previously unselected package libxext6:amd64.
+#11 3.742 Preparing to unpack .../31-libxext6_2%3a1.3.4-1+b1_amd64.deb ...
+#11 3.743 Unpacking libxext6:amd64 (2:1.3.4-1+b1) ...
+#11 3.754 Selecting previously unselected package libxfixes3:amd64.
+#11 3.755 Preparing to unpack .../32-libxfixes3_1%3a6.0.0-2_amd64.deb ...
+#11 3.755 Unpacking libxfixes3:amd64 (1:6.0.0-2) ...
+#11 3.765 Selecting previously unselected package libxshmfence1:amd64.
+#11 3.766 Preparing to unpack .../33-libxshmfence1_1.3-1_amd64.deb ...
+#11 3.766 Unpacking libxshmfence1:amd64 (1.3-1) ...
+#11 3.775 Selecting previously unselected package libxxf86vm1:amd64.
+#11 3.776 Preparing to unpack .../34-libxxf86vm1_1%3a1.1.4-1+b2_amd64.deb ...
+#11 3.777 Unpacking libxxf86vm1:amd64 (1:1.1.4-1+b2) ...
+#11 3.787 Selecting previously unselected package libicu72:amd64.
+#11 3.787 Preparing to unpack .../35-libicu72_72.1-3+deb12u1_amd64.deb ...
+#11 3.788 Unpacking libicu72:amd64 (72.1-3+deb12u1) ...
+#11 4.123 Selecting previously unselected package libxml2:amd64.
+#11 4.124 Preparing to unpack .../36-libxml2_2.9.14+dfsg-1.3~deb12u6_amd64.deb ...
+#11 4.124 Unpacking libxml2:amd64 (2.9.14+dfsg-1.3~deb12u6) ...
+#11 4.164 Selecting previously unselected package libz3-4:amd64.
+#11 4.164 Preparing to unpack .../37-libz3-4_4.8.12-3.1_amd64.deb ...
+#11 4.165 Unpacking libz3-4:amd64 (4.8.12-3.1) ...
+#11 4.521 Selecting previously unselected package libllvm15:amd64.
+#11 4.521 Preparing to unpack .../38-libllvm15_1%3a15.0.6-4+b1_amd64.deb ...
+#11 4.522 Unpacking libllvm15:amd64 (1:15.0.6-4+b1) ...
+#11 5.022 Selecting previously unselected package libsensors-config.
+#11 5.022 Preparing to unpack .../39-libsensors-config_1%3a3.6.0-7.1_all.deb ...
+#11 5.023 Unpacking libsensors-config (1:3.6.0-7.1) ...
+#11 5.035 Selecting previously unselected package libsensors5:amd64.
+#11 5.036 Preparing to unpack .../40-libsensors5_1%3a3.6.0-7.1_amd64.deb ...
+#11 5.042 Unpacking libsensors5:amd64 (1:3.6.0-7.1) ...
+#11 5.055 Selecting previously unselected package libgl1-mesa-dri:amd64.
+#11 5.056 Preparing to unpack .../41-libgl1-mesa-dri_22.3.6-1+deb12u2_amd64.deb ...
+#11 5.066 Unpacking libgl1-mesa-dri:amd64 (22.3.6-1+deb12u2) ...
+#11 5.415 Selecting previously unselected package libglx-mesa0:amd64.
+#11 5.416 Preparing to unpack .../42-libglx-mesa0_22.3.6-1+deb12u2_amd64.deb ...
+#11 5.417 Unpacking libglx-mesa0:amd64 (22.3.6-1+deb12u2) ...
+#11 5.436 Selecting previously unselected package libglx0:amd64.
+#11 5.437 Preparing to unpack .../43-libglx0_1.6.0-1_amd64.deb ...
+#11 5.437 Unpacking libglx0:amd64 (1.6.0-1) ...
+#11 5.450 Selecting previously unselected package libgl1:amd64.
+#11 5.451 Preparing to unpack .../44-libgl1_1.6.0-1_amd64.deb ...
+#11 5.452 Unpacking libgl1:amd64 (1.6.0-1) ...
+#11 5.467 Selecting previously unselected package x11-common.
+#11 5.468 Preparing to unpack .../45-x11-common_1%3a7.7+23_all.deb ...
+#11 5.469 Unpacking x11-common (1:7.7+23) ...
+#11 5.487 Selecting previously unselected package libice6:amd64.
+#11 5.487 Preparing to unpack .../46-libice6_2%3a1.0.10-1_amd64.deb ...
+#11 5.488 Unpacking libice6:amd64 (2:1.0.10-1) ...
+#11 5.502 Selecting previously unselected package libpixman-1-0:amd64.
+#11 5.503 Preparing to unpack .../47-libpixman-1-0_0.42.2-1_amd64.deb ...
+#11 5.503 Unpacking libpixman-1-0:amd64 (0.42.2-1) ...
+#11 5.529 Selecting previously unselected package libsm6:amd64.
+#11 5.530 Preparing to unpack .../48-libsm6_2%3a1.2.3-1_amd64.deb ...
+#11 5.530 Unpacking libsm6:amd64 (2:1.2.3-1) ...
+#11 5.543 Selecting previously unselected package libunwind8:amd64.
+#11 5.544 Preparing to unpack .../49-libunwind8_1.6.2-3_amd64.deb ...
+#11 5.545 Unpacking libunwind8:amd64 (1.6.2-3) ...
+#11 5.572 Selecting previously unselected package libxt6:amd64.
+#11 5.572 Preparing to unpack .../50-libxt6_1%3a1.2.1-1.1_amd64.deb ...
+#11 5.574 Unpacking libxt6:amd64 (1:1.2.1-1.1) ...
+#11 5.605 Selecting previously unselected package libxmu6:amd64.
+#11 5.606 Preparing to unpack .../51-libxmu6_2%3a1.1.3-3_amd64.deb ...
+#11 5.607 Unpacking libxmu6:amd64 (2:1.1.3-3) ...
+#11 5.621 Selecting previously unselected package libxpm4:amd64.
+#11 5.621 Preparing to unpack .../52-libxpm4_1%3a3.5.12-1.1+deb12u1_amd64.deb ...
+#11 5.622 Unpacking libxpm4:amd64 (1:3.5.12-1.1+deb12u1) ...
+#11 5.635 Selecting previously unselected package libxaw7:amd64.
+#11 5.636 Preparing to unpack .../53-libxaw7_2%3a1.0.14-1_amd64.deb ...
+#11 5.636 Unpacking libxaw7:amd64 (2:1.0.14-1) ...
+#11 5.657 Selecting previously unselected package libxfont2:amd64.
+#11 5.658 Preparing to unpack .../54-libxfont2_1%3a2.0.6-1+deb12u1_amd64.deb ...
+#11 5.658 Unpacking libxfont2:amd64 (1:2.0.6-1+deb12u1) ...
+#11 5.675 Selecting previously unselected package libxkbfile1:amd64.
+#11 5.676 Preparing to unpack .../55-libxkbfile1_1%3a1.1.0-1_amd64.deb ...
+#11 5.676 Unpacking libxkbfile1:amd64 (1:1.1.0-1) ...
+#11 5.690 Selecting previously unselected package libxmuu1:amd64.
+#11 5.691 Preparing to unpack .../56-libxmuu1_2%3a1.1.3-3_amd64.deb ...
+#11 5.691 Unpacking libxmuu1:amd64 (2:1.1.3-3) ...
+#11 5.703 Selecting previously unselected package libxrender1:amd64.
+#11 5.703 Preparing to unpack .../57-libxrender1_1%3a0.9.10-1.1_amd64.deb ...
+#11 5.704 Unpacking libxrender1:amd64 (1:0.9.10-1.1) ...
+#11 5.715 Selecting previously unselected package libxrandr2:amd64.
+#11 5.716 Preparing to unpack .../58-libxrandr2_2%3a1.5.2-2+b1_amd64.deb ...
+#11 5.717 Unpacking libxrandr2:amd64 (2:1.5.2-2+b1) ...
+#11 5.728 Selecting previously unselected package x11-xkb-utils.
+#11 5.729 Preparing to unpack .../59-x11-xkb-utils_7.7+7_amd64.deb ...
+#11 5.730 Unpacking x11-xkb-utils (7.7+7) ...
+#11 5.747 Selecting previously unselected package xauth.
+#11 5.748 Preparing to unpack .../60-xauth_1%3a1.1.2-1_amd64.deb ...
+#11 5.748 Unpacking xauth (1:1.1.2-1) ...
+#11 5.759 Selecting previously unselected package xkb-data.
+#11 5.760 Preparing to unpack .../61-xkb-data_2.35.1-1_all.deb ...
+#11 5.761 Unpacking xkb-data (2.35.1-1) ...
+#11 5.816 Selecting previously unselected package xserver-common.
+#11 5.817 Preparing to unpack .../62-xserver-common_2%3a21.1.7-3+deb12u13_all.deb ...
+#11 5.818 Unpacking xserver-common (2:21.1.7-3+deb12u13) ...
+#11 5.837 Selecting previously unselected package xvfb.
+#11 5.838 Preparing to unpack .../63-xvfb_2%3a21.1.7-3+deb12u13_amd64.deb ...
+#11 5.838 Unpacking xvfb (2:21.1.7-3+deb12u13) ...
+#11 5.897 Setting up libexpat1:amd64 (2.5.0-1+deb12u6) ...
+#11 5.898 Setting up libpixman-1-0:amd64 (0.42.2-1) ...
+#11 5.899 Setting up libpciaccess0:amd64 (0.17-2) ...
+#11 5.901 Setting up libxau6:amd64 (1:1.0.9-1) ...
+#11 5.902 Setting up libicu72:amd64 (72.1-3+deb12u1) ...
+#11 5.903 Setting up libglvnd0:amd64 (1.6.0-1) ...
+#11 5.905 Setting up libbrotli1:amd64 (1.0.9-2+deb12u1) ...
+#11 5.906 Setting up x11-common (1:7.7+23) ...
+#11 5.956 debconf: unable to initialize frontend: Dialog
+#11 5.956 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#11 5.956 debconf: falling back to frontend: Readline
+#11 5.957 debconf: unable to initialize frontend: Readline
+#11 5.957 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC contains: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.36.0 /usr/local/share/perl/5.36.0 /usr/lib/x86_64-linux-gnu/perl5/5.36 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.36 /usr/share/perl/5.36 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 7.)
+#11 5.957 debconf: falling back to frontend: Teletype
+#11 5.976 invoke-rc.d: could not determine current runlevel
+#11 5.980 invoke-rc.d: policy-rc.d denied execution of restart.
+#11 5.983 Setting up libsensors-config (1:3.6.0-7.1) ...
+#11 5.985 Setting up xkb-data (2.35.1-1) ...
+#11 5.986 Setting up libunwind8:amd64 (1.6.2-3) ...
+#11 5.987 Setting up libfontenc1:amd64 (1:1.1.4-1) ...
+#11 5.988 Setting up libz3-4:amd64 (4.8.12-3.1) ...
+#11 5.990 Setting up libx11-data (2:1.8.4-2+deb12u2) ...
+#11 5.991 Setting up libpng16-16:amd64 (1.6.39-2+deb12u6) ...
+#11 5.992 Setting up libsensors5:amd64 (1:3.6.0-7.1) ...
+#11 5.993 Setting up libglapi-mesa:amd64 (22.3.6-1+deb12u2) ...
+#11 5.995 Setting up libxshmfence1:amd64 (1.3-1) ...
+#11 5.996 Setting up libbsd0:amd64 (0.11.7-2) ...
+#11 5.997 Setting up libdrm-common (2.4.114-1) ...
+#11 5.998 Setting up libelf1:amd64 (0.188-2.1) ...
+#11 5.999 Setting up libxml2:amd64 (2.9.14+dfsg-1.3~deb12u6) ...
+#11 6.001 Setting up libice6:amd64 (2:1.0.10-1) ...
+#11 6.002 Setting up libxdmcp6:amd64 (1:1.1.2-3) ...
+#11 6.003 Setting up libxcb1:amd64 (1.15-1) ...
+#11 6.004 Setting up libxcb-xfixes0:amd64 (1.15-1) ...
+#11 6.005 Setting up libxcb-glx0:amd64 (1.15-1) ...
+#11 6.006 Setting up libedit2:amd64 (3.1-20221030-2) ...
+#11 6.008 Setting up libxcb-shm0:amd64 (1.15-1) ...
+#11 6.009 Setting up libxcb-present0:amd64 (1.15-1) ...
+#11 6.010 Setting up libfreetype6:amd64 (2.12.1+dfsg-5+deb12u4) ...
+#11 6.011 Setting up libxcb-sync1:amd64 (1.15-1) ...
+#11 6.012 Setting up libxcb-dri2-0:amd64 (1.15-1) ...
+#11 6.013 Setting up libdrm2:amd64 (2.4.114-1+b1) ...
+#11 6.014 Setting up libxcb-randr0:amd64 (1.15-1) ...
+#11 6.015 Setting up libllvm15:amd64 (1:15.0.6-4+b1) ...
+#11 6.016 Setting up libx11-6:amd64 (2:1.8.4-2+deb12u2) ...
+#11 6.017 Setting up libxkbfile1:amd64 (1:1.1.0-1) ...
+#11 6.019 Setting up libsm6:amd64 (2:1.2.3-1) ...
+#11 6.020 Setting up libxfont2:amd64 (1:2.0.6-1+deb12u1) ...
+#11 6.021 Setting up libxmuu1:amd64 (2:1.1.3-3) ...
+#11 6.022 Setting up libdrm-amdgpu1:amd64 (2.4.114-1+b1) ...
+#11 6.023 Setting up libxcb-dri3-0:amd64 (1.15-1) ...
+#11 6.026 Setting up libx11-xcb1:amd64 (2:1.8.4-2+deb12u2) ...
+#11 6.027 Setting up libdrm-nouveau2:amd64 (2.4.114-1+b1) ...
+#11 6.028 Setting up libxpm4:amd64 (1:3.5.12-1.1+deb12u1) ...
+#11 6.029 Setting up libxrender1:amd64 (1:0.9.10-1.1) ...
+#11 6.030 Setting up libdrm-radeon1:amd64 (2.4.114-1+b1) ...
+#11 6.031 Setting up libdrm-intel1:amd64 (2.4.114-1+b1) ...
+#11 6.032 Setting up libgl1-mesa-dri:amd64 (22.3.6-1+deb12u2) ...
+#11 6.038 Setting up libxext6:amd64 (2:1.3.4-1+b1) ...
+#11 6.039 Setting up libxxf86vm1:amd64 (1:1.1.4-1+b2) ...
+#11 6.040 Setting up libxfixes3:amd64 (1:6.0.0-2) ...
+#11 6.041 Setting up libxrandr2:amd64 (2:1.5.2-2+b1) ...
+#11 6.042 Setting up libxt6:amd64 (1:1.2.1-1.1) ...
+#11 6.044 Setting up xauth (1:1.1.2-1) ...
+#11 6.045 Setting up libxmu6:amd64 (2:1.1.3-3) ...
+#11 6.046 Setting up libglx-mesa0:amd64 (22.3.6-1+deb12u2) ...
+#11 6.047 Setting up libglx0:amd64 (1.6.0-1) ...
+#11 6.048 Setting up libxaw7:amd64 (2:1.0.14-1) ...
+#11 6.049 Setting up libgl1:amd64 (1.6.0-1) ...
+#11 6.050 Setting up x11-xkb-utils (7.7+7) ...
+#11 6.052 Setting up xserver-common (2:21.1.7-3+deb12u13) ...
+#11 6.053 Setting up xvfb (2:21.1.7-3+deb12u13) ...
+#11 6.054 Processing triggers for libc-bin (2.36-9+deb12u8) ...
+#11 DONE 6.2s
+
+#12 [stage-0  5/14] COPY --from=ghcr.io/astral-sh/uv@sha256:95f2aa1fe59274951cfe9b0cbc7972e879ff1004bc8945d130a32eb0dbd85945 /uv /tmp/uv
+#12 DONE 0.1s
+
+#13 [stage-0  6/14] COPY pyproject.toml uv.lock /tmp/deps/
+#13 DONE 0.0s
+
+#14 [stage-0  7/14] RUN UV_PROJECT_ENVIRONMENT=/opt/conda /tmp/uv sync --no-cache --project /tmp/deps --locked --inexact --no-dev --no-install-project --default-index https://pypi.org/simple --no-install-package vtk --no-install-package numpy         --no-install-package pydantic --no-install-package pydantic-core         --no-install-package packaging --no-install-package annotated-types         --no-install-package attrs --no-install-package idna --no-install-package six         --no-install-package typing-extensions --no-install-package typing-inspection  && rm -r /tmp/uv /tmp/deps
+#14 0.155 Resolved 36 packages in 1ms
+#14 0.219 Downloading kiwisolver (1.4MiB)
+#14 0.220 Downloading pygments (1.2MiB)
+#14 0.226 Downloading pillow (6.6MiB)
+#14 0.227 Downloading matplotlib (9.4MiB)
+#14 0.227 Downloading pyvista (2.5MiB)
+#14 0.232 Downloading fonttools (5.2MiB)
+#14 0.310  Downloaded kiwisolver
+#14 0.443  Downloaded pyvista
+#14 0.445  Downloaded pillow
+#14 0.484  Downloaded pygments
+#14 0.495  Downloaded fonttools
+#14 0.513  Downloaded matplotlib
+#14 0.513 Prepared 24 packages in 356ms
+#14 0.525 Installed 24 packages in 11ms
+#14 0.525  + certifi==2026.7.22
+#14 0.525  + charset-normalizer==3.5.1
+#14 0.525  + contourpy==1.3.3
+#14 0.525  + cycler==0.12.1
+#14 0.525  + cyclopts==5.0.0
+#14 0.525  + docstring-parser==0.18.0
+#14 0.525  + fonttools==4.66.0
+#14 0.525  + gnucleus-freecad-validator==0.4.0
+#14 0.525  + kiwisolver==1.5.1
+#14 0.525  + markdown-it-py==4.2.0
+#14 0.525  + matplotlib==3.11.2
+#14 0.525  + mdurl==0.1.2
+#14 0.525  + pillow==12.3.0
+#14 0.525  + platformdirs==4.11.12
+#14 0.525  + pooch==1.9.0
+#14 0.525  + pygments==2.21.0
+#14 0.525  + pyparsing==3.3.3
+#14 0.525  + python-dateutil==2.9.0.post0
+#14 0.525  + pyvista==0.48.4
+#14 0.525  + requests==2.34.2
+#14 0.525  + rich==15.0.0
+#14 0.525  + rich-rst==2.1.0
+#14 0.525  + scooby==0.12.0
+#14 0.525  + urllib3==2.8.0
+#14 DONE 0.6s
+
+#15 [stage-0  8/14] RUN apt-get update  && apt-get install -y --no-install-recommends git libnss-wrapper  && ln -s /usr/lib/*/libnss_wrapper.so /opt/libnss_wrapper.so  && apt-get clean && rm -rf /var/lib/apt/lists/*
+#15 0.149 Get:1 http://deb.debian.org/debian bookworm InRelease [151 kB]
+#15 0.170 Get:2 http://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
+#15 0.178 Get:3 http://deb.debian.org/debian-security bookworm-security InRelease [34.8 kB]
+#15 0.211 Get:4 http://deb.debian.org/debian bookworm/main amd64 Packages [8790 kB]
+#15 0.265 Get:5 http://deb.debian.org/debian bookworm-updates/main amd64 Packages [6924 B]
+#15 0.280 Get:6 http://deb.debian.org/debian-security bookworm-security/main amd64 Packages [388 kB]
+#15 0.860 Fetched 9427 kB in 1s (12.9 MB/s)
+#15 0.860 Reading package lists...
+#15 1.186 Reading package lists...
+#15 1.512 Building dependency tree...
+#15 1.625 Reading state information...
+#15 1.705 The following additional packages will be installed:
+#15 1.705   git-man libcurl3-gnutls liberror-perl libgdbm-compat4 libgdbm6
+#15 1.705   libgssapi-krb5-2 libk5crypto3 libkeyutils1 libkrb5-3 libkrb5support0
+#15 1.705   libldap-2.5-0 libnghttp2-14 libperl5.36 libpsl5 librtmp1 libsasl2-2
+#15 1.706   libsasl2-modules-db libssh2-1 libssl3 perl perl-base perl-modules-5.36
+#15 1.706 Suggested packages:
+#15 1.706   gettext-base git-daemon-run | git-daemon-sysvinit git-doc git-email git-gui
+#15 1.706   gitk gitweb git-cvs git-mediawiki git-svn gdbm-l10n krb5-doc krb5-user
+#15 1.706   sensible-utils perl-doc libterm-readline-gnu-perl
+#15 1.706   | libterm-readline-perl-perl make libtap-harness-archive-perl
+#15 1.706 Recommended packages:
+#15 1.706   ca-certificates patch less ssh-client krb5-locales libldap-common
+#15 1.706   publicsuffix libsasl2-modules netbase
+#15 1.787 The following NEW packages will be installed:
+#15 1.787   git git-man libcurl3-gnutls liberror-perl libgdbm-compat4 libgdbm6
+#15 1.787   libgssapi-krb5-2 libk5crypto3 libkeyutils1 libkrb5-3 libkrb5support0
+#15 1.787   libldap-2.5-0 libnghttp2-14 libnss-wrapper libperl5.36 libpsl5 librtmp1
+#15 1.787   libsasl2-2 libsasl2-modules-db libssh2-1 libssl3 perl perl-modules-5.36
+#15 1.788 The following packages will be upgraded:
+#15 1.788   perl-base
+#15 1.821 1 upgraded, 23 newly installed, 0 to remove and 44 not upgraded.
+#15 1.821 Need to get 22.0 MB of archives.
+#15 1.821 After this operation, 108 MB of additional disk space will be used.
+#15 1.821 Get:1 http://deb.debian.org/debian-security bookworm-security/main amd64 perl-base amd64 5.36.0-7+deb12u4 [1610 kB]
+#15 1.862 Get:2 http://deb.debian.org/debian-security bookworm-security/main amd64 perl-modules-5.36 all 5.36.0-7+deb12u4 [2817 kB]
+#15 1.873 Get:3 http://deb.debian.org/debian bookworm/main amd64 libgdbm6 amd64 1.23-3 [72.2 kB]
+#15 1.873 Get:4 http://deb.debian.org/debian bookworm/main amd64 libgdbm-compat4 amd64 1.23-3 [48.2 kB]
+#15 1.873 Get:5 http://deb.debian.org/debian-security bookworm-security/main amd64 libperl5.36 amd64 5.36.0-7+deb12u4 [4208 kB]
+#15 1.881 Get:6 http://deb.debian.org/debian-security bookworm-security/main amd64 perl amd64 5.36.0-7+deb12u4 [239 kB]
+#15 1.881 Get:7 http://deb.debian.org/debian bookworm/main amd64 libkrb5support0 amd64 1.20.1-2+deb12u5 [33.2 kB]
+#15 1.881 Get:8 http://deb.debian.org/debian bookworm/main amd64 libk5crypto3 amd64 1.20.1-2+deb12u5 [79.7 kB]
+#15 1.881 Get:9 http://deb.debian.org/debian bookworm/main amd64 libkeyutils1 amd64 1.6.3-2 [8808 B]
+#15 1.881 Get:10 http://deb.debian.org/debian-security bookworm-security/main amd64 libssl3 amd64 3.0.22-1~deb12u2 [2040 kB]
+#15 1.899 Get:11 http://deb.debian.org/debian bookworm/main amd64 libkrb5-3 amd64 1.20.1-2+deb12u5 [332 kB]
+#15 1.901 Get:12 http://deb.debian.org/debian bookworm/main amd64 libgssapi-krb5-2 amd64 1.20.1-2+deb12u5 [135 kB]
+#15 1.901 Get:13 http://deb.debian.org/debian-security bookworm-security/main amd64 libsasl2-modules-db amd64 2.1.28+dfsg-10+deb12u1 [20.5 kB]
+#15 1.901 Get:14 http://deb.debian.org/debian-security bookworm-security/main amd64 libsasl2-2 amd64 2.1.28+dfsg-10+deb12u1 [59.9 kB]
+#15 1.901 Get:15 http://deb.debian.org/debian bookworm/main amd64 libldap-2.5-0 amd64 2.5.13+dfsg-5 [183 kB]
+#15 1.901 Get:16 http://deb.debian.org/debian bookworm/main amd64 libnghttp2-14 amd64 1.52.0-1+deb12u3 [72.4 kB]
+#15 1.901 Get:17 http://deb.debian.org/debian bookworm/main amd64 libpsl5 amd64 0.21.2-1 [58.7 kB]
+#15 1.902 Get:18 http://deb.debian.org/debian bookworm/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-2+b2 [60.8 kB]
+#15 1.904 Get:19 http://deb.debian.org/debian-security bookworm-security/main amd64 libssh2-1 amd64 1.10.0-3+deb12u1 [176 kB]
+#15 1.907 Get:20 http://deb.debian.org/debian bookworm/main amd64 libcurl3-gnutls amd64 7.88.1-10+deb12u15 [386 kB]
+#15 1.913 Get:21 http://deb.debian.org/debian bookworm/main amd64 liberror-perl all 0.17029-2 [29.0 kB]
+#15 1.915 Get:22 http://deb.debian.org/debian bookworm/main amd64 git-man all 1:2.39.5-0+deb12u3 [2053 kB]
+#15 1.921 Get:23 http://deb.debian.org/debian bookworm/main amd64 git amd64 1:2.39.5-0+deb12u3 [7264 kB]
+#15 1.944 Get:24 http://deb.debian.org/debian bookworm/main amd64 libnss-wrapper amd64 1.1.12-1 [30.3 kB]
+#15 2.020 debconf: delaying package configuration, since apt-utils is not installed
+#15 2.045 Fetched 22.0 MB in 0s (143 MB/s)
+#15 2.058 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 7226 files and directories currently installed.)
+#15 2.062 Preparing to unpack .../perl-base_5.36.0-7+deb12u4_amd64.deb ...
+#15 2.074 Unpacking perl-base (5.36.0-7+deb12u4) over (5.36.0-7+deb12u1) ...
+#15 2.428 Setting up perl-base (5.36.0-7+deb12u4) ...
+#15 2.447 Selecting previously unselected package perl-modules-5.36.
+#15 2.447 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 7226 files and directories currently installed.)
+#15 2.450 Preparing to unpack .../00-perl-modules-5.36_5.36.0-7+deb12u4_all.deb ...
+#15 2.450 Unpacking perl-modules-5.36 (5.36.0-7+deb12u4) ...
+#15 2.630 Selecting previously unselected package libgdbm6:amd64.
+#15 2.631 Preparing to unpack .../01-libgdbm6_1.23-3_amd64.deb ...
+#15 2.632 Unpacking libgdbm6:amd64 (1.23-3) ...
+#15 2.647 Selecting previously unselected package libgdbm-compat4:amd64.
+#15 2.648 Preparing to unpack .../02-libgdbm-compat4_1.23-3_amd64.deb ...
+#15 2.649 Unpacking libgdbm-compat4:amd64 (1.23-3) ...
+#15 2.663 Selecting previously unselected package libperl5.36:amd64.
+#15 2.664 Preparing to unpack .../03-libperl5.36_5.36.0-7+deb12u4_amd64.deb ...
+#15 2.664 Unpacking libperl5.36:amd64 (5.36.0-7+deb12u4) ...
+#15 2.878 Selecting previously unselected package perl.
+#15 2.879 Preparing to unpack .../04-perl_5.36.0-7+deb12u4_amd64.deb ...
+#15 2.884 Unpacking perl (5.36.0-7+deb12u4) ...
+#15 2.907 Selecting previously unselected package libkrb5support0:amd64.
+#15 2.908 Preparing to unpack .../05-libkrb5support0_1.20.1-2+deb12u5_amd64.deb ...
+#15 2.909 Unpacking libkrb5support0:amd64 (1.20.1-2+deb12u5) ...
+#15 2.920 Selecting previously unselected package libk5crypto3:amd64.
+#15 2.921 Preparing to unpack .../06-libk5crypto3_1.20.1-2+deb12u5_amd64.deb ...
+#15 2.922 Unpacking libk5crypto3:amd64 (1.20.1-2+deb12u5) ...
+#15 2.935 Selecting previously unselected package libkeyutils1:amd64.
+#15 2.936 Preparing to unpack .../07-libkeyutils1_1.6.3-2_amd64.deb ...
+#15 2.937 Unpacking libkeyutils1:amd64 (1.6.3-2) ...
+#15 2.947 Selecting previously unselected package libssl3:amd64.
+#15 2.948 Preparing to unpack .../08-libssl3_3.0.22-1~deb12u2_amd64.deb ...
+#15 2.948 Unpacking libssl3:amd64 (3.0.22-1~deb12u2) ...
+#15 3.049 Selecting previously unselected package libkrb5-3:amd64.
+#15 3.050 Preparing to unpack .../09-libkrb5-3_1.20.1-2+deb12u5_amd64.deb ...
+#15 3.051 Unpacking libkrb5-3:amd64 (1.20.1-2+deb12u5) ...
+#15 3.081 Selecting previously unselected package libgssapi-krb5-2:amd64.
+#15 3.082 Preparing to unpack .../10-libgssapi-krb5-2_1.20.1-2+deb12u5_amd64.deb ...
+#15 3.086 Unpacking libgssapi-krb5-2:amd64 (1.20.1-2+deb12u5) ...
+#15 3.104 Selecting previously unselected package libsasl2-modules-db:amd64.
+#15 3.105 Preparing to unpack .../11-libsasl2-modules-db_2.1.28+dfsg-10+deb12u1_amd64.deb ...
+#15 3.106 Unpacking libsasl2-modules-db:amd64 (2.1.28+dfsg-10+deb12u1) ...
+#15 3.118 Selecting previously unselected package libsasl2-2:amd64.
+#15 3.119 Preparing to unpack .../12-libsasl2-2_2.1.28+dfsg-10+deb12u1_amd64.deb ...
+#15 3.119 Unpacking libsasl2-2:amd64 (2.1.28+dfsg-10+deb12u1) ...
+#15 3.133 Selecting previously unselected package libldap-2.5-0:amd64.
+#15 3.134 Preparing to unpack .../13-libldap-2.5-0_2.5.13+dfsg-5_amd64.deb ...
+#15 3.135 Unpacking libldap-2.5-0:amd64 (2.5.13+dfsg-5) ...
+#15 3.155 Selecting previously unselected package libnghttp2-14:amd64.
+#15 3.156 Preparing to unpack .../14-libnghttp2-14_1.52.0-1+deb12u3_amd64.deb ...
+#15 3.157 Unpacking libnghttp2-14:amd64 (1.52.0-1+deb12u3) ...
+#15 3.171 Selecting previously unselected package libpsl5:amd64.
+#15 3.172 Preparing to unpack .../15-libpsl5_0.21.2-1_amd64.deb ...
+#15 3.173 Unpacking libpsl5:amd64 (0.21.2-1) ...
+#15 3.187 Selecting previously unselected package librtmp1:amd64.
+#15 3.188 Preparing to unpack .../16-librtmp1_2.4+20151223.gitfa8646d.1-2+b2_amd64.deb ...
+#15 3.189 Unpacking librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2+b2) ...
+#15 3.207 Selecting previously unselected package libssh2-1:amd64.
+#15 3.208 Preparing to unpack .../17-libssh2-1_1.10.0-3+deb12u1_amd64.deb ...
+#15 3.209 Unpacking libssh2-1:amd64 (1.10.0-3+deb12u1) ...
+#15 3.232 Selecting previously unselected package libcurl3-gnutls:amd64.
+#15 3.232 Preparing to unpack .../18-libcurl3-gnutls_7.88.1-10+deb12u15_amd64.deb ...
+#15 3.233 Unpacking libcurl3-gnutls:amd64 (7.88.1-10+deb12u15) ...
+#15 3.263 Selecting previously unselected package liberror-perl.
+#15 3.264 Preparing to unpack .../19-liberror-perl_0.17029-2_all.deb ...
+#15 3.265 Unpacking liberror-perl (0.17029-2) ...
+#15 3.277 Selecting previously unselected package git-man.
+#15 3.278 Preparing to unpack .../20-git-man_1%3a2.39.5-0+deb12u3_all.deb ...
+#15 3.279 Unpacking git-man (1:2.39.5-0+deb12u3) ...
+#15 3.351 Selecting previously unselected package git.
+#15 3.352 Preparing to unpack .../21-git_1%3a2.39.5-0+deb12u3_amd64.deb ...
+#15 3.358 Unpacking git (1:2.39.5-0+deb12u3) ...
+#15 3.577 Selecting previously unselected package libnss-wrapper:amd64.
+#15 3.578 Preparing to unpack .../22-libnss-wrapper_1.1.12-1_amd64.deb ...
+#15 3.579 Unpacking libnss-wrapper:amd64 (1.1.12-1) ...
+#15 3.595 Setting up libkeyutils1:amd64 (1.6.3-2) ...
+#15 3.596 Setting up libpsl5:amd64 (0.21.2-1) ...
+#15 3.598 Setting up libssl3:amd64 (3.0.22-1~deb12u2) ...
+#15 3.600 Setting up libnghttp2-14:amd64 (1.52.0-1+deb12u3) ...
+#15 3.607 Setting up libkrb5support0:amd64 (1.20.1-2+deb12u5) ...
+#15 3.617 Setting up libsasl2-modules-db:amd64 (2.1.28+dfsg-10+deb12u1) ...
+#15 3.621 Setting up perl-modules-5.36 (5.36.0-7+deb12u4) ...
+#15 3.623 Setting up librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2+b2) ...
+#15 3.625 Setting up libk5crypto3:amd64 (1.20.1-2+deb12u5) ...
+#15 3.627 Setting up libsasl2-2:amd64 (2.1.28+dfsg-10+deb12u1) ...
+#15 3.629 Setting up git-man (1:2.39.5-0+deb12u3) ...
+#15 3.630 Setting up libssh2-1:amd64 (1.10.0-3+deb12u1) ...
+#15 3.631 Setting up libkrb5-3:amd64 (1.20.1-2+deb12u5) ...
+#15 3.632 Setting up libnss-wrapper:amd64 (1.1.12-1) ...
+#15 3.633 Setting up libgdbm6:amd64 (1.23-3) ...
+#15 3.635 Setting up libldap-2.5-0:amd64 (2.5.13+dfsg-5) ...
+#15 3.636 Setting up libgssapi-krb5-2:amd64 (1.20.1-2+deb12u5) ...
+#15 3.639 Setting up libgdbm-compat4:amd64 (1.23-3) ...
+#15 3.640 Setting up libperl5.36:amd64 (5.36.0-7+deb12u4) ...
+#15 3.643 Setting up libcurl3-gnutls:amd64 (7.88.1-10+deb12u15) ...
+#15 3.645 Setting up perl (5.36.0-7+deb12u4) ...
+#15 3.656 Setting up liberror-perl (0.17029-2) ...
+#15 3.658 Setting up git (1:2.39.5-0+deb12u3) ...
+#15 3.664 Processing triggers for libc-bin (2.36-9+deb12u8) ...
+#15 DONE 3.8s
+
+#16 [stage-0  9/14] COPY --from=ghcr.io/astral-sh/uv@sha256:95f2aa1fe59274951cfe9b0cbc7972e879ff1004bc8945d130a32eb0dbd85945 /uv /tmp/controller-uv
+#16 DONE 0.0s
+
+#17 [stage-0 10/14] COPY worker-deps/ /tmp/worker-deps/
+#17 DONE 0.0s
+
+#18 [stage-0 11/14] RUN /tmp/controller-uv venv --python 3.12 /opt/rewardkit  && UV_PROJECT_ENVIRONMENT=/opt/rewardkit /tmp/controller-uv sync --project /tmp/worker-deps --locked --default-index https://pypi.org/simple  && rm -rf /tmp/controller-uv /tmp/worker-deps /root/.cache/uv
+#18 0.301 Downloading cpython-3.12.14-linux-x86_64-gnu (download) (32.5MiB)
+#18 0.963  Downloaded cpython-3.12.14-linux-x86_64-gnu (download)
+#18 1.070 Using CPython 3.12.14
+#18 1.070 Creating virtual environment at: /opt/rewardkit
+#18 1.070 Activate with: source /opt/rewardkit/bin/activate
+#18 1.183 Resolved 61 packages in 0.72ms
+#18 1.265 Downloading tokenizers (3.2MiB)
+#18 1.265 Downloading aiohttp (1.8MiB)
+#18 1.265 Downloading hf-xet (4.0MiB)
+#18 1.265 Downloading openai (1.6MiB)
+#18 1.265 Downloading botocore (15.3MiB)
+#18 1.266 Downloading tiktoken (1.1MiB)
+#18 1.269 Downloading pydantic-core (2.1MiB)
+#18 1.269 Downloading litellm (35.1MiB)
+#18 1.442  Downloaded tiktoken
+#18 1.486  Downloaded aiohttp
+#18 1.499  Downloaded pydantic-core
+#18 1.547  Downloaded tokenizers
+#18 1.561  Downloaded hf-xet
+#18 1.756  Downloaded openai
+#18 1.856  Downloaded botocore
+#18 2.401  Downloaded litellm
+#18 2.402 Prepared 59 packages in 1.21s
+#18 2.473 Installed 59 packages in 70ms
+#18 2.473  + aiohappyeyeballs==2.7.1
+#18 2.473  + aiohttp==3.14.5
+#18 2.473  + aiosignal==1.4.0
+#18 2.473  + annotated-types==0.8.0
+#18 2.473  + anyio==4.15.1
+#18 2.473  + attrs==26.1.0
+#18 2.473  + boto3==1.43.117
+#18 2.473  + botocore==1.43.117
+#18 2.473  + certifi==2026.10.19
+#18 2.473  + charset-normalizer==3.5.2
+#18 2.473  + click==8.5.0
+#18 2.473  + distro==1.9.0
+#18 2.473  + fastuuid==0.14.0
+#18 2.473  + filelock==3.32.7
+#18 2.473  + frozenlist==1.8.0
+#18 2.473  + fsspec==2026.9.0
+#18 2.473  + h11==0.16.0
+#18 2.473  + h2==4.4.1
+#18 2.473  + harbor-rewardkit==0.2.4
+#18 2.473  + hf-xet==1.7.0
+#18 2.473  + hpack==4.2.0
+#18 2.473  + httpcore==1.0.9
+#18 2.473  + httpx==0.28.1
+#18 2.473  + huggingface-hub==1.33.0
+#18 2.473  + hyperframe==6.1.0
+#18 2.473  + idna==3.20
+#18 2.473  + importlib-metadata==8.9.0
+#18 2.473  + jinja2==3.1.6
+#18 2.473  + jiter==0.17.0
+#18 2.473  + jmespath==1.1.0
+#18 2.473  + jsonschema==4.26.0
+#18 2.473  + jsonschema-specifications==2025.9.1
+#18 2.473  + litellm==1.106.2
+#18 2.473  + markupsafe==3.0.4
+#18 2.473  + multidict==7.1.0
+#18 2.473  + openai==2.54.0
+#18 2.473  + packaging==26.3
+#18 2.473  + propcache==0.5.4
+#18 2.473  + pydantic==2.14.1
+#18 2.473  + pydantic-core==2.50.1
+#18 2.473  + pydantic-settings==2.16.1
+#18 2.473  + python-dateutil==2.9.0.post0
+#18 2.473  + python-dotenv==1.2.4
+#18 2.473  + pyyaml==6.0.3
+#18 2.473  + referencing==0.37.0
+#18 2.473  + regex==2026.9.29
+#18 2.473  + requests==2.34.2
+#18 2.473  + rpds-py==2026.9.1
+#18 2.473  + s3transfer==0.19.3
+#18 2.473  + six==1.17.0
+#18 2.473  + sniffio==1.3.1
+#18 2.473  + tiktoken==0.14.0
+#18 2.473  + tokenizers==0.23.3
+#18 2.473  + tqdm==4.70.1
+#18 2.473  + typing-extensions==4.16.0
+#18 2.473  + typing-inspection==0.4.4
+#18 2.473  + urllib3==2.8.0
+#18 2.473  + yarl==1.25.1
+#18 2.473  + zipp==4.1.2
+#18 DONE 2.9s
+
+#19 [stage-0 12/14] COPY grader/ /opt/grader/
+#19 DONE 0.1s
+
+#20 [stage-0 13/14] COPY . /tests/
+#20 DONE 0.0s
+
+#21 [stage-0 14/14] RUN mkdir -p /app
+#21 DONE 0.1s
+
+#22 exporting to image
+#22 exporting layers
+#22 exporting layers 80.6s done
+#22 exporting manifest sha256:1e68bd45b4870044c33ff30363335fbef077437ea974c109479bed01780b7f03 done
+#22 exporting config sha256:139fdbf22b326d5a32236d3457dd46befb3ab07ff3a4657db5e155b7e5616dd8 done
+#22 exporting attestation manifest sha256:3f3e38479dba3d2df6f937f3390e5acdc1daf9a308ff9de158cee8d38cf7bd12 done
+#22 exporting manifest list sha256:20554c93a82f974111d1a009bb2aee21a6cc3bce9262419f950400b9b881a3b3 done
+#22 naming to docker.io/library/freecad-platform-drawing__u7qzqvv__verifier__trial-main:latest done
+#22 unpacking to docker.io/library/freecad-platform-drawing__u7qzqvv__verifier__trial-main:latest
+#22 unpacking to docker.io/library/freecad-platform-drawing__u7qzqvv__verifier__trial-main:latest 25.7s done
+#22 ERROR: failed to extract layer sha256:c8c6d5487c4fcc47e0863d1290fd50c7c5fb3cb54958fd8feb548fd5c7d5ca6c: mkdir /var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/5331/fs/opt/rewardkit/lib/python3.12/site-packages/zipp-4.1.2.dist-info/licenses: no space left on device
+------
+ > exporting to image:
+------
+failed to solve: failed to extract layer sha256:c8c6d5487c4fcc47e0863d1290fd50c7c5fb3cb54958fd8feb548fd5c7d5ca6c: mkdir /var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/5331/fs/opt/rewardkit/lib/python3.12/site-packages/zipp-4.1.2.dist-info/licenses: no space left on device
+
+. Stderr: None. 

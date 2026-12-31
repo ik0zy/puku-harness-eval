@@ -1,0 +1,145 @@
+{
+    "schema_version": 1,
+    "id": "701c1a4f-fd68-46e3-810d-2f1176c660f0",
+    "task_name": "terminal-bench/foodstuff-beta-activity",
+    "trial_name": "foodstuff-beta-activity__67xcBEb",
+    "trial_uri": "file:///data/home/puku-eval/jobs/claude-code__foodstuff-beta-activity/foodstuff-beta-activity__67xcBEb",
+    "task_id": {
+        "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/foodstuff-beta-activity"
+    },
+    "source": null,
+    "task_checksum": "0dac68447e08b2a2199366943231e9f6dda9381edd6d725b6b731383717d1433",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/foodstuff-beta-activity",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "foodstuff-beta-activity__67xcBEb",
+        "trials_dir": "/data/home/puku-eval/jobs/claude-code__foodstuff-beta-activity",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": 0.125,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "claude-code",
+            "import_path": null,
+            "model_name": "anthropic/deepseek-v4p1-flash-1214",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "base_url": "http://172.17.0.1:18787/run/claude-code__foodstuff-beta-activity",
+                "reasoning_effort": "max"
+            },
+            "env": {
+                "ANTHROPIC_API_KEY": "dumm****oxy"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "73120df9-2451-419b-b739-8153d4c2997c",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "claude-code",
+        "version": "2.1.357",
+        "model_info": {
+            "name": "deepseek-v4p1-flash-1214",
+            "provider": "anthropic"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 2599019,
+        "n_cache_tokens": 2341834,
+        "n_output_tokens": 189168,
+        "cost_usd": null,
+        "model_usage": {
+            "accounts/fireworks/models/deepseek-v4p1-flash-1214": {
+                "n_input_tokens": 2599019,
+                "n_cache_tokens": 2341834,
+                "n_output_tokens": 189168,
+                "cost_usd": null
+            }
+        },
+        "rollout_details": null,
+        "metadata": {
+            "cost_source": "unknown"
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-12-23T17:09:00.704057Z",
+    "finished_at": "2026-12-23T17:28:56.389247Z",
+    "environment_setup": {
+        "started_at": "2026-12-23T17:09:00.737920Z",
+        "finished_at": "2026-12-23T17:09:04.413768Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-23T17:09:04.413853Z",
+        "finished_at": "2026-12-23T17:09:47.173850Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-23T17:09:47.174234Z",
+        "finished_at": "2026-12-23T17:28:23.614723Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-23T17:28:35.825254Z",
+        "finished_at": "2026-12-23T17:28:56.389221Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

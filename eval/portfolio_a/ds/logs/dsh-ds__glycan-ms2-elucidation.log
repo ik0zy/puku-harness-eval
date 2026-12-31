@@ -1,0 +1,26 @@
+>>> LAUNCH: dsh-ds__glycan-ms2-elucidation (cpus=2 eff_agent_to=3600s outer_to=5400s 2026-12-26T01:37:28Z)
+  1/1 Mean: 0.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:40:45 0:00:00
+adhoc • deepseek-harness • deepseek-v4p1-flash-1214
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 0.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 0.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 40m 45s
+Results written to 
+/data/home/puku-eval/jobs_portfolio_a_ds/dsh-ds__glycan-ms2-elucidation/result.j
+son
+Inspect results by running `harbor view 
+/data/home/puku-eval/jobs_portfolio_a_ds`
+Share results by running `harbor upload 
+/data/home/puku-eval/jobs_portfolio_a_ds/dsh-ds__glycan-ms2-elucidation`
+
+>>> EXIT 0: dsh-ds__glycan-ms2-elucidation (2026-12-26T02:18:18Z)

@@ -1,0 +1,44 @@
+{
+    "schema_version": 1,
+    "id": "edd62953-1f52-4d9a-a60b-72aa226dcfcc",
+    "started_at": "2026-12-24T17:24:34.964729",
+    "updated_at": "2026-12-24T17:45:59.168937",
+    "finished_at": "2026-12-24T17:45:59.168937",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 1,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "opencode-v2__deepseek-v4p1-flash-1214__adhoc": {
+                "n_trials": 1,
+                "n_errors": 1,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "rs-archive-clone__9G74HVm"
+                        ]
+                    }
+                },
+                "exception_stats": {
+                    "NonZeroAgentExitCodeError": [
+                        "rs-archive-clone__9G74HVm"
+                    ]
+                }
+            }
+        },
+        "n_input_tokens": 10335681,
+        "n_cache_tokens": 10005716,
+        "n_output_tokens": 221365,
+        "cost_usd": 0.21233089800000005
+    }
+}

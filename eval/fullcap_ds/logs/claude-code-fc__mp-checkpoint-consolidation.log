@@ -1,0 +1,26 @@
+>>> LAUNCH: claude-code-fc__mp-checkpoint-consolidation (cpus=4 eff_agent_to=3600s outer_to=5400s 2026-12-27T11:42:32Z)
+  1/1 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:33:45 0:00:00
+adhoc • claude-code • deepseek-v4p1-flash-1214
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 33m 45s
+Results written to 
+/data/home/puku-eval/jobs_fullcap_ds/claude-code-fc__mp-checkpoint-consolidation
+/result.json
+Inspect results by running `harbor view /data/home/puku-eval/jobs_fullcap_ds`
+Share results by running `harbor upload 
+/data/home/puku-eval/jobs_fullcap_ds/claude-code-fc__mp-checkpoint-consolidation
+`
+
+>>> EXIT 0: claude-code-fc__mp-checkpoint-consolidation (2026-12-27T12:16:24Z)

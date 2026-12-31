@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "id": "7ede7eef-5ef7-4864-a84f-327a9e1f95b3",
+    "started_at": "2026-12-27T04:42:43.858706",
+    "updated_at": "2026-12-27T05:14:25.971869",
+    "finished_at": "2026-12-27T05:14:25.971869",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "opencode-v2__deepseek-v4p1-flash-1214__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "glycan-ms2-elucidation__tYALQ8F"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 17227573,
+        "n_cache_tokens": 16821358,
+        "n_output_tokens": 265229,
+        "cost_usd": 0.270533724
+    }
+}

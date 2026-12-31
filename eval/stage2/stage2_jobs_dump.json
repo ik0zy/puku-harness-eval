@@ -1,0 +1,1259 @@
+{
+  "claude-code__batched-eval-parity": {
+    "job": "claude-code__batched-eval-parity",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "batched-eval-parity__YVuDbDY",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "claude-code__bun-sourcemap-leak": {
+    "job": "claude-code__bun-sourcemap-leak",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "bun-sourcemap-leak__Co8hfcA",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "claude-code__cargo-flight-dispatch": {
+    "job": "claude-code__cargo-flight-dispatch",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "cargo-flight-dispatch__Q7zCowF",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "claude-code__embedding-drift-monitor": {
+    "job": "claude-code__embedding-drift-monitor",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "embedding-drift-monitor__NxxsdCU",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "claude-code__fin-saccr-rwa": {
+    "job": "claude-code__fin-saccr-rwa",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "fin-saccr-rwa__6uLbxr3",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "claude-code__foodstuff-beta-activity": {
+    "job": "claude-code__foodstuff-beta-activity",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "foodstuff-beta-activity__67xcBEb",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "claude-code__freecad-impeller": {
+    "job": "claude-code__freecad-impeller",
+    "n_completed_trials": 1,
+    "n_errors": 1,
+    "reward_mean": null,
+    "trial_dir": "freecad-impeller__pTLYWEY",
+    "exception_type": "RuntimeError"
+  },
+  "claude-code__freecad-platform-drawing": {
+    "job": "claude-code__freecad-platform-drawing",
+    "n_completed_trials": 1,
+    "n_errors": 1,
+    "reward_mean": null,
+    "trial_dir": "freecad-platform-drawing__u7qZQvV",
+    "exception_type": "RuntimeError"
+  },
+  "claude-code__freight-dispatch-shift": {
+    "job": "claude-code__freight-dispatch-shift",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "freight-dispatch-shift__mcrXKrt",
+    "exception_type": null,
+    "reward_txt": "0.0"
+  },
+  "claude-code__glycan-ms2-elucidation": {
+    "job": "claude-code__glycan-ms2-elucidation",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "glycan-ms2-elucidation__CBonwZd",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "claude-code__heat-pump-warranty": {
+    "job": "claude-code__heat-pump-warranty",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "heat-pump-warranty__o4BgPqN",
+    "exception_type": null,
+    "reward_txt": "0.0"
+  },
+  "claude-code__interleaved-vigenere": {
+    "job": "claude-code__interleaved-vigenere",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "interleaved-vigenere__kHGZBXJ",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "claude-code__kv-live-surgery": {
+    "job": "claude-code__kv-live-surgery",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "kv-live-surgery__3a27q4T",
+    "exception_type": null,
+    "reward_txt": "1.0"
+  },
+  "claude-code__mp-checkpoint-consolidation": {
+    "job": "claude-code__mp-checkpoint-consolidation",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "mp-checkpoint-consolidation__zFbThe7",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "claude-code__music-harmony": {
+    "job": "claude-code__music-harmony",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "music-harmony__SHNWKFu",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "claude-code__mvcc-lsm-compaction": {
+    "job": "claude-code__mvcc-lsm-compaction",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "mvcc-lsm-compaction__g6PQ8td",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "claude-code__ontology-kg-querying": {
+    "job": "claude-code__ontology-kg-querying",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "ontology-kg-querying__YEfFAPu",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "claude-code__photonic-waveguide-routing": {
+    "job": "claude-code__photonic-waveguide-routing",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "photonic-waveguide-routing__vK6JJgG",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "claude-code__production-planning": {
+    "job": "claude-code__production-planning",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "production-planning__iF3ZwdT",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "claude-code__react-lead-form": {
+    "job": "claude-code__react-lead-form",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "react-lead-form__PoZhuno",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "claude-code__retro-console-soc": {
+    "job": "claude-code__retro-console-soc",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "retro-console-soc__6892oFP",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "claude-code__risk-scorer-replay": {
+    "job": "claude-code__risk-scorer-replay",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "risk-scorer-replay__8RJZWce",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "claude-code__rs-archive-clone": {
+    "job": "claude-code__rs-archive-clone",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "rs-archive-clone__j3ZqYhR",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "claude-code__session-window-debug": {
+    "job": "claude-code__session-window-debug",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "session-window-debug__K66fX9d",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "claude-code__shadow-relay": {
+    "job": "claude-code__shadow-relay",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "shadow-relay__C3jkgVv",
+    "exception_type": null,
+    "reward_txt": "1.0"
+  },
+  "claude-code__sound-change-cascade": {
+    "job": "claude-code__sound-change-cascade",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "sound-change-cascade__CdnUXXE",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "claude-code__wal-recovery-ordering": {
+    "job": "claude-code__wal-recovery-ordering",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "wal-recovery-ordering__T4oiKpq",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "opencode-v2__batched-eval-parity": {
+    "job": "opencode-v2__batched-eval-parity",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "batched-eval-parity__niXmjvx",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "opencode-v2__bun-sourcemap-leak": {
+    "job": "opencode-v2__bun-sourcemap-leak",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "bun-sourcemap-leak__n5CNuNC",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "opencode-v2__cargo-flight-dispatch": {
+    "job": "opencode-v2__cargo-flight-dispatch",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "cargo-flight-dispatch__8tfCwgB",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "opencode-v2__embedding-drift-monitor": {
+    "job": "opencode-v2__embedding-drift-monitor",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "embedding-drift-monitor__zeH35fq",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "opencode-v2__fin-saccr-rwa": {
+    "job": "opencode-v2__fin-saccr-rwa",
+    "n_completed_trials": 1,
+    "n_errors": 1,
+    "reward_mean": 1.0,
+    "trial_dir": "fin-saccr-rwa__9mAVCXb",
+    "exception_type": "NonZeroAgentExitCodeError",
+    "reward_txt": "1"
+  },
+  "opencode-v2__foodstuff-beta-activity": {
+    "job": "opencode-v2__foodstuff-beta-activity",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "foodstuff-beta-activity__HWUV8v4",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "opencode-v2__freecad-impeller": {
+    "job": "opencode-v2__freecad-impeller",
+    "n_completed_trials": 1,
+    "n_errors": 1,
+    "reward_mean": null,
+    "trial_dir": "freecad-impeller__jfaXA57",
+    "exception_type": "RuntimeError"
+  },
+  "opencode-v2__freight-dispatch-shift": {
+    "job": "opencode-v2__freight-dispatch-shift",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "freight-dispatch-shift__AQ2QbPE",
+    "exception_type": null,
+    "reward_txt": "0.0"
+  },
+  "opencode-v2__glycan-ms2-elucidation": {
+    "job": "opencode-v2__glycan-ms2-elucidation",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "glycan-ms2-elucidation__PXoAECs",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "opencode-v2__heat-pump-warranty": {
+    "job": "opencode-v2__heat-pump-warranty",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "heat-pump-warranty__iFWmv3w",
+    "exception_type": null,
+    "reward_txt": "1.0"
+  },
+  "opencode-v2__interleaved-vigenere": {
+    "job": "opencode-v2__interleaved-vigenere",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "interleaved-vigenere__B2QLVFs",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "opencode-v2__kv-live-surgery": {
+    "job": "opencode-v2__kv-live-surgery",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "kv-live-surgery__Rsj7vGq",
+    "exception_type": null,
+    "reward_txt": "0.0"
+  },
+  "opencode-v2__mp-checkpoint-consolidation": {
+    "job": "opencode-v2__mp-checkpoint-consolidation",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "mp-checkpoint-consolidation__WHiGsmh",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "opencode-v2__music-harmony": {
+    "job": "opencode-v2__music-harmony",
+    "n_completed_trials": 1,
+    "n_errors": 1,
+    "reward_mean": 0.0,
+    "trial_dir": "music-harmony__H9E4PCK",
+    "exception_type": "NonZeroAgentExitCodeError",
+    "reward_txt": "0"
+  },
+  "opencode-v2__mvcc-lsm-compaction": {
+    "job": "opencode-v2__mvcc-lsm-compaction",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "mvcc-lsm-compaction__DYCxutQ",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "opencode-v2__ontology-kg-querying": {
+    "job": "opencode-v2__ontology-kg-querying",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "ontology-kg-querying__hnBDnbs",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "opencode-v2__photonic-waveguide-routing": {
+    "job": "opencode-v2__photonic-waveguide-routing",
+    "n_completed_trials": 1,
+    "n_errors": 1,
+    "reward_mean": 0.0,
+    "trial_dir": "photonic-waveguide-routing__XgR3mpg",
+    "exception_type": "NonZeroAgentExitCodeError",
+    "reward_txt": "0"
+  },
+  "opencode-v2__production-planning": {
+    "job": "opencode-v2__production-planning",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "production-planning__9nqYWN4",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "opencode-v2__react-lead-form": {
+    "job": "opencode-v2__react-lead-form",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "react-lead-form__GucEkyr",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "opencode-v2__retro-console-soc": {
+    "job": "opencode-v2__retro-console-soc",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "retro-console-soc__oxFsVSu",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "opencode-v2__risk-scorer-replay": {
+    "job": "opencode-v2__risk-scorer-replay",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "risk-scorer-replay__zQbXqVf",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "opencode-v2__rs-archive-clone": {
+    "job": "opencode-v2__rs-archive-clone",
+    "n_completed_trials": 1,
+    "n_errors": 1,
+    "reward_mean": 0.0,
+    "trial_dir": "rs-archive-clone__9G74HVm",
+    "exception_type": "NonZeroAgentExitCodeError",
+    "reward_txt": "0"
+  },
+  "opencode-v2__session-window-debug": {
+    "job": "opencode-v2__session-window-debug",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "session-window-debug__wSmSTTK",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "opencode-v2__shadow-relay": {
+    "job": "opencode-v2__shadow-relay",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "shadow-relay__yBVSqDY",
+    "exception_type": null,
+    "reward_txt": "1.0"
+  },
+  "opencode-v2__sound-change-cascade": {
+    "job": "opencode-v2__sound-change-cascade",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "sound-change-cascade__pDtsdza",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "opencode-v2__wal-recovery-ordering": {
+    "job": "opencode-v2__wal-recovery-ordering",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "wal-recovery-ordering__QAngzcS",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "oracle-atrx-vep-crispr": {
+    "job": "oracle-atrx-vep-crispr",
+    "n_completed_trials": 1,
+    "n_errors": 1,
+    "reward_mean": null,
+    "trial_dir": "atrx-vep-crispr__ZJbZPnn",
+    "exception_type": "RuntimeError"
+  },
+  "oracle-batched-eval-parity": {
+    "job": "oracle-batched-eval-parity",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "batched-eval-parity__63z3qGC",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "oracle-bun-sourcemap-leak": {
+    "job": "oracle-bun-sourcemap-leak",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "bun-sourcemap-leak__sNoU2CU",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "oracle-cargo-flight-dispatch": {
+    "job": "oracle-cargo-flight-dispatch",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "cargo-flight-dispatch__jM5TJvg",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "oracle-coq-block-bound": {
+    "job": "oracle-coq-block-bound",
+    "n_completed_trials": 1,
+    "n_errors": 1,
+    "reward_mean": null,
+    "trial_dir": "coq-block-bound__zGBJUfU",
+    "exception_type": "RuntimeError"
+  },
+  "oracle-embedding-drift-monitor": {
+    "job": "oracle-embedding-drift-monitor",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "embedding-drift-monitor__iQjMjwQ",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "oracle-fin-saccr-rwa": {
+    "job": "oracle-fin-saccr-rwa",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "fin-saccr-rwa__ohPeJbA",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "oracle-foodstuff-beta-activity": {
+    "job": "oracle-foodstuff-beta-activity",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "foodstuff-beta-activity__kLWCrVm",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "oracle-formal-crypto": {
+    "job": "oracle-formal-crypto",
+    "n_completed_trials": 1,
+    "n_errors": 1,
+    "reward_mean": null,
+    "trial_dir": "formal-crypto__BgoiaYb",
+    "exception_type": "RuntimeError"
+  },
+  "oracle-freecad-impeller": {
+    "job": "oracle-freecad-impeller",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "freecad-impeller__n6EL7yW",
+    "exception_type": null,
+    "reward_txt": "1.0"
+  },
+  "oracle-freecad-platform-drawing": {
+    "job": "oracle-freecad-platform-drawing",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "freecad-platform-drawing__cuuZhTy",
+    "exception_type": null,
+    "reward_txt": "1.0"
+  },
+  "oracle-freecad-spring-clip": {
+    "job": "oracle-freecad-spring-clip",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "freecad-spring-clip__R5ZYLa2",
+    "exception_type": null,
+    "reward_txt": "0.0"
+  },
+  "oracle-freight-dispatch-shift": {
+    "job": "oracle-freight-dispatch-shift",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "freight-dispatch-shift__2CRBMEM",
+    "exception_type": null,
+    "reward_txt": "1.0"
+  },
+  "oracle-glycan-ms2-elucidation": {
+    "job": "oracle-glycan-ms2-elucidation",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "glycan-ms2-elucidation__o2oyoxM",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "oracle-gsea-proteomics": {
+    "job": "oracle-gsea-proteomics",
+    "n_completed_trials": 1,
+    "n_errors": 1,
+    "reward_mean": null,
+    "trial_dir": "gsea-proteomics__cs8c4PP",
+    "exception_type": "RuntimeError"
+  },
+  "oracle-heat-pump-warranty": {
+    "job": "oracle-heat-pump-warranty",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "heat-pump-warranty__UmZKfGD",
+    "exception_type": null,
+    "reward_txt": "1.0"
+  },
+  "oracle-interleaved-vigenere": {
+    "job": "oracle-interleaved-vigenere",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "interleaved-vigenere__XKiZ4BR",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "oracle-kv-live-surgery": {
+    "job": "oracle-kv-live-surgery",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "kv-live-surgery__C473kxj",
+    "exception_type": null,
+    "reward_txt": "1.0"
+  },
+  "oracle-mp-checkpoint-consolidation": {
+    "job": "oracle-mp-checkpoint-consolidation",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "mp-checkpoint-consolidation__tzrsY9V",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "oracle-music-harmony": {
+    "job": "oracle-music-harmony",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "music-harmony__ZdhgVqL",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "oracle-mvcc-lsm-compaction": {
+    "job": "oracle-mvcc-lsm-compaction",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "mvcc-lsm-compaction__inB5pof",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "oracle-nextjs-performance": {
+    "job": "oracle-nextjs-performance",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "nextjs-performance__bSbsr65",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "oracle-ontology-kg-querying": {
+    "job": "oracle-ontology-kg-querying",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "ontology-kg-querying__6h8DjUu",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "oracle-photonic-waveguide-routing": {
+    "job": "oracle-photonic-waveguide-routing",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "photonic-waveguide-routing__ByNuSyR",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "oracle-production-planning": {
+    "job": "oracle-production-planning",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "production-planning__ius6RPt",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "oracle-react-lead-form": {
+    "job": "oracle-react-lead-form",
+    "n_completed_trials": 1,
+    "n_errors": 1,
+    "reward_mean": 1.0,
+    "trial_dir": "react-lead-form__tzTkTWA",
+    "exception_type": "NonZeroAgentExitCodeError",
+    "reward_txt": "1"
+  },
+  "oracle-retro-console-soc": {
+    "job": "oracle-retro-console-soc",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "retro-console-soc__WBmkT3o",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "oracle-risk-scorer-replay": {
+    "job": "oracle-risk-scorer-replay",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "risk-scorer-replay__ipSNnFN",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "oracle-roy-polymorph-cn": {
+    "job": "oracle-roy-polymorph-cn",
+    "n_completed_trials": 1,
+    "n_errors": 1,
+    "reward_mean": null,
+    "trial_dir": "roy-polymorph-cn__RRTeYGD",
+    "exception_type": "RuntimeError"
+  },
+  "oracle-rs-archive-clone": {
+    "job": "oracle-rs-archive-clone",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "rs-archive-clone__8WR82yj",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "oracle-session-window-debug": {
+    "job": "oracle-session-window-debug",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "session-window-debug__xUuCzCS",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "oracle-shadow-relay": {
+    "job": "oracle-shadow-relay",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "shadow-relay__hfwjQp6",
+    "exception_type": null,
+    "reward_txt": "1.0"
+  },
+  "oracle-sound-change-cascade": {
+    "job": "oracle-sound-change-cascade",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "sound-change-cascade__FitSgWP",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "oracle-vllm-deepseek-streaming": {
+    "job": "oracle-vllm-deepseek-streaming",
+    "n_completed_trials": 1,
+    "n_errors": 1,
+    "reward_mean": null,
+    "trial_dir": "vllm-deepseek-streaming__r7sQdRv",
+    "exception_type": "RuntimeError"
+  },
+  "oracle-wal-recovery-ordering": {
+    "job": "oracle-wal-recovery-ordering",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "wal-recovery-ordering__7pHE7oT",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "pi__batched-eval-parity": {
+    "job": "pi__batched-eval-parity",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "batched-eval-parity__6mnBHp2",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "pi__bun-sourcemap-leak": {
+    "job": "pi__bun-sourcemap-leak",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "bun-sourcemap-leak__GSXHQwF",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "pi__cargo-flight-dispatch": {
+    "job": "pi__cargo-flight-dispatch",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "cargo-flight-dispatch__y9kzQEU",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "pi__embedding-drift-monitor": {
+    "job": "pi__embedding-drift-monitor",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "embedding-drift-monitor__YcrzY6K",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "pi__fin-saccr-rwa": {
+    "job": "pi__fin-saccr-rwa",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "fin-saccr-rwa__SpUqDKt",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "pi__foodstuff-beta-activity": {
+    "job": "pi__foodstuff-beta-activity",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "foodstuff-beta-activity__QMCcxaU",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "pi__freecad-impeller": {
+    "job": "pi__freecad-impeller",
+    "n_completed_trials": 1,
+    "n_errors": 1,
+    "reward_mean": null,
+    "trial_dir": "freecad-impeller__WATS6oC",
+    "exception_type": "RuntimeError"
+  },
+  "pi__freight-dispatch-shift": {
+    "job": "pi__freight-dispatch-shift",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "freight-dispatch-shift__PtQ24vb",
+    "exception_type": null,
+    "reward_txt": "0.0"
+  },
+  "pi__glycan-ms2-elucidation": {
+    "job": "pi__glycan-ms2-elucidation",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "glycan-ms2-elucidation__sdqhass",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "pi__heat-pump-warranty": {
+    "job": "pi__heat-pump-warranty",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "heat-pump-warranty__aGgegY2",
+    "exception_type": null,
+    "reward_txt": "0.0"
+  },
+  "pi__interleaved-vigenere": {
+    "job": "pi__interleaved-vigenere",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "interleaved-vigenere__dDqsKbH",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "pi__kv-live-surgery": {
+    "job": "pi__kv-live-surgery",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "kv-live-surgery__MyGw3HZ",
+    "exception_type": null,
+    "reward_txt": "0.0"
+  },
+  "pi__mp-checkpoint-consolidation": {
+    "job": "pi__mp-checkpoint-consolidation",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "mp-checkpoint-consolidation__CgnkSAi",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "pi__music-harmony": {
+    "job": "pi__music-harmony",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "music-harmony__xee87dQ",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "pi__mvcc-lsm-compaction": {
+    "job": "pi__mvcc-lsm-compaction",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "mvcc-lsm-compaction__TrptYNH",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "pi__ontology-kg-querying": {
+    "job": "pi__ontology-kg-querying",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "ontology-kg-querying__AmkStpq",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "pi__photonic-waveguide-routing": {
+    "job": "pi__photonic-waveguide-routing",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "photonic-waveguide-routing__7zDCmb6",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "pi__production-planning": {
+    "job": "pi__production-planning",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "production-planning__CqDGkM5",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "pi__react-lead-form": {
+    "job": "pi__react-lead-form",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "react-lead-form__kRjNFXP",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "pi__retro-console-soc": {
+    "job": "pi__retro-console-soc",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "retro-console-soc__Ekp3XJT",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "pi__risk-scorer-replay": {
+    "job": "pi__risk-scorer-replay",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "risk-scorer-replay__U52s4ub",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "pi__rs-archive-clone": {
+    "job": "pi__rs-archive-clone",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "rs-archive-clone__ntTac9z",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "pi__session-window-debug": {
+    "job": "pi__session-window-debug",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "session-window-debug__h4aDiJY",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "pi__shadow-relay": {
+    "job": "pi__shadow-relay",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "shadow-relay__hLQ9a82",
+    "exception_type": null,
+    "reward_txt": "0.0"
+  },
+  "pi__sound-change-cascade": {
+    "job": "pi__sound-change-cascade",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "sound-change-cascade__mvASMAb",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "pi__wal-recovery-ordering": {
+    "job": "pi__wal-recovery-ordering",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "wal-recovery-ordering__omMSVMm",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "puku-cli__batched-eval-parity": {
+    "job": "puku-cli__batched-eval-parity",
+    "n_completed_trials": 1,
+    "n_errors": 1,
+    "reward_mean": 0.0,
+    "trial_dir": "batched-eval-parity__LPRv4YB",
+    "exception_type": "AgentTimeoutError",
+    "reward_txt": "0"
+  },
+  "puku-cli__bun-sourcemap-leak": {
+    "job": "puku-cli__bun-sourcemap-leak",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "bun-sourcemap-leak__zEF4WZ8",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "puku-cli__cargo-flight-dispatch": {
+    "job": "puku-cli__cargo-flight-dispatch",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "cargo-flight-dispatch__oxvfZUy",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "puku-cli__embedding-drift-monitor": {
+    "job": "puku-cli__embedding-drift-monitor",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "embedding-drift-monitor__WeUXk8X",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "puku-cli__fin-saccr-rwa": {
+    "job": "puku-cli__fin-saccr-rwa",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "fin-saccr-rwa__th2KLDi",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "puku-cli__foodstuff-beta-activity": {
+    "job": "puku-cli__foodstuff-beta-activity",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "foodstuff-beta-activity__ZVYMXRG",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "puku-cli__freecad-impeller": {
+    "job": "puku-cli__freecad-impeller",
+    "n_completed_trials": 1,
+    "n_errors": 1,
+    "reward_mean": null,
+    "trial_dir": "freecad-impeller__VxSbqTa",
+    "exception_type": "RuntimeError"
+  },
+  "puku-cli__freecad-platform-drawing": {
+    "job": "puku-cli__freecad-platform-drawing",
+    "n_completed_trials": 1,
+    "n_errors": 1,
+    "reward_mean": null,
+    "trial_dir": "freecad-platform-drawing__hZfPU3U",
+    "exception_type": "UnknownApiError"
+  },
+  "puku-cli__freight-dispatch-shift": {
+    "job": "puku-cli__freight-dispatch-shift",
+    "n_completed_trials": 1,
+    "n_errors": 1,
+    "reward_mean": 0.0,
+    "trial_dir": "freight-dispatch-shift__o3VXx5L",
+    "exception_type": "AgentTimeoutError",
+    "reward_txt": "0.0"
+  },
+  "puku-cli__glycan-ms2-elucidation": {
+    "job": "puku-cli__glycan-ms2-elucidation",
+    "n_completed_trials": 1,
+    "n_errors": 1,
+    "reward_mean": 0.0,
+    "trial_dir": "glycan-ms2-elucidation__YWxe8bM",
+    "exception_type": "AgentTimeoutError",
+    "reward_txt": "0"
+  },
+  "puku-cli__heat-pump-warranty": {
+    "job": "puku-cli__heat-pump-warranty",
+    "n_completed_trials": 1,
+    "n_errors": 1,
+    "reward_mean": 0.0,
+    "trial_dir": "heat-pump-warranty__baFRMDy",
+    "exception_type": "AgentTimeoutError",
+    "reward_txt": "0.0"
+  },
+  "puku-cli__interleaved-vigenere": {
+    "job": "puku-cli__interleaved-vigenere",
+    "n_completed_trials": 1,
+    "n_errors": 1,
+    "reward_mean": 0.0,
+    "trial_dir": "interleaved-vigenere__GU2eWKB",
+    "exception_type": "AgentTimeoutError",
+    "reward_txt": "0"
+  },
+  "puku-cli__kv-live-surgery": {
+    "job": "puku-cli__kv-live-surgery",
+    "n_completed_trials": 1,
+    "n_errors": 1,
+    "reward_mean": 0.0,
+    "trial_dir": "kv-live-surgery__eM9MWcD",
+    "exception_type": "AgentTimeoutError",
+    "reward_txt": "0.0"
+  },
+  "puku-cli__mp-checkpoint-consolidation": {
+    "job": "puku-cli__mp-checkpoint-consolidation",
+    "n_completed_trials": 1,
+    "n_errors": 1,
+    "reward_mean": 0.0,
+    "trial_dir": "mp-checkpoint-consolidation__ES6gnU2",
+    "exception_type": "AgentTimeoutError",
+    "reward_txt": "0"
+  },
+  "puku-cli__music-harmony": {
+    "job": "puku-cli__music-harmony",
+    "n_completed_trials": 1,
+    "n_errors": 1,
+    "reward_mean": 0.0,
+    "trial_dir": "music-harmony__p3YF932",
+    "exception_type": "OutputTokenExceededError",
+    "reward_txt": "0"
+  },
+  "puku-cli__mvcc-lsm-compaction": {
+    "job": "puku-cli__mvcc-lsm-compaction",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "mvcc-lsm-compaction__nbJ42AY",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "puku-cli__ontology-kg-querying": {
+    "job": "puku-cli__ontology-kg-querying",
+    "n_completed_trials": 1,
+    "n_errors": 1,
+    "reward_mean": 0.0,
+    "trial_dir": "ontology-kg-querying__oh3yZhy",
+    "exception_type": "OutputTokenExceededError",
+    "reward_txt": "0"
+  },
+  "puku-cli__photonic-waveguide-routing": {
+    "job": "puku-cli__photonic-waveguide-routing",
+    "n_completed_trials": 1,
+    "n_errors": 1,
+    "reward_mean": 0.0,
+    "trial_dir": "photonic-waveguide-routing__pKLBujB",
+    "exception_type": "AgentTimeoutError",
+    "reward_txt": "0"
+  },
+  "puku-cli__production-planning": {
+    "job": "puku-cli__production-planning",
+    "n_completed_trials": 1,
+    "n_errors": 1,
+    "reward_mean": 0.0,
+    "trial_dir": "production-planning__Qotm3rz",
+    "exception_type": "AgentTimeoutError",
+    "reward_txt": "0"
+  },
+  "puku-cli__react-lead-form": {
+    "job": "puku-cli__react-lead-form",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "react-lead-form__CPFjQbm",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "puku-cli__retro-console-soc": {
+    "job": "puku-cli__retro-console-soc",
+    "n_completed_trials": 1,
+    "n_errors": 1,
+    "reward_mean": 0.0,
+    "trial_dir": "retro-console-soc__2PRa7pd",
+    "exception_type": "OutputTokenExceededError",
+    "reward_txt": "0"
+  },
+  "puku-cli__risk-scorer-replay": {
+    "job": "puku-cli__risk-scorer-replay",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "risk-scorer-replay__BdugzyE",
+    "exception_type": null,
+    "reward_txt": "1"
+  },
+  "puku-cli__rs-archive-clone": {
+    "job": "puku-cli__rs-archive-clone",
+    "n_completed_trials": 1,
+    "n_errors": 1,
+    "reward_mean": 0.0,
+    "trial_dir": "rs-archive-clone__8BS8FpX",
+    "exception_type": "AgentTimeoutError",
+    "reward_txt": "0"
+  },
+  "puku-cli__session-window-debug": {
+    "job": "puku-cli__session-window-debug",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "session-window-debug__2o7ewqr",
+    "exception_type": null,
+    "reward_txt": "0"
+  },
+  "puku-cli__shadow-relay": {
+    "job": "puku-cli__shadow-relay",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 1.0,
+    "trial_dir": "shadow-relay__aDyfr4n",
+    "exception_type": null,
+    "reward_txt": "1.0"
+  },
+  "puku-cli__sound-change-cascade": {
+    "job": "puku-cli__sound-change-cascade",
+    "n_completed_trials": 1,
+    "n_errors": 1,
+    "reward_mean": 0.0,
+    "trial_dir": "sound-change-cascade__vHpCqjj",
+    "exception_type": "AgentTimeoutError",
+    "reward_txt": "0"
+  },
+  "puku-cli__wal-recovery-ordering": {
+    "job": "puku-cli__wal-recovery-ordering",
+    "n_completed_trials": 1,
+    "n_errors": 0,
+    "reward_mean": 0.0,
+    "trial_dir": "wal-recovery-ordering__tQGuvkQ",
+    "exception_type": null,
+    "reward_txt": "0"
+  }
+}

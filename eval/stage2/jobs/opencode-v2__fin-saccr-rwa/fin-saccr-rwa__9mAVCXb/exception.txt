@@ -1,0 +1,35 @@
+Traceback (most recent call last):
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/single_step.py", line 77, in _run_agent
+    await self._run_agent_phase(
+    ...<5 lines>...
+    )
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 808, in _run_agent_phase
+    await wait_for_real_time(
+    ...<6 lines>...
+    )
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/deadline.py", line 56, in wait_for_real_time
+    result = await aw
+             ^^^^^^^^
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/agents/installed/base.py", line 202, in wrapper
+    return await fn(self, instruction, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/agents/installed/opencode_v2.py", line 421, in run
+    await self.exec_as_agent(
+    ...<8 lines>...
+    )
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/agents/installed/base.py", line 1126, in exec_as_agent
+    return await self._exec(
+           ^^^^^^^^^^^^^^^^^
+        environment, command, env=env, cwd=cwd, timeout_sec=timeout_sec
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/data/home/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/agents/installed/base.py", line 1093, in _exec
+    raise self._classify_exec_error(command, result)
+harbor.agents.installed.base.NonZeroAgentExitCodeError: Command failed (exit 1): set -o pipefail; /root/.harbor/agents/opencode-v2/node_modules/.bin/opencode run --standalone --model='anthropic/deepseek-v4p1-flash-1214#max' --format=json --thinking --auto 2>&1 </tmp/opencode-v2-instruction-6508ed7c2f1048349c053f02104d1bd7.txt | stdbuf -oL tee /logs/agent/opencode-v2.txt
+stdout: {"type":"step_start","timestamp":1798043334155,"sessionID":"ses_d5c441079ffeKRIRuZSlQ4F83I","part":{"id":"prt_2a3bbf60b0010G2dU4qKDfEjrm","sessionID":"ses_d5c441079ffeKRIRuZSlQ4F83I","messageID":"msg_2a3bbf3b4001EYWNrNn4UFAqn9","type":"step-start"}}
+ ... [1743155 chars truncated] ... apped to EUR IR, USD IR and EURUSD FX legs, and separate Energy/Metals commodity hedging sets summed under Article 280e.","time":{"start":1798044161829,"end":1798044163395}}}
+{"type":"step_finish","timestamp":1798044163419,"sessionID":"ses_d5c441079ffeKRIRuZSlQ4F83I","part":{"id":"prt_2a3c89d5b001Ci4I0ReV9OF7en","sessionID":"ses_d5c441079ffeKRIRuZSlQ4F83I","messageID":"msg_2a3c811620012QxJ6UtqnnvR71","type":"step-finish","reason":"stop","cost":0.0050526419999999996,"tokens":{"input":2296,"output":7035,"reasoning":0,"cache":{"read":162414,"write":0}}}}
+{"type":"error","timestamp":1798044163467,"sessionID":"ses_d5c441079ffeKRIRuZSlQ4F83I","error":{"type":"unknown","message":"Cancelled a request for input this run cannot answer: Web Search"}}
+
+stderr: None

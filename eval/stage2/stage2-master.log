@@ -1,0 +1,925 @@
+=== STAGE 2 START (2026-12-23T15:19:34Z) STOP_BEFORE_EPOCH=1798063435 AGENT_TIMEOUT_MULT=0.125 ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.2G  8.6G  42% /
+/dev/vdb         20G   16G  3.7G  82% /data
+
+########################################################
+### PHASE 2A: puku-cli 60m re-runs: session-window-debug interleaved-vigenere sound-change-cascade (2026-12-23T15:19:34Z)
+########################################################
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.2G  8.6G  42% /
+/dev/vdb         20G   16G  3.7G  82% /data
+--- PHASE 2A RESULT: session-window-debug ---
+>>> TASK CONFIG: session-window-debug (cpus=2 host=4 eff_agent_to=3600s ver_to=300s mult=0.125 conc=4 oracle_to=2100s harness_to=5400s)
+>>> DONE: puku-cli__session-window-debug (rc=0)
+=== TASK session-window-debug SUMMARY (16:02:13Z) ===
+  puku-cli__session-window-debug: reward=0.0 errors=0 completed=1 exc=None
+=== PROXY STATS ===
+{'total_usd': 1.130802, 'max_total_usd': 58.0, 'remaining_usd': 56.869198, 'total_requests': 900, 'error_requests': 15, 'blocked_budget': 0}
+=== DISK BEFORE PRUNE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  8.1G  6.8G  55% /
+/dev/vdb         20G   16G  3.7G  82% /data
+--- PHASE 2A RESULT: interleaved-vigenere ---
+>>> TASK CONFIG: interleaved-vigenere (cpus=4 host=4 eff_agent_to=3600s ver_to=900s mult=0.125 conc=4 oracle_to=2700s harness_to=5700s)
+>>> DONE: puku-cli__interleaved-vigenere (rc=0)
+=== TASK interleaved-vigenere SUMMARY (16:21:27Z) ===
+  puku-cli__interleaved-vigenere: reward=0.0 errors=1 completed=1 exc=AgentTimeoutError
+=== PROXY STATS ===
+{'total_usd': 1.417536, 'max_total_usd': 58.0, 'remaining_usd': 56.582464, 'total_requests': 1066, 'error_requests': 19, 'blocked_budget': 0}
+=== DISK BEFORE PRUNE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  8.4G  6.5G  57% /
+/dev/vdb         20G   16G  3.7G  82% /data
+--- PHASE 2A RESULT: sound-change-cascade ---
+>>> TASK CONFIG: sound-change-cascade (cpus=2 host=4 eff_agent_to=3600s ver_to=300s mult=0.125 conc=4 oracle_to=2100s harness_to=5400s)
+>>> DONE: puku-cli__sound-change-cascade (rc=0)
+=== TASK sound-change-cascade SUMMARY (16:21:16Z) ===
+  puku-cli__sound-change-cascade: reward=0.0 errors=1 completed=1 exc=AgentTimeoutError
+=== PROXY STATS ===
+{'total_usd': 1.417536, 'max_total_usd': 58.0, 'remaining_usd': 56.582464, 'total_requests': 1066, 'error_requests': 19, 'blocked_budget': 0}
+=== DISK BEFORE PRUNE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  8.9G  5.9G  61% /
+/dev/vdb         20G   16G  3.7G  82% /data
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.2G  8.6G  42% /
+/dev/vdb         20G   16G  3.7G  82% /data
+
+########################################################
+### STAGE 2 TASK (conc=4): bun-sourcemap-leak (2026-12-23T16:21:30Z)
+########################################################
+>>> TASK CONFIG: bun-sourcemap-leak (cpus=2 host=4 eff_agent_to=3600s ver_to=600s mult=0.125 conc=4 oracle_to=2400s harness_to=5400s)
+>>> ORACLE PRE-BUILD & VALIDATE: oracle-bun-sourcemap-leak (16:21:30Z)
+>>> ORACLE DONE: oracle-bun-sourcemap-leak reward=1.0 (16:23:17Z)
+>>> DONE: pi__bun-sourcemap-leak (rc=0)
+>>> DONE: puku-cli__bun-sourcemap-leak (rc=0)
+>>> DONE: claude-code__bun-sourcemap-leak (rc=0)
+>>> DONE: opencode-v2__bun-sourcemap-leak (rc=0)
+=== TASK bun-sourcemap-leak SUMMARY (16:27:31Z) ===
+  claude-code__bun-sourcemap-leak: reward=0.0 errors=0 completed=1 exc=None
+  puku-cli__bun-sourcemap-leak: reward=0.0 errors=0 completed=1 exc=None
+  opencode-v2__bun-sourcemap-leak: reward=0.0 errors=0 completed=1 exc=None
+  pi__bun-sourcemap-leak: reward=0.0 errors=0 completed=1 exc=None
+=== PROXY STATS ===
+{'total_usd': 1.508004, 'max_total_usd': 58.0, 'remaining_usd': 56.491996, 'total_requests': 1131, 'error_requests': 19, 'blocked_budget': 0}
+=== DISK BEFORE PRUNE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  7.4G  7.5G  50% /
+/dev/vdb         20G   16G  3.7G  82% /data
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.2G  8.6G  42% /
+/dev/vdb         20G   16G  3.7G  82% /data
+
+########################################################
+### STAGE 2 TASK (conc=4): fin-saccr-rwa (2026-12-23T16:27:32Z)
+########################################################
+>>> TASK CONFIG: fin-saccr-rwa (cpus=2 host=4 eff_agent_to=3600s ver_to=600s mult=0.125 conc=4 oracle_to=2400s harness_to=5400s)
+>>> ORACLE PRE-BUILD & VALIDATE: oracle-fin-saccr-rwa (16:27:32Z)
+>>> ORACLE DONE: oracle-fin-saccr-rwa reward=1.0 (16:28:26Z)
+>>> DONE: pi__fin-saccr-rwa (rc=0)
+>>> DONE: claude-code__fin-saccr-rwa (rc=0)
+>>> DONE: opencode-v2__fin-saccr-rwa (rc=0)
+>>> DONE: puku-cli__fin-saccr-rwa (rc=0)
+=== TASK fin-saccr-rwa SUMMARY (17:07:58Z) ===
+  claude-code__fin-saccr-rwa: reward=1.0 errors=0 completed=1 exc=None
+  puku-cli__fin-saccr-rwa: reward=1.0 errors=0 completed=1 exc=None
+  opencode-v2__fin-saccr-rwa: reward=1.0 errors=1 completed=1 exc=NonZeroAgentExitCodeError
+  pi__fin-saccr-rwa: reward=0.0 errors=0 completed=1 exc=None
+=== PROXY STATS ===
+{'total_usd': 2.319166, 'max_total_usd': 58.0, 'remaining_usd': 55.680834, 'total_requests': 1459, 'error_requests': 19, 'blocked_budget': 0}
+=== DISK BEFORE PRUNE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  7.0G  7.8G  48% /
+/dev/vdb         20G   16G  3.7G  82% /data
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.2G  8.6G  42% /
+/dev/vdb         20G   16G  3.7G  82% /data
+
+########################################################
+### STAGE 2 TASK (conc=4): foodstuff-beta-activity (2026-12-23T17:07:59Z)
+########################################################
+>>> TASK CONFIG: foodstuff-beta-activity (cpus=2 host=4 eff_agent_to=3600s ver_to=120s mult=0.125 conc=4 oracle_to=1920s harness_to=5400s)
+>>> ORACLE PRE-BUILD & VALIDATE: oracle-foodstuff-beta-activity (17:07:59Z)
+>>> ORACLE DONE: oracle-foodstuff-beta-activity reward=1.0 (17:08:58Z)
+>>> DONE: pi__foodstuff-beta-activity (rc=0)
+>>> DONE: claude-code__foodstuff-beta-activity (rc=0)
+>>> DONE: opencode-v2__foodstuff-beta-activity (rc=0)
+>>> DONE: puku-cli__foodstuff-beta-activity (rc=0)
+=== TASK foodstuff-beta-activity SUMMARY (17:39:32Z) ===
+  claude-code__foodstuff-beta-activity: reward=0.0 errors=0 completed=1 exc=None
+  puku-cli__foodstuff-beta-activity: reward=0.0 errors=0 completed=1 exc=None
+  opencode-v2__foodstuff-beta-activity: reward=0.0 errors=0 completed=1 exc=None
+  pi__foodstuff-beta-activity: reward=0.0 errors=0 completed=1 exc=None
+=== PROXY STATS ===
+{'total_usd': 2.967868, 'max_total_usd': 58.0, 'remaining_usd': 55.032132, 'total_requests': 1642, 'error_requests': 22, 'blocked_budget': 0}
+=== DISK BEFORE PRUNE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.9G  8.0G  47% /
+/dev/vdb         20G   16G  3.6G  82% /data
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.2G  8.6G  42% /
+/dev/vdb         20G   16G  3.6G  82% /data
+
+########################################################
+### STAGE 2 TASK (conc=4): music-harmony (2026-12-23T17:39:33Z)
+########################################################
+>>> TASK CONFIG: music-harmony (cpus=2 host=4 eff_agent_to=3600s ver_to=60s mult=0.125 conc=4 oracle_to=1860s harness_to=5400s)
+>>> ORACLE PRE-BUILD & VALIDATE: oracle-music-harmony (17:39:33Z)
+>>> ORACLE DONE: oracle-music-harmony reward=1.0 (17:40:42Z)
+>>> DONE: pi__music-harmony (rc=0)
+>>> DONE: puku-cli__music-harmony (rc=0)
+>>> DONE: opencode-v2__music-harmony (rc=0)
+>>> DONE: claude-code__music-harmony (rc=0)
+=== TASK music-harmony SUMMARY (18:25:25Z) ===
+  claude-code__music-harmony: reward=0.0 errors=0 completed=1 exc=None
+  puku-cli__music-harmony: reward=0.0 errors=1 completed=1 exc=OutputTokenExceededError
+  opencode-v2__music-harmony: reward=0.0 errors=1 completed=1 exc=NonZeroAgentExitCodeError
+  pi__music-harmony: reward=0.0 errors=0 completed=1 exc=None
+=== PROXY STATS ===
+{'total_usd': 4.069968, 'max_total_usd': 58.0, 'remaining_usd': 53.930032, 'total_requests': 2030, 'error_requests': 22, 'blocked_budget': 0}
+=== DISK BEFORE PRUNE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  7.2G  7.7G  49% /
+/dev/vdb         20G   16G  3.6G  82% /data
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.2G  8.6G  42% /
+/dev/vdb         20G   16G  3.6G  82% /data
+
+########################################################
+### STAGE 2 TASK (conc=4): production-planning (2026-12-23T18:25:27Z)
+########################################################
+>>> TASK CONFIG: production-planning (cpus=2 host=4 eff_agent_to=3600s ver_to=120s mult=0.125 conc=4 oracle_to=1920s harness_to=5400s)
+>>> ORACLE PRE-BUILD & VALIDATE: oracle-production-planning (18:25:27Z)
+>>> ORACLE DONE: oracle-production-planning reward=1.0 (18:26:36Z)
+>>> DONE: opencode-v2__production-planning (rc=0)
+>>> DONE: pi__production-planning (rc=0)
+>>> DONE: claude-code__production-planning (rc=0)
+=== STAGE 2 START (2026-12-24T02:47:11Z) STOP_BEFORE_EPOCH=1798104695 AGENT_TIMEOUT_MULT=0.125 ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.5G  8.3G  44% /
+/dev/vdb         20G   16G  3.6G  82% /data
+>>> PHASE 2A SKIP (already complete): puku-cli__session-window-debug
+>>> PHASE 2A SKIP (already complete): puku-cli__interleaved-vigenere
+>>> PHASE 2A SKIP (already complete): puku-cli__sound-change-cascade
+>>> TASK SKIP (all 4 harnesses complete): bun-sourcemap-leak
+>>> TASK SKIP (all 4 harnesses complete): fin-saccr-rwa
+>>> TASK SKIP (all 4 harnesses complete): foodstuff-beta-activity
+>>> TASK SKIP (all 4 harnesses complete): music-harmony
+
+########################################################
+### STAGE 2 TASK (conc=4): production-planning (2026-12-24T02:47:12Z)
+########################################################
+>>> TASK CONFIG: production-planning (cpus=2 host=4 eff_agent_to=3600s ver_to=120s mult=0.125 conc=4 oracle_to=1920s harness_to=5400s)
+>>> ORACLE SKIP (already validated 1.0): oracle-production-planning
+>>> SKIP (already completed): opencode-v2__production-planning
+>>> SKIP (already completed): claude-code__production-planning
+>>> SKIP (already completed): pi__production-planning
+>>> DONE: puku-cli__production-planning (rc=0)
+=== TASK production-planning SUMMARY (03:48:12Z) ===
+  claude-code__production-planning: reward=0.0 errors=0 completed=1 exc=None
+  puku-cli__production-planning: reward=0.0 errors=1 completed=1 exc=AgentTimeoutError
+  opencode-v2__production-planning: reward=1.0 errors=0 completed=1 exc=None
+  pi__production-planning: reward=1.0 errors=0 completed=1 exc=None
+=== PROXY STATS ===
+{'total_usd': 5.450126, 'max_total_usd': 58.0, 'remaining_usd': 52.549874, 'total_requests': 2380, 'error_requests': 24, 'blocked_budget': 0}
+=== DISK BEFORE PRUNE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  7.1G  7.8G  48% /
+/dev/vdb         20G   16G  3.6G  82% /data
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.3G  8.6G  43% /
+/dev/vdb         20G   16G  3.6G  82% /data
+
+########################################################
+### STAGE 2 TASK (conc=4): risk-scorer-replay (2026-12-24T03:48:14Z)
+########################################################
+>>> TASK CONFIG: risk-scorer-replay (cpus=2 host=4 eff_agent_to=3600s ver_to=300s mult=0.125 conc=4 oracle_to=2100s harness_to=5400s)
+>>> ORACLE PRE-BUILD & VALIDATE: oracle-risk-scorer-replay (03:48:14Z)
+>>> ORACLE DONE: oracle-risk-scorer-replay reward=1.0 (03:50:03Z)
+>>> DONE: puku-cli__risk-scorer-replay (rc=0)
+>>> DONE: pi__risk-scorer-replay (rc=0)
+>>> DONE: opencode-v2__risk-scorer-replay (rc=0)
+>>> DONE: claude-code__risk-scorer-replay (rc=0)
+=== TASK risk-scorer-replay SUMMARY (04:10:43Z) ===
+  claude-code__risk-scorer-replay: reward=0.0 errors=0 completed=1 exc=None
+  puku-cli__risk-scorer-replay: reward=None errors=1 completed=1 exc=NonZeroAgentExitCodeError
+  opencode-v2__risk-scorer-replay: reward=0.0 errors=0 completed=1 exc=None
+  pi__risk-scorer-replay: reward=0.0 errors=1 completed=1 exc=NonZeroAgentExitCodeError
+=== PROXY STATS ===
+{'total_usd': 5.878846, 'max_total_usd': 58.0, 'remaining_usd': 52.121154, 'total_requests': 2586, 'error_requests': 24, 'blocked_budget': 0}
+=== DISK BEFORE PRUNE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  7.5G  7.4G  51% /
+/dev/vdb         20G   17G  3.5G  83% /data
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.3G  8.6G  43% /
+/dev/vdb         20G   17G  3.5G  83% /data
+
+########################################################
+### STAGE 2 TASK (conc=4): roy-polymorph-cn (2026-12-24T04:10:45Z)
+########################################################
+>>> TASK CONFIG: roy-polymorph-cn (cpus=2 host=4 eff_agent_to=3600s ver_to=300s mult=0.125 conc=4 oracle_to=2100s harness_to=5400s)
+>>> ORACLE PRE-BUILD & VALIDATE: oracle-roy-polymorph-cn (04:10:46Z)
+>>> ORACLE DONE: oracle-roy-polymorph-cn reward=? (04:11:22Z)
+!!! ORACLE did not score 1.0 on roy-polymorph-cn (?) — skipping task.
+!!! Task roy-polymorph-cn exited with rc=1 — continuing to next task.
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.3G  8.6G  43% /
+/dev/vdb         20G   17G  3.5G  83% /data
+
+########################################################
+### STAGE 2 TASK (conc=4): photonic-waveguide-routing (2026-12-24T04:11:23Z)
+########################################################
+>>> TASK CONFIG: photonic-waveguide-routing (cpus=2 host=4 eff_agent_to=3600s ver_to=300s mult=0.125 conc=4 oracle_to=2100s harness_to=5400s)
+>>> ORACLE PRE-BUILD & VALIDATE: oracle-photonic-waveguide-routing (04:11:23Z)
+>>> ORACLE DONE: oracle-photonic-waveguide-routing reward=1.0 (04:14:04Z)
+>>> DONE: pi__photonic-waveguide-routing (rc=0)
+>>> DONE: opencode-v2__photonic-waveguide-routing (rc=0)
+>>> DONE: claude-code__photonic-waveguide-routing (rc=0)
+>>> DONE: puku-cli__photonic-waveguide-routing (rc=0)
+=== TASK photonic-waveguide-routing SUMMARY (05:15:00Z) ===
+  claude-code__photonic-waveguide-routing: reward=1.0 errors=0 completed=1 exc=None
+  puku-cli__photonic-waveguide-routing: reward=0.0 errors=1 completed=1 exc=AgentTimeoutError
+  opencode-v2__photonic-waveguide-routing: reward=0.0 errors=1 completed=1 exc=NonZeroAgentExitCodeError
+  pi__photonic-waveguide-routing: reward=0.0 errors=0 completed=1 exc=None
+=== PROXY STATS ===
+{'total_usd': 6.950902, 'max_total_usd': 58.0, 'remaining_usd': 51.049098, 'total_requests': 2827, 'error_requests': 25, 'blocked_budget': 0}
+=== DISK BEFORE PRUNE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  7.3G  7.6G  49% /
+/dev/vdb         20G   17G  3.5G  83% /data
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.3G  8.6G  43% /
+/dev/vdb         20G   17G  3.5G  83% /data
+
+########################################################
+### STAGE 2 TASK (conc=4): react-lead-form (2026-12-24T05:15:02Z)
+########################################################
+>>> TASK CONFIG: react-lead-form (cpus=2 host=4 eff_agent_to=3600s ver_to=900s mult=0.125 conc=4 oracle_to=2700s harness_to=5700s)
+>>> ORACLE PRE-BUILD & VALIDATE: oracle-react-lead-form (05:15:02Z)
+>>> ORACLE DONE: oracle-react-lead-form reward=1.0 (05:18:20Z)
+>>> DONE: pi__react-lead-form (rc=0)
+>>> DONE: puku-cli__react-lead-form (rc=0)
+>>> DONE: opencode-v2__react-lead-form (rc=0)
+>>> DONE: claude-code__react-lead-form (rc=0)
+=== TASK react-lead-form SUMMARY (05:31:42Z) ===
+  claude-code__react-lead-form: reward=1.0 errors=0 completed=1 exc=None
+  puku-cli__react-lead-form: reward=1.0 errors=0 completed=1 exc=None
+  opencode-v2__react-lead-form: reward=1.0 errors=0 completed=1 exc=None
+  pi__react-lead-form: reward=1.0 errors=0 completed=1 exc=None
+=== PROXY STATS ===
+{'total_usd': 7.219648, 'max_total_usd': 58.0, 'remaining_usd': 50.780352, 'total_requests': 2952, 'error_requests': 25, 'blocked_budget': 0}
+=== DISK BEFORE PRUNE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  7.7G  7.1G  52% /
+/dev/vdb         20G   17G  3.5G  83% /data
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.3G  8.6G  43% /
+/dev/vdb         20G   17G  3.5G  83% /data
+
+########################################################
+### STAGE 2 TASK (conc=4): batched-eval-parity (2026-12-24T05:31:45Z)
+########################################################
+>>> TASK CONFIG: batched-eval-parity (cpus=2 host=4 eff_agent_to=3600s ver_to=900s mult=0.125 conc=4 oracle_to=2700s harness_to=5700s)
+>>> ORACLE PRE-BUILD & VALIDATE: oracle-batched-eval-parity (05:31:45Z)
+>>> ORACLE DONE: oracle-batched-eval-parity reward=1.0 (05:35:08Z)
+>>> DONE: opencode-v2__batched-eval-parity (rc=0)
+>>> DONE: pi__batched-eval-parity (rc=0)
+>>> DONE: claude-code__batched-eval-parity (rc=0)
+>>> DONE: puku-cli__batched-eval-parity (rc=0)
+=== TASK batched-eval-parity SUMMARY (06:36:38Z) ===
+  claude-code__batched-eval-parity: reward=0.0 errors=0 completed=1 exc=None
+  puku-cli__batched-eval-parity: reward=0.0 errors=1 completed=1 exc=AgentTimeoutError
+  opencode-v2__batched-eval-parity: reward=1.0 errors=0 completed=1 exc=None
+  pi__batched-eval-parity: reward=0.0 errors=0 completed=1 exc=None
+=== PROXY STATS ===
+{'total_usd': 8.148068, 'max_total_usd': 58.0, 'remaining_usd': 49.851932, 'total_requests': 3290, 'error_requests': 26, 'blocked_budget': 0}
+=== DISK BEFORE PRUNE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  7.6G  7.2G  52% /
+/dev/vdb         20G   17G  3.4G  83% /data
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.3G  8.6G  43% /
+/dev/vdb         20G   17G  3.4G  83% /data
+
+########################################################
+### STAGE 2 TASK (conc=4): glycan-ms2-elucidation (2026-12-24T06:36:40Z)
+########################################################
+>>> TASK CONFIG: glycan-ms2-elucidation (cpus=2 host=4 eff_agent_to=3600s ver_to=300s mult=0.125 conc=4 oracle_to=2100s harness_to=5400s)
+>>> ORACLE PRE-BUILD & VALIDATE: oracle-glycan-ms2-elucidation (06:36:40Z)
+>>> ORACLE DONE: oracle-glycan-ms2-elucidation reward=1.0 (06:38:50Z)
+>>> DONE: pi__glycan-ms2-elucidation (rc=0)
+>>> DONE: claude-code__glycan-ms2-elucidation (rc=0)
+>>> DONE: opencode-v2__glycan-ms2-elucidation (rc=0)
+>>> DONE: puku-cli__glycan-ms2-elucidation (rc=0)
+=== TASK glycan-ms2-elucidation SUMMARY (07:40:00Z) ===
+  claude-code__glycan-ms2-elucidation: reward=0.0 errors=0 completed=1 exc=None
+  puku-cli__glycan-ms2-elucidation: reward=0.0 errors=1 completed=1 exc=AgentTimeoutError
+  opencode-v2__glycan-ms2-elucidation: reward=0.0 errors=0 completed=1 exc=None
+  pi__glycan-ms2-elucidation: reward=0.0 errors=0 completed=1 exc=None
+=== PROXY STATS ===
+{'total_usd': 9.474379, 'max_total_usd': 58.0, 'remaining_usd': 48.525621, 'total_requests': 3857, 'error_requests': 43, 'blocked_budget': 0}
+=== DISK BEFORE PRUNE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  7.4G  7.5G  50% /
+/dev/vdb         20G   17G  3.4G  83% /data
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.3G  8.6G  43% /
+/dev/vdb         20G   17G  3.4G  83% /data
+
+########################################################
+### STAGE 2 TASK (conc=4): mvcc-lsm-compaction (2026-12-24T07:40:02Z)
+########################################################
+>>> TASK CONFIG: mvcc-lsm-compaction (cpus=2 host=4 eff_agent_to=3600s ver_to=900s mult=0.125 conc=4 oracle_to=2700s harness_to=5700s)
+>>> ORACLE PRE-BUILD & VALIDATE: oracle-mvcc-lsm-compaction (07:40:03Z)
+>>> ORACLE DONE: oracle-mvcc-lsm-compaction reward=1.0 (07:47:51Z)
+>>> DONE: puku-cli__mvcc-lsm-compaction (rc=0)
+>>> DONE: pi__mvcc-lsm-compaction (rc=0)
+>>> DONE: opencode-v2__mvcc-lsm-compaction (rc=0)
+>>> DONE: claude-code__mvcc-lsm-compaction (rc=0)
+=== TASK mvcc-lsm-compaction SUMMARY (07:58:52Z) ===
+  claude-code__mvcc-lsm-compaction: reward=0.0 errors=0 completed=1 exc=None
+  puku-cli__mvcc-lsm-compaction: reward=1.0 errors=0 completed=1 exc=None
+  opencode-v2__mvcc-lsm-compaction: reward=0.0 errors=0 completed=1 exc=None
+  pi__mvcc-lsm-compaction: reward=1.0 errors=0 completed=1 exc=None
+=== PROXY STATS ===
+{'total_usd': 9.540313, 'max_total_usd': 58.0, 'remaining_usd': 48.459687, 'total_requests': 3894, 'error_requests': 43, 'blocked_budget': 0}
+=== DISK BEFORE PRUNE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  8.0G  6.9G  54% /
+/dev/vdb         20G   17G  3.4G  83% /data
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.3G  8.6G  43% /
+/dev/vdb         20G   17G  3.4G  83% /data
+
+########################################################
+### STAGE 2 TASK (conc=4): mp-checkpoint-consolidation (2026-12-24T07:58:53Z)
+########################################################
+>>> TASK CONFIG: mp-checkpoint-consolidation (cpus=4 host=4 eff_agent_to=3600s ver_to=300s mult=0.125 conc=4 oracle_to=2100s harness_to=5400s)
+>>> ORACLE PRE-BUILD & VALIDATE: oracle-mp-checkpoint-consolidation (07:58:53Z)
+>>> ORACLE DONE: oracle-mp-checkpoint-consolidation reward=1.0 (08:00:44Z)
+>>> DONE: pi__mp-checkpoint-consolidation (rc=0)
+>>> DONE: opencode-v2__mp-checkpoint-consolidation (rc=0)
+>>> DONE: claude-code__mp-checkpoint-consolidation (rc=0)
+>>> DONE: puku-cli__mp-checkpoint-consolidation (rc=0)
+=== TASK mp-checkpoint-consolidation SUMMARY (08:00:59Z) ===
+  claude-code__mp-checkpoint-consolidation: reward=None errors=1 completed=1 exc=RuntimeError
+  puku-cli__mp-checkpoint-consolidation: reward=None errors=1 completed=1 exc=RuntimeError
+  opencode-v2__mp-checkpoint-consolidation: reward=None errors=1 completed=1 exc=RuntimeError
+  pi__mp-checkpoint-consolidation: reward=None errors=1 completed=1 exc=RuntimeError
+=== PROXY STATS ===
+{'total_usd': 9.540313, 'max_total_usd': 58.0, 'remaining_usd': 48.459687, 'total_requests': 3894, 'error_requests': 43, 'blocked_budget': 0}
+=== DISK BEFORE PRUNE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G   10G  4.9G  68% /
+/dev/vdb         20G   17G  3.2G  84% /data
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.3G  8.6G  43% /
+/dev/vdb         20G   17G  3.2G  84% /data
+
+########################################################
+### STAGE 2 TASK (conc=4): freight-dispatch-shift (2026-12-24T08:01:00Z)
+########################################################
+>>> TASK CONFIG: freight-dispatch-shift (cpus=2 host=4 eff_agent_to=3600s ver_to=300s mult=0.125 conc=4 oracle_to=2100s harness_to=5400s)
+>>> ORACLE PRE-BUILD & VALIDATE: oracle-freight-dispatch-shift (08:01:00Z)
+>>> ORACLE DONE: oracle-freight-dispatch-shift reward=1.0 (08:03:02Z)
+>>> DONE: pi__freight-dispatch-shift (rc=0)
+>>> DONE: claude-code__freight-dispatch-shift (rc=0)
+>>> DONE: opencode-v2__freight-dispatch-shift (rc=0)
+>>> DONE: puku-cli__freight-dispatch-shift (rc=0)
+=== TASK freight-dispatch-shift SUMMARY (09:04:18Z) ===
+  claude-code__freight-dispatch-shift: reward=0.0 errors=0 completed=1 exc=None
+  puku-cli__freight-dispatch-shift: reward=0.0 errors=1 completed=1 exc=AgentTimeoutError
+  opencode-v2__freight-dispatch-shift: reward=0.0 errors=0 completed=1 exc=None
+  pi__freight-dispatch-shift: reward=0.0 errors=0 completed=1 exc=None
+=== PROXY STATS ===
+{'total_usd': 11.049394, 'max_total_usd': 58.0, 'remaining_usd': 46.950606, 'total_requests': 4477, 'error_requests': 44, 'blocked_budget': 0}
+=== DISK BEFORE PRUNE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  7.8G  7.1G  53% /
+/dev/vdb         20G   17G  3.2G  85% /data
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.3G  8.6G  43% /
+/dev/vdb         20G   17G  3.2G  85% /data
+
+########################################################
+### STAGE 2 TASK (conc=4): ontology-kg-querying (2026-12-24T09:04:24Z)
+########################################################
+>>> TASK CONFIG: ontology-kg-querying (cpus=2 host=4 eff_agent_to=3600s ver_to=1500s mult=0.125 conc=4 oracle_to=3300s harness_to=6300s)
+>>> ORACLE PRE-BUILD & VALIDATE: oracle-ontology-kg-querying (09:04:24Z)
+>>> ORACLE DONE: oracle-ontology-kg-querying reward=1.0 (09:06:00Z)
+>>> DONE: claude-code__ontology-kg-querying (rc=0)
+>>> DONE: pi__ontology-kg-querying (rc=0)
+>>> DONE: opencode-v2__ontology-kg-querying (rc=0)
+>>> DONE: puku-cli__ontology-kg-querying (rc=0)
+=== TASK ontology-kg-querying SUMMARY (09:58:34Z) ===
+  claude-code__ontology-kg-querying: reward=0.0 errors=0 completed=1 exc=None
+  puku-cli__ontology-kg-querying: reward=0.0 errors=1 completed=1 exc=OutputTokenExceededError
+  opencode-v2__ontology-kg-querying: reward=0.0 errors=0 completed=1 exc=None
+  pi__ontology-kg-querying: reward=0.0 errors=0 completed=1 exc=None
+=== PROXY STATS ===
+{'total_usd': 12.493703, 'max_total_usd': 58.0, 'remaining_usd': 45.506297, 'total_requests': 5144, 'error_requests': 44, 'blocked_budget': 0}
+=== DISK BEFORE PRUNE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  7.0G  7.8G  48% /
+/dev/vdb         20G   17G  3.1G  85% /data
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.3G  8.6G  43% /
+/dev/vdb         20G   17G  3.1G  85% /data
+=== WINDOW BOUNDARY REACHED (now=1798106314 >= stop=1798104695) at 2026-12-24T09:58:34Z ===
+=== STAGE 2 START (2026-12-24T10:00:09Z) STOP_BEFORE_EPOCH=1798130681 AGENT_TIMEOUT_MULT=0.125 ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.3G  8.6G  43% /
+/dev/vdb         20G   17G  3.3G  84% /data
+>>> PHASE 2A SKIP (already complete): puku-cli__session-window-debug
+>>> PHASE 2A SKIP (already complete): puku-cli__interleaved-vigenere
+>>> PHASE 2A SKIP (already complete): puku-cli__sound-change-cascade
+>>> TASK SKIP (all 4 harnesses complete): bun-sourcemap-leak
+>>> TASK SKIP (all 4 harnesses complete): fin-saccr-rwa
+>>> TASK SKIP (all 4 harnesses complete): foodstuff-beta-activity
+>>> TASK SKIP (all 4 harnesses complete): music-harmony
+>>> TASK SKIP (all 4 harnesses complete): production-planning
+
+########################################################
+### STAGE 2 TASK (conc=4): risk-scorer-replay (2026-12-24T10:00:09Z)
+########################################################
+>>> TASK CONFIG: risk-scorer-replay (cpus=2 host=4 eff_agent_to=3600s ver_to=300s mult=0.125 conc=4 oracle_to=2100s harness_to=5400s)
+>>> ORACLE SKIP (already validated 1.0): oracle-risk-scorer-replay
+>>> SKIP (already completed): claude-code__risk-scorer-replay
+>>> SKIP (already completed): opencode-v2__risk-scorer-replay
+>>> DONE: puku-cli__risk-scorer-replay (rc=0)
+>>> DONE: pi__risk-scorer-replay (rc=0)
+=== TASK risk-scorer-replay SUMMARY (10:25:50Z) ===
+  claude-code__risk-scorer-replay: reward=0.0 errors=0 completed=1 exc=None
+  puku-cli__risk-scorer-replay: reward=1.0 errors=0 completed=1 exc=None
+  opencode-v2__risk-scorer-replay: reward=0.0 errors=0 completed=1 exc=None
+  pi__risk-scorer-replay: reward=0.0 errors=0 completed=1 exc=None
+=== PROXY STATS ===
+{'total_usd': 13.028506, 'max_total_usd': 58.0, 'remaining_usd': 44.971494, 'total_requests': 5475, 'error_requests': 46, 'blocked_budget': 0}
+=== DISK BEFORE PRUNE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  7.5G  7.3G  51% /
+/dev/vdb         20G   17G  3.3G  84% /data
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.3G  8.6G  43% /
+/dev/vdb         20G   17G  3.3G  84% /data
+>>> TASK SKIP (all 4 harnesses complete): photonic-waveguide-routing
+>>> TASK SKIP (all 4 harnesses complete): react-lead-form
+>>> TASK SKIP (all 4 harnesses complete): batched-eval-parity
+>>> TASK SKIP (all 4 harnesses complete): glycan-ms2-elucidation
+>>> TASK SKIP (all 4 harnesses complete): mvcc-lsm-compaction
+>>> TASK SKIP (all 4 harnesses complete): freight-dispatch-shift
+>>> TASK SKIP (all 4 harnesses complete): ontology-kg-querying
+
+########################################################
+### STAGE 2 TASK (conc=4): retro-console-soc (2026-12-24T10:25:51Z)
+########################################################
+>>> TASK CONFIG: retro-console-soc (cpus=2 host=4 eff_agent_to=3600s ver_to=1200s mult=0.125 conc=4 oracle_to=3000s harness_to=6000s)
+>>> ORACLE PRE-BUILD & VALIDATE: oracle-retro-console-soc (10:25:52Z)
+>>> ORACLE DONE: oracle-retro-console-soc reward=1.0 (10:33:44Z)
+>>> DONE: claude-code__retro-console-soc (rc=0)
+>>> DONE: opencode-v2__retro-console-soc (rc=0)
+>>> DONE: puku-cli__retro-console-soc (rc=0)
+>>> DONE: pi__retro-console-soc (rc=0)
+=== TASK retro-console-soc SUMMARY (10:34:00Z) ===
+  claude-code__retro-console-soc: reward=None errors=1 completed=1 exc=RuntimeError
+  puku-cli__retro-console-soc: reward=None errors=1 completed=1 exc=RuntimeError
+  opencode-v2__retro-console-soc: reward=None errors=1 completed=1 exc=RuntimeError
+  pi__retro-console-soc: reward=None errors=1 completed=1 exc=RuntimeError
+=== PROXY STATS ===
+{'total_usd': 13.028506, 'max_total_usd': 58.0, 'remaining_usd': 44.971494, 'total_requests': 5475, 'error_requests': 46, 'blocked_budget': 0}
+=== DISK BEFORE PRUNE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G   11G  4.5G  71% /
+/dev/vdb         20G   17G  3.3G  84% /data
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.3G  8.6G  43% /
+/dev/vdb         20G   17G  3.3G  84% /data
+
+########################################################
+### STAGE 2 TASK (conc=4): rs-archive-clone (2026-12-24T10:34:01Z)
+########################################################
+>>> TASK CONFIG: rs-archive-clone (cpus=4 host=4 eff_agent_to=3600s ver_to=1200s mult=0.125 conc=4 oracle_to=3000s harness_to=6000s)
+>>> ORACLE PRE-BUILD & VALIDATE: oracle-rs-archive-clone (10:34:01Z)
+>>> ORACLE DONE: oracle-rs-archive-clone reward=1.0 (10:36:20Z)
+>>> DONE: pi__rs-archive-clone (rc=0)
+>>> DONE: opencode-v2__rs-archive-clone (rc=0)
+>>> DONE: claude-code__rs-archive-clone (rc=0)
+>>> DONE: puku-cli__rs-archive-clone (rc=0)
+=== TASK rs-archive-clone SUMMARY (11:37:25Z) ===
+  claude-code__rs-archive-clone: reward=1.0 errors=0 completed=1 exc=None
+  puku-cli__rs-archive-clone: reward=0.0 errors=1 completed=1 exc=AgentTimeoutError
+  opencode-v2__rs-archive-clone: reward=0.0 errors=1 completed=1 exc=NonZeroAgentExitCodeError
+  pi__rs-archive-clone: reward=0.0 errors=0 completed=1 exc=None
+=== PROXY STATS ===
+{'total_usd': 14.586861, 'max_total_usd': 58.0, 'remaining_usd': 43.413139, 'total_requests': 6534, 'error_requests': 75, 'blocked_budget': 0}
+=== DISK BEFORE PRUNE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  7.5G  7.4G  51% /
+/dev/vdb         20G   17G  3.2G  84% /data
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.3G  8.5G  43% /
+/dev/vdb         20G   17G  3.2G  84% /data
+
+########################################################
+### STAGE 2 TASK (conc=4): wal-recovery-ordering (2026-12-24T11:37:27Z)
+########################################################
+>>> TASK CONFIG: wal-recovery-ordering (cpus=2 host=4 eff_agent_to=3600s ver_to=1800s mult=0.125 conc=4 oracle_to=3600s harness_to=6600s)
+>>> ORACLE PRE-BUILD & VALIDATE: oracle-wal-recovery-ordering (11:37:27Z)
+>>> ORACLE DONE: oracle-wal-recovery-ordering reward=1.0 (11:45:48Z)
+>>> DONE: puku-cli__wal-recovery-ordering (rc=0)
+>>> DONE: pi__wal-recovery-ordering (rc=0)
+>>> DONE: claude-code__wal-recovery-ordering (rc=0)
+>>> DONE: opencode-v2__wal-recovery-ordering (rc=0)
+=== TASK wal-recovery-ordering SUMMARY (12:00:52Z) ===
+  claude-code__wal-recovery-ordering: reward=0.0 errors=0 completed=1 exc=None
+  puku-cli__wal-recovery-ordering: reward=0.0 errors=0 completed=1 exc=None
+  opencode-v2__wal-recovery-ordering: reward=1.0 errors=0 completed=1 exc=None
+  pi__wal-recovery-ordering: reward=0.0 errors=0 completed=1 exc=None
+=== PROXY STATS ===
+{'total_usd': 14.786307, 'max_total_usd': 58.0, 'remaining_usd': 43.213693, 'total_requests': 6664, 'error_requests': 76, 'blocked_budget': 0}
+=== DISK BEFORE PRUNE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  7.1G  7.8G  48% /
+/dev/vdb         20G   17G  3.2G  84% /data
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.3G  8.5G  43% /
+/dev/vdb         20G   17G  3.2G  84% /data
+
+########################################################
+### STAGE 2 TASK (conc=4): shadow-relay (2026-12-24T12:00:54Z)
+########################################################
+>>> CPU CLAMP: shadow-relay requests cpus=8 > host=4 -> --override-cpus 4
+>>> TASK CONFIG: shadow-relay (cpus=8 host=4 eff_agent_to=3600s ver_to=300s mult=0.125 conc=4 oracle_to=2100s harness_to=5400s)
+>>> ORACLE PRE-BUILD & VALIDATE: oracle-shadow-relay (12:00:54Z)
+>>> ORACLE DONE: oracle-shadow-relay reward=1.0 (12:01:59Z)
+>>> DONE: claude-code__shadow-relay (rc=0)
+>>> DONE: pi__shadow-relay (rc=0)
+>>> DONE: opencode-v2__shadow-relay (rc=0)
+>>> DONE: puku-cli__shadow-relay (rc=0)
+=== TASK shadow-relay SUMMARY (12:59:34Z) ===
+  claude-code__shadow-relay: reward=1.0 errors=0 completed=1 exc=None
+  puku-cli__shadow-relay: reward=1.0 errors=0 completed=1 exc=None
+  opencode-v2__shadow-relay: reward=1.0 errors=0 completed=1 exc=None
+  pi__shadow-relay: reward=0.0 errors=0 completed=1 exc=None
+=== PROXY STATS ===
+{'total_usd': 15.848041, 'max_total_usd': 58.0, 'remaining_usd': 42.151959, 'total_requests': 7261, 'error_requests': 108, 'blocked_budget': 0}
+=== DISK BEFORE PRUNE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  7.5G  7.4G  51% /
+/dev/vdb         20G   17G  3.2G  84% /data
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.3G  8.5G  43% /
+/dev/vdb         20G   17G  3.2G  84% /data
+
+########################################################
+### STAGE 2 TASK (conc=2): atrx-vep-crispr (2026-12-24T12:59:36Z)
+########################################################
+>>> TASK CONFIG: atrx-vep-crispr (cpus=2 host=4 eff_agent_to=3600s ver_to=600s mult=0.125 conc=2 oracle_to=2400s harness_to=5400s)
+>>> ORACLE PRE-BUILD & VALIDATE: oracle-atrx-vep-crispr (12:59:36Z)
+>>> ORACLE DONE: oracle-atrx-vep-crispr reward=? (13:00:32Z)
+!!! ORACLE did not score 1.0 on atrx-vep-crispr (?) — skipping task.
+!!! Task atrx-vep-crispr exited with rc=1 — continuing to next task.
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.3G  8.5G  43% /
+/dev/vdb         20G   17G  3.2G  84% /data
+
+########################################################
+### STAGE 2 TASK (conc=2): gsea-proteomics (2026-12-24T13:00:33Z)
+########################################################
+>>> TASK CONFIG: gsea-proteomics (cpus=4 host=4 eff_agent_to=3600s ver_to=300s mult=0.125 conc=2 oracle_to=2100s harness_to=5400s)
+>>> ORACLE PRE-BUILD & VALIDATE: oracle-gsea-proteomics (13:00:33Z)
+>>> ORACLE DONE: oracle-gsea-proteomics reward=? (13:00:55Z)
+!!! ORACLE did not score 1.0 on gsea-proteomics (?) — skipping task.
+!!! Task gsea-proteomics exited with rc=1 — continuing to next task.
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.3G  8.5G  43% /
+/dev/vdb         20G   17G  3.2G  84% /data
+
+########################################################
+### STAGE 2 TASK (conc=2): freecad-impeller (2026-12-24T13:00:55Z)
+########################################################
+>>> TASK CONFIG: freecad-impeller (cpus=2 host=4 eff_agent_to=3600s ver_to=600s mult=0.125 conc=2 oracle_to=2400s harness_to=5400s)
+>>> ORACLE PRE-BUILD & VALIDATE: oracle-freecad-impeller (13:00:55Z)
+>>> ORACLE DONE: oracle-freecad-impeller reward=1.0 (13:05:56Z)
+>>> DONE: puku-cli__freecad-impeller (rc=0)
+>>> DONE: claude-code__freecad-impeller (rc=0)
+>>> DONE: opencode-v2__freecad-impeller (rc=0)
+>>> DONE: pi__freecad-impeller (rc=0)
+=== TASK freecad-impeller SUMMARY (13:10:07Z) ===
+  claude-code__freecad-impeller: reward=None errors=1 completed=1 exc=RuntimeError
+  puku-cli__freecad-impeller: reward=None errors=1 completed=1 exc=RuntimeError
+  opencode-v2__freecad-impeller: reward=None errors=1 completed=1 exc=RuntimeError
+  pi__freecad-impeller: reward=None errors=1 completed=1 exc=RuntimeError
+=== PROXY STATS ===
+{'total_usd': 15.848041, 'max_total_usd': 58.0, 'remaining_usd': 42.151959, 'total_requests': 7261, 'error_requests': 108, 'blocked_budget': 0}
+=== DISK BEFORE PRUNE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.5G  8.4G  44% /
+/dev/vdb         20G   17G  3.2G  85% /data
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.3G  8.5G  43% /
+/dev/vdb         20G   17G  3.2G  85% /data
+
+########################################################
+### STAGE 2 TASK (conc=2): freecad-platform-drawing (2026-12-24T13:10:08Z)
+########################################################
+>>> TASK CONFIG: freecad-platform-drawing (cpus=2 host=4 eff_agent_to=3600s ver_to=600s mult=0.125 conc=2 oracle_to=2400s harness_to=5400s)
+>>> ORACLE PRE-BUILD & VALIDATE: oracle-freecad-platform-drawing (13:10:08Z)
+>>> ORACLE DONE: oracle-freecad-platform-drawing reward=1.0 (13:16:07Z)
+>>> DONE: puku-cli__freecad-platform-drawing (rc=0)
+>>> DONE: claude-code__freecad-platform-drawing (rc=0)
+>>> DONE: pi__freecad-platform-drawing (rc=0)
+>>> DONE: opencode-v2__freecad-platform-drawing (rc=0)
+=== TASK freecad-platform-drawing SUMMARY (13:16:36Z) ===
+  claude-code__freecad-platform-drawing: reward=None errors=1 completed=1 exc=RuntimeError
+  puku-cli__freecad-platform-drawing: reward=None errors=1 completed=1 exc=RuntimeError
+  opencode-v2__freecad-platform-drawing: reward=None errors=1 completed=1 exc=RuntimeError
+  pi__freecad-platform-drawing: reward=None errors=1 completed=1 exc=RuntimeError
+=== PROXY STATS ===
+{'total_usd': 15.848041, 'max_total_usd': 58.0, 'remaining_usd': 42.151959, 'total_requests': 7261, 'error_requests': 108, 'blocked_budget': 0}
+=== DISK BEFORE PRUNE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G   15G     0 100% /
+/dev/vdb         20G   17G  3.2G  85% /data
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.3G  8.5G  43% /
+/dev/vdb         20G   17G  3.2G  85% /data
+
+########################################################
+### STAGE 2 TASK (conc=2): freecad-spring-clip (2026-12-24T13:16:40Z)
+########################################################
+>>> TASK CONFIG: freecad-spring-clip (cpus=2 host=4 eff_agent_to=3600s ver_to=600s mult=0.125 conc=2 oracle_to=2400s harness_to=5400s)
+>>> ORACLE PRE-BUILD & VALIDATE: oracle-freecad-spring-clip (13:16:41Z)
+>>> ORACLE DONE: oracle-freecad-spring-clip reward=0.0 (13:23:38Z)
+!!! ORACLE did not score 1.0 on freecad-spring-clip (0.0) — skipping task.
+!!! Task freecad-spring-clip exited with rc=1 — continuing to next task.
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.3G  8.5G  43% /
+/dev/vdb         20G   17G  3.2G  85% /data
+
+########################################################
+### STAGE 2 TASK (conc=2): heat-pump-warranty (2026-12-24T13:23:41Z)
+########################################################
+>>> TASK CONFIG: heat-pump-warranty (cpus=2 host=4 eff_agent_to=3600s ver_to=300s mult=0.125 conc=2 oracle_to=2100s harness_to=5400s)
+>>> ORACLE PRE-BUILD & VALIDATE: oracle-heat-pump-warranty (13:23:41Z)
+>>> ORACLE DONE: oracle-heat-pump-warranty reward=1.0 (13:25:43Z)
+>>> DONE: claude-code__heat-pump-warranty (rc=0)
+>>> DONE: opencode-v2__heat-pump-warranty (rc=0)
+>>> DONE: pi__heat-pump-warranty (rc=0)
+>>> DONE: puku-cli__heat-pump-warranty (rc=0)
+=== TASK heat-pump-warranty SUMMARY (14:27:05Z) ===
+  claude-code__heat-pump-warranty: reward=0.0 errors=0 completed=1 exc=None
+  puku-cli__heat-pump-warranty: reward=0.0 errors=1 completed=1 exc=AgentTimeoutError
+  opencode-v2__heat-pump-warranty: reward=1.0 errors=0 completed=1 exc=None
+  pi__heat-pump-warranty: reward=0.0 errors=0 completed=1 exc=None
+=== PROXY STATS ===
+{'total_usd': 17.300532, 'max_total_usd': 58.0, 'remaining_usd': 40.699468, 'total_requests': 8771, 'error_requests': 120, 'blocked_budget': 0}
+=== DISK BEFORE PRUNE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  7.2G  7.7G  49% /
+/dev/vdb         20G   17G  2.6G  87% /data
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.3G  8.5G  43% /
+/dev/vdb         20G   17G  2.6G  87% /data
+
+########################################################
+### STAGE 2 TASK (conc=2): coq-block-bound (2026-12-24T14:27:07Z)
+########################################################
+>>> TASK CONFIG: coq-block-bound (cpus=2 host=4 eff_agent_to=3600s ver_to=1200s mult=0.125 conc=2 oracle_to=3000s harness_to=6000s)
+>>> ORACLE PRE-BUILD & VALIDATE: oracle-coq-block-bound (14:27:07Z)
+>>> ORACLE DONE: oracle-coq-block-bound reward=? (14:27:33Z)
+!!! ORACLE did not score 1.0 on coq-block-bound (?) — skipping task.
+!!! Task coq-block-bound exited with rc=1 — continuing to next task.
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.3G  8.5G  43% /
+/dev/vdb         20G   17G  2.6G  87% /data
+
+########################################################
+### STAGE 2 TASK (conc=2): vllm-deepseek-streaming (2026-12-24T14:27:34Z)
+########################################################
+>>> TASK CONFIG: vllm-deepseek-streaming (cpus=2 host=4 eff_agent_to=3600s ver_to=300s mult=0.125 conc=2 oracle_to=2100s harness_to=5400s)
+>>> ORACLE PRE-BUILD & VALIDATE: oracle-vllm-deepseek-streaming (14:27:34Z)
+>>> ORACLE DONE: oracle-vllm-deepseek-streaming reward=? (14:28:44Z)
+!!! ORACLE did not score 1.0 on vllm-deepseek-streaming (?) — skipping task.
+!!! Task vllm-deepseek-streaming exited with rc=1 — continuing to next task.
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.3G  8.5G  43% /
+/dev/vdb         20G   17G  2.6G  87% /data
+
+########################################################
+### STAGE 2 TASK (conc=1): mp-checkpoint-consolidation (2026-12-24T14:28:44Z)
+########################################################
+>>> TASK CONFIG: mp-checkpoint-consolidation (cpus=4 host=4 eff_agent_to=3600s ver_to=300s mult=0.125 conc=1 oracle_to=2100s harness_to=5400s)
+>>> ORACLE SKIP (already validated 1.0): oracle-mp-checkpoint-consolidation
+>>> DONE: claude-code__mp-checkpoint-consolidation (rc=0)
+>>> DONE: puku-cli__mp-checkpoint-consolidation (rc=0)
+>>> DONE: opencode-v2__mp-checkpoint-consolidation (rc=0)
+>>> DONE: pi__mp-checkpoint-consolidation (rc=0)
+=== TASK mp-checkpoint-consolidation SUMMARY (16:19:46Z) ===
+  claude-code__mp-checkpoint-consolidation: reward=1.0 errors=0 completed=1 exc=None
+  puku-cli__mp-checkpoint-consolidation: reward=0.0 errors=1 completed=1 exc=AgentTimeoutError
+  opencode-v2__mp-checkpoint-consolidation: reward=1.0 errors=0 completed=1 exc=None
+  pi__mp-checkpoint-consolidation: reward=0.0 errors=0 completed=1 exc=None
+=== PROXY STATS ===
+{'total_usd': 18.313135, 'max_total_usd': 58.0, 'remaining_usd': 39.686865, 'total_requests': 9297, 'error_requests': 121, 'blocked_budget': 0}
+=== DISK BEFORE PRUNE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G   10G  4.9G  68% /
+/dev/vdb         20G   18G  2.3G  89% /data
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  43% /
+/dev/vdb         20G   18G  2.3G  89% /data
+
+########################################################
+### STAGE 2 TASK (conc=1): kv-live-surgery (2026-12-24T16:19:48Z)
+########################################################
+>>> TASK CONFIG: kv-live-surgery (cpus=2 host=4 eff_agent_to=3600s ver_to=600s mult=0.125 conc=1 oracle_to=2400s harness_to=5400s)
+>>> ORACLE PRE-BUILD & VALIDATE: oracle-kv-live-surgery (16:19:48Z)
+>>> ORACLE DONE: oracle-kv-live-surgery reward=1.0 (16:22:51Z)
+>>> DONE: claude-code__kv-live-surgery (rc=0)
+=== STAGE 2 START (2026-12-24T17:24:28Z) STOP_BEFORE_EPOCH=1798157332 AGENT_TIMEOUT_MULT=0.125 ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  7.0G  7.9G  47% /
+/dev/vdb         20G   17G  2.6G  87% /data
+>>> PHASE 2A SKIP (already complete): puku-cli__session-window-debug
+>>> PHASE 2A SKIP (already complete): puku-cli__interleaved-vigenere
+>>> PHASE 2A SKIP (already complete): puku-cli__sound-change-cascade
+>>> TASK SKIP (all 4 harnesses complete): bun-sourcemap-leak
+>>> TASK SKIP (all 4 harnesses complete): fin-saccr-rwa
+>>> TASK SKIP (all 4 harnesses complete): foodstuff-beta-activity
+>>> TASK SKIP (all 4 harnesses complete): music-harmony
+>>> TASK SKIP (all 4 harnesses complete): production-planning
+>>> TASK SKIP (all 4 harnesses complete): risk-scorer-replay
+>>> TASK SKIP (all 4 harnesses complete): photonic-waveguide-routing
+>>> TASK SKIP (all 4 harnesses complete): react-lead-form
+>>> TASK SKIP (all 4 harnesses complete): batched-eval-parity
+>>> TASK SKIP (all 4 harnesses complete): glycan-ms2-elucidation
+>>> TASK SKIP (all 4 harnesses complete): mvcc-lsm-compaction
+>>> TASK SKIP (all 4 harnesses complete): freight-dispatch-shift
+>>> TASK SKIP (all 4 harnesses complete): ontology-kg-querying
+
+########################################################
+### STAGE 2 TASK (conc=4): rs-archive-clone (2026-12-24T17:24:29Z)
+########################################################
+>>> TASK CONFIG: rs-archive-clone (cpus=4 host=4 eff_agent_to=3600s ver_to=1200s mult=0.125 conc=4 oracle_to=3000s harness_to=6000s)
+>>> ORACLE SKIP (already validated 1.0): oracle-rs-archive-clone
+>>> SKIP (already completed): claude-code__rs-archive-clone
+>>> SKIP (already completed): puku-cli__rs-archive-clone
+>>> DONE: pi__rs-archive-clone (rc=0)
+>>> DONE: opencode-v2__rs-archive-clone (rc=0)
+=== TASK rs-archive-clone SUMMARY (17:46:00Z) ===
+  claude-code__rs-archive-clone: reward=1.0 errors=0 completed=1 exc=None
+  puku-cli__rs-archive-clone: reward=0.0 errors=1 completed=1 exc=AgentTimeoutError
+  opencode-v2__rs-archive-clone: reward=0.0 errors=1 completed=1 exc=NonZeroAgentExitCodeError
+  pi__rs-archive-clone: reward=0.0 errors=0 completed=1 exc=None
+=== PROXY STATS ===
+{'total_usd': 19.129064, 'max_total_usd': 58.0, 'remaining_usd': 38.870936, 'total_requests': 9634, 'error_requests': 130, 'blocked_budget': 0}
+=== DISK BEFORE PRUNE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  8.1G  6.8G  55% /
+/dev/vdb         20G   17G  2.6G  88% /data
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  43% /
+/dev/vdb         20G   17G  2.6G  88% /data
+>>> TASK SKIP (all 4 harnesses complete): wal-recovery-ordering
+>>> TASK SKIP (all 4 harnesses complete): shadow-relay
+>>> TASK SKIP (all 4 harnesses complete): heat-pump-warranty
+
+########################################################
+### STAGE 2 TASK (conc=1): retro-console-soc (2026-12-24T17:46:02Z)
+########################################################
+>>> TASK CONFIG: retro-console-soc (cpus=2 host=4 eff_agent_to=3600s ver_to=1200s mult=0.125 conc=1 oracle_to=3000s harness_to=6000s)
+>>> ORACLE SKIP (already validated 1.0): oracle-retro-console-soc
+>>> DONE: claude-code__retro-console-soc (rc=0)
+>>> DONE: puku-cli__retro-console-soc (rc=0)
+>>> DONE: opencode-v2__retro-console-soc (rc=0)
+>>> DONE: pi__retro-console-soc (rc=0)
+=== TASK retro-console-soc SUMMARY (19:52:54Z) ===
+  claude-code__retro-console-soc: reward=1.0 errors=0 completed=1 exc=None
+  puku-cli__retro-console-soc: reward=0.0 errors=1 completed=1 exc=OutputTokenExceededError
+  opencode-v2__retro-console-soc: reward=1.0 errors=0 completed=1 exc=None
+  pi__retro-console-soc: reward=0.0 errors=0 completed=1 exc=None
+=== PROXY STATS ===
+{'total_usd': 20.287912, 'max_total_usd': 58.0, 'remaining_usd': 37.712088, 'total_requests': 9918, 'error_requests': 131, 'blocked_budget': 0}
+=== DISK BEFORE PRUNE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G   11G  4.5G  70% /
+/dev/vdb         20G   18G  2.5G  88% /data
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  43% /
+/dev/vdb         20G   18G  2.5G  88% /data
+>>> TASK SKIP (all 4 harnesses complete): mp-checkpoint-consolidation
+
+########################################################
+### STAGE 2 TASK (conc=1): freecad-impeller (2026-12-24T19:52:58Z)
+########################################################
+>>> TASK CONFIG: freecad-impeller (cpus=2 host=4 eff_agent_to=3600s ver_to=600s mult=0.125 conc=1 oracle_to=2400s harness_to=5400s)
+>>> ORACLE SKIP (already validated 1.0): oracle-freecad-impeller
+>>> DONE: claude-code__freecad-impeller (rc=0)
+>>> DONE: puku-cli__freecad-impeller (rc=0)
+>>> DONE: opencode-v2__freecad-impeller (rc=0)
+>>> DONE: pi__freecad-impeller (rc=0)
+=== TASK freecad-impeller SUMMARY (20:14:57Z) ===
+  claude-code__freecad-impeller: reward=None errors=1 completed=1 exc=RuntimeError
+  puku-cli__freecad-impeller: reward=None errors=1 completed=1 exc=RuntimeError
+  opencode-v2__freecad-impeller: reward=None errors=1 completed=1 exc=RuntimeError
+  pi__freecad-impeller: reward=None errors=1 completed=1 exc=RuntimeError
+=== PROXY STATS ===
+{'total_usd': 20.425291, 'max_total_usd': 58.0, 'remaining_usd': 37.574709, 'total_requests': 9957, 'error_requests': 131, 'blocked_budget': 0}
+=== DISK BEFORE PRUNE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G   15G     0 100% /
+/dev/vdb         20G   18G  2.5G  88% /data
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  43% /
+/dev/vdb         20G   18G  2.5G  88% /data
+
+########################################################
+### STAGE 2 TASK (conc=1): freecad-platform-drawing (2026-12-24T20:15:01Z)
+########################################################
+>>> TASK CONFIG: freecad-platform-drawing (cpus=2 host=4 eff_agent_to=3600s ver_to=600s mult=0.125 conc=1 oracle_to=2400s harness_to=5400s)
+>>> ORACLE SKIP (already validated 1.0): oracle-freecad-platform-drawing
+>>> DONE: claude-code__freecad-platform-drawing (rc=0)
+=== STAGE 2 START (2026-12-25T02:23:46Z) STOP_BEFORE_EPOCH=1798189633 AGENT_TIMEOUT_MULT=0.125 ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  43% /
+/dev/vdb         20G   18G  2.5G  88% /data
+>>> PHASE 2A SKIP (already complete): puku-cli__session-window-debug
+>>> PHASE 2A SKIP (already complete): puku-cli__interleaved-vigenere
+>>> PHASE 2A SKIP (already complete): puku-cli__sound-change-cascade
+>>> TASK SKIP (all 4 harnesses complete): bun-sourcemap-leak
+>>> TASK SKIP (all 4 harnesses complete): fin-saccr-rwa
+>>> TASK SKIP (all 4 harnesses complete): foodstuff-beta-activity
+>>> TASK SKIP (all 4 harnesses complete): music-harmony
+>>> TASK SKIP (all 4 harnesses complete): production-planning
+>>> TASK SKIP (all 4 harnesses complete): risk-scorer-replay
+>>> TASK SKIP (all 4 harnesses complete): photonic-waveguide-routing
+>>> TASK SKIP (all 4 harnesses complete): react-lead-form
+>>> TASK SKIP (all 4 harnesses complete): batched-eval-parity
+>>> TASK SKIP (all 4 harnesses complete): glycan-ms2-elucidation
+>>> TASK SKIP (all 4 harnesses complete): mvcc-lsm-compaction
+>>> TASK SKIP (all 4 harnesses complete): freight-dispatch-shift
+>>> TASK SKIP (all 4 harnesses complete): ontology-kg-querying
+>>> TASK SKIP (all 4 harnesses complete): rs-archive-clone
+>>> TASK SKIP (all 4 harnesses complete): wal-recovery-ordering
+>>> TASK SKIP (all 4 harnesses complete): shadow-relay
+>>> TASK SKIP (all 4 harnesses complete): heat-pump-warranty
+>>> TASK SKIP (all 4 harnesses complete): retro-console-soc
+>>> TASK SKIP (all 4 harnesses complete): mp-checkpoint-consolidation
+
+########################################################
+### STAGE 2 TASK (conc=1): kv-live-surgery (2026-12-25T02:23:48Z)
+########################################################
+>>> TASK CONFIG: kv-live-surgery (cpus=2 host=4 eff_agent_to=3600s ver_to=600s mult=0.125 conc=1 oracle_to=2400s harness_to=5400s)
+>>> ORACLE SKIP (already validated 1.0): oracle-kv-live-surgery
+>>> SKIP (already completed): claude-code__kv-live-surgery
+>>> DONE: puku-cli__kv-live-surgery (rc=0)
+>>> DONE: opencode-v2__kv-live-surgery (rc=0)
+>>> DONE: pi__kv-live-surgery (rc=0)
+=== TASK kv-live-surgery SUMMARY (04:24:24Z) ===
+  claude-code__kv-live-surgery: reward=1.0 errors=0 completed=1 exc=None
+  puku-cli__kv-live-surgery: reward=0.0 errors=1 completed=1 exc=AgentTimeoutError
+  opencode-v2__kv-live-surgery: reward=0.0 errors=0 completed=1 exc=None
+  pi__kv-live-surgery: reward=0.0 errors=0 completed=1 exc=None
+=== PROXY STATS ===
+{'total_usd': 21.836212, 'max_total_usd': 58.0, 'remaining_usd': 36.163788, 'total_requests': 10865, 'error_requests': 142, 'blocked_budget': 0}
+=== DISK BEFORE PRUNE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  9.1G  5.8G  62% /
+/dev/vdb         20G   18G  2.4G  88% /data
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  43% /
+/dev/vdb         20G   18G  2.4G  88% /data
+
+########################################################
+### STAGE 2 TASK (conc=1): nextjs-performance (2026-12-25T04:24:27Z)
+########################################################
+>>> TASK CONFIG: nextjs-performance (cpus=2 host=4 eff_agent_to=3600s ver_to=300s mult=0.125 conc=1 oracle_to=2100s harness_to=5400s)
+>>> ORACLE PRE-BUILD & VALIDATE: oracle-nextjs-performance (04:24:27Z)
+>>> ORACLE DONE: oracle-nextjs-performance reward=0.0 (04:27:08Z)
+!!! ORACLE did not score 1.0 on nextjs-performance (0.0) — skipping task.
+!!! Task nextjs-performance exited with rc=1 — continuing to next task.
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  43% /
+/dev/vdb         20G   18G  2.4G  88% /data
+
+########################################################
+### STAGE 2 TASK (conc=1): formal-crypto (2026-12-25T04:27:09Z)
+########################################################
+>>> CPU CLAMP: formal-crypto requests cpus=8 > host=4 -> --override-cpus 4
+>>> TASK CONFIG: formal-crypto (cpus=8 host=4 eff_agent_to=3600s ver_to=5400s mult=0.125 conc=1 oracle_to=7200s harness_to=10200s)
+>>> ORACLE PRE-BUILD & VALIDATE: oracle-formal-crypto (04:27:09Z)
+>>> ORACLE DONE: oracle-formal-crypto reward=? (04:27:23Z)
+!!! ORACLE did not score 1.0 on formal-crypto (?) — skipping task.
+!!! Task formal-crypto exited with rc=1 — continuing to next task.
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  43% /
+/dev/vdb         20G   18G  2.4G  88% /data
+
+=== STAGE 2 COMPLETE (2026-12-25T04:27:23Z) ===
+{"total_usd": 21.836212, "max_total_usd": 58.0, "remaining_usd": 36.163788, "total_requests": 10865, "error_requests": 142, "blocked_budget": 0, "by_tag": {"claude-code__batched-eval-parity": {"requests": 65, "errors": 0, "cost_usd": 0.174584, "input_tokens": 251713, "output_tokens": 183131, "cache_read_tokens": 8982912, "cache_write_tokens": 0, "elapsed_ms": 990534.0}, "claude-code__bun-sourcemap-leak": {"requests": 19, "errors": 0, "cost_usd": 0.025066, "input_tokens": 47504, "output_tokens": 27011, "cache_read_tokens": 577772, "cache_write_tokens": 0, "elapsed_ms": 129948.1}, "claude-code__fin-saccr-rwa": {"requests": 89, "errors": 0, "cost_usd": 0.174911, "input_tokens": 391878, "output_tokens": 141988, "cache_read_tokens": 10312040, "cache_write_tokens": 0, "elapsed_ms": 614444.8}, "claude-code__foodstuff-beta-activity": {"requests": 31, "errors": 0, "cost_usd": 0.159104, "input_tokens": 257185, "output_tokens": 189168, "cache_read_tokens": 2341834, "cache_write_tokens": 0, "elapsed_ms": 1111273.3}, "claude-code__freecad-impeller": {"requests": 39, "errors": 0, "cost_usd": 0.137379, "input_tokens": 190956, "output_tokens": 159042, "cache_read_tokens": 4436918, "cache_write_tokens": 0, "elapsed_ms": 912538.2}, "claude-code__freecad-platform-drawing": {"requests": 84, "errors": 0, "cost_usd": 0.121573, "input_tokens": 191762, "output_tokens": 118880, "cache_read_tokens": 7160136, "cache_write_tokens": 0, "elapsed_ms": 729597.7}, "claude-code__freight-dispatch-shift": {"requests": 112, "errors": 0, "cost_usd": 0.369077, "input_tokens": 555103, "output_tokens": 394172, "cache_read_tokens": 24872850, "cache_write_tokens": 0, "elapsed_ms": 1684207.7}, "claude-code__glycan-ms2-elucidation": {"requests": 110, "errors": 6, "cost_usd": 0.360012, "input_tokens": 487404, "output_tokens": 385896, "cache_read_tokens": 18454746, "cache_write_tokens": 0, "elapsed_ms": 2050454.6}, "claude-code__heat-pump-warranty": {"requests": 55, "errors": 0, "cost_usd": 0.131222, "input_tokens": 218300, "output_tokens": 130841, "cache_read_tokens": 6657408, "cache_write_tokens": 0, "elapsed_ms": 709959.5}, "claude-code__kv-live-surgery": {"requests": 92, "errors": 0, "cost_usd": 0.21991, "input_tokens": 329100, "output_tokens": 201216, "cache_read_tokens": 16605072, "cache_write_tokens": 0, "elapsed_ms": 925639.6}, "claude-code__mp-checkpoint-consolidation": {"requests": 41, "errors": 0, "cost_usd": 0.094219, "input_tokens": 159307, "output_tokens": 100931, "cache_read_tokens": 3254816, "cache_write_tokens": 0, "elapsed_ms": 452345.5}, "claude-code__music-harmony": {"requests": 98, "errors": 0, "cost_usd": 0.426454, "input_tokens": 456475, "output_tokens": 497397, "cache_read_tokens": 19848258, "cache_write_tokens": 0, "elapsed_ms": 2545130.0}, "claude-code__mvcc-lsm-compaction": {"requests": 8, "errors": 0, "cost_usd": 0.030219, "input_tokens": 54487, "output_tokens": 35663, "cache_read_tokens": 215946, "cache_write_tokens": 0, "elapsed_ms": 144110.9}, "claude-code__ontology-kg-querying": {"requests": 44, "errors": 0, "cost_usd": 0.137778, "input_tokens": 376447, "output_tokens": 103592, "cache_read_tokens": 7011878, "cache_write_tokens": 0, "elapsed_ms": 588454.1}, "claude-code__photonic-waveguide-routing": {"requests": 62, "errors": 0, "cost_usd": 0.349201, "input_tokens": 417081, "output_tokens": 400295, "cache_read_tokens": 15487326, "cache_write_tokens": 0, "elapsed_ms": 1527626.7}, "claude-code__production-planning": {"requests": 29, "errors": 0, "cost_usd": 0.150151, "input_tokens": 167322, "output_tokens": 197395, "cache_read_tokens": 2205292, "cache_write_tokens": 0, "elapsed_ms": 1073836.1}, "claude-code__react-lead-form": {"requests": 34, "errors": 0, "cost_usd": 0.099055, "input_tokens": 141291, "output_tokens": 114555, "cache_read_tokens": 3042722, "cache_write_tokens": 0, "elapsed_ms": 616320.7}, "claude-code__retro-console-soc": {"requests": 96, "errors": 0, "cost_usd": 0.418917, "input_tokens": 466945, "output_tokens": 449675, "cache_read_tokens": 26356712, "cache_write_tokens": 0, "elapsed_ms": 1832175.2}, "claude-code__risk-scorer-replay": {"requests": 94, "errors": 0, "cost_usd": 0.209964, "input_tokens": 289441, "output_tokens": 210015, "cache_read_tokens": 13512936, "cache_write_tokens": 0, "elapsed_ms": 1125550.6}, "claude-code__rs-archive-clone": {"requests": 271, "errors": 0, "cost_usd": 0.640355, "input_tokens": 656807, "output_tokens": 477228, "cache_read_tokens": 85952158, "cache_write_tokens": 0, "elapsed_ms": 2078470.0}, "claude-code__shadow-relay": {"requests": 46, "errors": 0, "cost_usd": 0.117002, "input_tokens": 199120, "output_tokens": 122309, "cache_read_tokens": 4582746, "cache_write_tokens": 0, "elapsed_ms": 486966.2}, "claude-code__wal-recovery-ordering": {"requests": 23, "errors": 0, "cost_usd": 0.054836, "input_tokens": 88389, "output_tokens": 62765, "cache_read_tokens": 1306074, "cache_write_tokens": 0, "elapsed_ms": 357036.1}, "opencode-v2__batched-eval-parity": {"requests": 77, "errors": 0, "cost_usd": 0.199112, "input_tokens": 448850, "output_tokens": 181426, "cache_read_tokens": 7643104, "cache_write_tokens": 0, "elapsed_ms": 859360.1}, "opencode-v2__bun-sourcemap-leak": {"requests": 18, "errors": 0, "cost_usd": 0.025274, "input_tokens": 40141, "output_tokens": 30234, "cache_read_tokens": 370658, "cache_write_tokens": 0, "elapsed_ms": 173524.4}, "opencode-v2__fin-saccr-rwa": {"requests": 81, "errors": 0, "cost_usd": 0.166471, "input_tokens": 336112, "output_tokens": 155593, "cache_read_tokens": 7566000, "cache_write_tokens": 0, "elapsed_ms": 781027.7}, "opencode-v2__foodstuff-beta-activity": {"requests": 52, "errors": 0, "cost_usd": 0.201755, "input_tokens": 277728, "output_tokens": 254062, "cache_read_tokens": 2553022, "cache_write_tokens": 0, "elapsed_ms": 1363931.8}, "opencode-v2__freight-dispatch-shift": {"requests": 180, "errors": 0, "cost_usd": 0.524226, "input_tokens": 942238, "output_tokens": 554433, "cache_read_tokens": 16743426, "cache_write_tokens": 0, "elapsed_ms": 2922829.3}, "opencode-v2__glycan-ms2-elucidation": {"requests": 117, "errors": 4, "cost_usd": 0.374467, "input_tokens": 682274, "output_tokens": 415125, "cache_read_tokens": 7683588, "cache_write_tokens": 0, "elapsed_ms": 2334521.7}, "opencode-v2__heat-pump-warranty": {"requests": 55, "errors": 0, "cost_usd": 0.196847, "input_tokens": 341480, "output_tokens": 217890, "cache_read_tokens": 4963514, "cache_write_tokens": 0, "elapsed_ms": 1053524.1}, "opencode-v2__kv-live-surgery": {"requests": 179, "errors": 0, "cost_usd": 0.369125, "input_tokens": 648274, "output_tokens": 365810, "cache_read_tokens": 17466036, "cache_write_tokens": 0, "elapsed_ms": 1945739.3}, "opencode-v2__mp-checkpoint-consolidation": {"requests": 64, "errors": 0, "cost_usd": 0.171791, "input_tokens": 282975, "output_tokens": 190229, "cache_read_tokens": 5068964, "cache_write_tokens": 0, "elapsed_ms": 1028034.2}, "opencode-v2__music-harmony": {"requests": 163, "errors": 0, "cost_usd": 0.385035, "input_tokens": 661432, "output_tokens": 405205, "cache_read_tokens": 14232558, "cache_write_tokens": 0, "elapsed_ms": 1880857.2}, "opencode-v2__mvcc-lsm-compaction": {"requests": 9, "errors": 0, "cost_usd": 0.011142, "input_tokens": 21257, "output_tokens": 12632, "cache_read_tokens": 124730, "cache_write_tokens": 0, "elapsed_ms": 66218.0}, "opencode-v2__ontology-kg-querying": {"requests": 73, "errors": 0, "cost_usd": 0.202633, "input_tokens": 470039, "output_tokens": 185974, "cache_read_tokens": 6847562, "cache_write_tokens": 0, "elapsed_ms": 1032518.5}, "opencode-v2__photonic-waveguide-routing": {"requests": 20, "errors": 0, "cost_usd": 0.209661, "input_tokens": 277863, "output_tokens": 275358, "cache_read_tokens": 922378, "cache_write_tokens": 0, "elapsed_ms": 1635960.3}, "opencode-v2__production-planning": {"requests": 14, "errors": 0, "cost_usd": 0.075659, "input_tokens": 217027, "output_tokens": 68448, "cache_read_tokens": 678778, "cache_write_tokens": 0, "elapsed_ms": 364199.1}, "opencode-v2__react-lead-form": {"requests": 22, "errors": 0, "cost_usd": 0.074431, "input_tokens": 103024, "output_tokens": 91336, "cache_read_tokens": 1391990, "cache_write_tokens": 0, "elapsed_ms": 489629.7}, "opencode-v2__retro-console-soc": {"requests": 110, "errors": 0, "cost_usd": 0.356256, "input_tokens": 556592, "output_tokens": 406307, "cache_read_tokens": 9661138, "cache_write_tokens": 0, "elapsed_ms": 2131127.4}, "opencode-v2__risk-scorer-replay": {"requests": 112, "errors": 0, "cost_usd": 0.218756, "input_tokens": 354106, "output_tokens": 228855, "cache_read_tokens": 9442448, "cache_write_tokens": 0, "elapsed_ms": 1067704.9}, "opencode-v2__rs-archive-clone": {"requests": 287, "errors": 2, "cost_usd": 0.534599, "input_tokens": 845063, "output_tokens": 556181, "cache_read_tokens": 24710460, "cache_write_tokens": 0, "elapsed_ms": 2935988.9}, "opencode-v2__shadow-relay": {"requests": 73, "errors": 0, "cost_usd": 0.209156, "input_tokens": 394216, "output_tokens": 222241, "cache_read_tokens": 5559650, "cache_write_tokens": 0, "elapsed_ms": 873395.1}, "opencode-v2__wal-recovery-ordering": {"requests": 25, "errors": 0, "cost_usd": 0.059606, "input_tokens": 95032, "output_tokens": 68440, "cache_read_tokens": 1429192, "cache_write_tokens": 0, "elapsed_ms": 364066.8}, "pi__batched-eval-parity": {"requests": 55, "errors": 0, "cost_usd": 0.145358, "input_tokens": 262456, "output_tokens": 161905, "cache_read_tokens": 2948742, "cache_write_tokens": 0, "elapsed_ms": 838666.2}, "pi__bun-sourcemap-leak": {"requests": 10, "errors": 0, "cost_usd": 0.016701, "input_tokens": 27019, "output_tokens": 20489, "cache_read_tokens": 118116, "cache_write_tokens": 0, "elapsed_ms": 115228.2}, "pi__fin-saccr-rwa": {"requests": 25, "errors": 0, "cost_usd": 0.071718, "input_tokens": 131359, "output_tokens": 80833, "cache_read_tokens": 1171382, "cache_write_tokens": 0, "elapsed_ms": 454961.7}, "pi__foodstuff-beta-activity": {"requests": 13, "errors": 0, "cost_usd": 0.058931, "input_tokens": 97964, "output_tokens": 72885, "cache_read_tokens": 168570, "cache_write_tokens": 0, "elapsed_ms": 435717.8}, "pi__freight-dispatch-shift": {"requests": 45, "errors": 0, "cost_usd": 0.167015, "input_tokens": 317400, "output_tokens": 188489, "cache_read_tokens": 2103796, "cache_write_tokens": 0, "elapsed_ms": 1068519.4}, "pi__glycan-ms2-elucidation": {"requests": 23, "errors": 0, "cost_usd": 0.065719, "input_tokens": 109010, "output_tokens": 78087, "cache_read_tokens": 838296, "cache_write_tokens": 0, "elapsed_ms": 393654.2}, "pi__heat-pump-warranty": {"requests": 42, "errors": 0, "cost_usd": 0.119505, "input_tokens": 277758, "output_tokens": 120568, "cache_read_tokens": 1833414, "cache_write_tokens": 0, "elapsed_ms": 602956.0}, "pi__kv-live-surgery": {"requests": 51, "errors": 0, "cost_usd": 0.181715, "input_tokens": 405740, "output_tokens": 187612, "cache_read_tokens": 2762424, "cache_write_tokens": 0, "elapsed_ms": 969337.4}, "pi__mp-checkpoint-consolidation": {"requests": 35, "errors": 0, "cost_usd": 0.146069, "input_tokens": 257467, "output_tokens": 170206, "cache_read_tokens": 1775014, "cache_write_tokens": 0, "elapsed_ms": 812142.5}, "pi__music-harmony": {"requests": 43, "errors": 0, "cost_usd": 0.150617, "input_tokens": 288688, "output_tokens": 169818, "cache_read_tokens": 1807618, "cache_write_tokens": 0, "elapsed_ms": 761387.6}, "pi__mvcc-lsm-compaction": {"requests": 5, "errors": 0, "cost_usd": 0.012885, "input_tokens": 23026, "output_tokens": 15547, "cache_read_tokens": 34278, "cache_write_tokens": 0, "elapsed_ms": 63194.2}, "pi__ontology-kg-querying": {"requests": 52, "errors": 0, "cost_usd": 0.180694, "input_tokens": 554192, "output_tokens": 150188, "cache_read_tokens": 2484210, "cache_write_tokens": 0, "elapsed_ms": 669668.5}, "pi__photonic-waveguide-routing": {"requests": 41, "errors": 0, "cost_usd": 0.183658, "input_tokens": 336560, "output_tokens": 212036, "cache_read_tokens": 1984006, "cache_write_tokens": 0, "elapsed_ms": 1180458.2}, "pi__production-planning": {"requests": 30, "errors": 0, "cost_usd": 0.105721, "input_tokens": 217158, "output_tokens": 114558, "cache_read_tokens": 1470994, "cache_write_tokens": 0, "elapsed_ms": 645042.5}, "pi__react-lead-form": {"requests": 16, "errors": 0, "cost_usd": 0.046011, "input_tokens": 75510, "output_tokens": 54785, "cache_read_tokens": 604398, "cache_write_tokens": 0, "elapsed_ms": 214309.6}, "pi__retro-console-soc": {"requests": 13, "errors": 0, "cost_usd": 0.060736, "input_tokens": 127611, "output_tokens": 67969, "cache_read_tokens": 270894, "cache_write_tokens": 0, "elapsed_ms": 300169.1}, "pi__risk-scorer-replay": {"requests": 52, "errors": 0, "cost_usd": 0.304542, "input_tokens": 507155, "output_tokens": 369280, "cache_read_tokens": 2300372, "cache_write_tokens": 0, "elapsed_ms": 1464353.9}, "pi__rs-archive-clone": {"requests": 34, "errors": 1, "cost_usd": 0.116259, "input_tokens": 192727, "output_tokens": 140905, "cache_read_tokens": 935588, "cache_write_tokens": 0, "elapsed_ms": 687127.7}, "pi__shadow-relay": {"requests": 34, "errors": 0, "cost_usd": 0.117729, "input_tokens": 214007, "output_tokens": 134672, "cache_read_tokens": 1608356, "cache_write_tokens": 0, "elapsed_ms": 611122.7}, "pi__wal-recovery-ordering": {"requests": 14, "errors": 0, "cost_usd": 0.032497, "input_tokens": 52234, "output_tokens": 38951, "cache_read_tokens": 430406, "cache_write_tokens": 0, "elapsed_ms": 204699.0}, "puku-cli__batched-eval-parity": {"requests": 141, "errors": 1, "cost_usd": 0.409365, "input_tokens": 195881, "output_tokens": 620294, "cache_read_tokens": 3551864, "cache_write_tokens": 0, "elapsed_ms": 3639968.0}, "puku-cli__bun-sourcemap-leak": {"requests": 18, "errors": 0, "cost_usd": 0.023428, "input_tokens": 56116, "output_tokens": 23898, "cache_read_tokens": 224094, "cache_write_tokens": 0, "elapsed_ms": 146668.8}, "puku-cli__fin-saccr-rwa": {"requests": 133, "errors": 0, "cost_usd": 0.398063, "input_tokens": 201695, "output_tokens": 594921, "cache_read_tokens": 3618734, "cache_write_tokens": 0, "elapsed_ms": 2330910.5}, "puku-cli__foodstuff-beta-activity": {"requests": 87, "errors": 3, "cost_usd": 0.228911, "input_tokens": 108047, "output_tokens": 346341, "cache_read_tokens": 1633052, "cache_write_tokens": 0, "elapsed_ms": 1813015.0}, "puku-cli__freecad-platform-drawing": {"requests": 405, "errors": 2, "cost_usd": 0.31807, "input_tokens": 573946, "output_tokens": 328728, "cache_read_tokens": 11580292, "cache_write_tokens": 0, "elapsed_ms": 2635079.8}, "puku-cli__freight-dispatch-shift": {"requests": 246, "errors": 1, "cost_usd": 0.448763, "input_tokens": 323568, "output_tokens": 625811, "cache_read_tokens": 9287274, "cache_write_tokens": 0, "elapsed_ms": 3682528.6}, "puku-cli__glycan-ms2-elucidation": {"requests": 317, "errors": 7, "cost_usd": 0.526113, "input_tokens": 481713, "output_tokens": 686101, "cache_read_tokens": 14065172, "cache_write_tokens": 0, "elapsed_ms": 3568890.1}, "puku-cli__heat-pump-warranty": {"requests": 1358, "errors": 12, "cost_usd": 1.004918, "input_tokens": 3608960, "output_tokens": 506141, "cache_read_tokens": 69851872, "cache_write_tokens": 0, "elapsed_ms": 3780486.6}, "puku-cli__interleaved-vigenere": {"requests": 435, "errors": 4, "cost_usd": 0.5575, "input_tokens": 791436, "output_tokens": 638807, "cache_read_tokens": 18500052, "cache_write_tokens": 0, "elapsed_ms": 3507969.4}, "puku-cli__kv-live-surgery": {"requests": 280, "errors": 17, "cost_usd": 0.681895, "input_tokens": 727135, "output_tokens": 910764, "cache_read_tokens": 8788724, "cache_write_tokens": 0, "elapsed_ms": 5449532.3}, "puku-cli__mp-checkpoint-consolidation": {"requests": 386, "errors": 1, "cost_usd": 0.600525, "input_tokens": 731838, "output_tokens": 727364, "cache_read_tokens": 19064198, "cache_write_tokens": 0, "elapsed_ms": 3470753.4}, "puku-cli__music-harmony": {"requests": 84, "errors": 0, "cost_usd": 0.139994, "input_tokens": 122723, "output_tokens": 195642, "cache_read_tokens": 1400064, "cache_write_tokens": 0, "elapsed_ms": 958315.7}, "puku-cli__mvcc-lsm-compaction": {"requests": 15, "errors": 0, "cost_usd": 0.011689, "input_tokens": 47424, "output_tokens": 6733, "cache_read_tokens": 178426, "cache_write_tokens": 0, "elapsed_ms": 41865.0}, "puku-cli__ontology-kg-querying": {"requests": 498, "errors": 0, "cost_usd": 0.923204, "input_tokens": 2924659, "output_tokens": 752387, "cache_read_tokens": 22082416, "cache_write_tokens": 0, "elapsed_ms": 3244944.3}, "puku-cli__photonic-waveguide-routing": {"requests": 118, "errors": 1, "cost_usd": 0.329536, "input_tokens": 169123, "output_tokens": 494047, "cache_read_tokens": 3098064, "cache_write_tokens": 0, "elapsed_ms": 3113297.2}, "puku-cli__production-planning": {"requests": 277, "errors": 2, "cost_usd": 1.048626, "input_tokens": 786538, "output_tokens": 1504040, "cache_read_tokens": 9980798, "cache_write_tokens": 0, "elapsed_ms": 7444949.8}, "puku-cli__react-lead-form": {"requests": 53, "errors": 0, "cost_usd": 0.049249, "input_tokens": 84500, "output_tokens": 55891, "cache_read_tokens": 1013220, "cache_write_tokens": 0, "elapsed_ms": 316462.1}, "puku-cli__retro-console-soc": {"requests": 65, "errors": 1, "cost_usd": 0.322939, "input_tokens": 167213, "output_tokens": 488002, "cache_read_tokens": 1685288, "cache_write_tokens": 0, "elapsed_ms": 2484749.9}, "puku-cli__risk-scorer-replay": {"requests": 279, "errors": 2, "cost_usd": 0.230261, "input_tokens": 290601, "output_tokens": 259543, "cache_read_tokens": 10315006, "cache_write_tokens": 0, "elapsed_ms": 1421655.5}, "puku-cli__rs-archive-clone": {"requests": 622, "errors": 28, "cost_usd": 0.601705, "input_tokens": 581972, "output_tokens": 689875, "cache_read_tokens": 33494616, "cache_write_tokens": 0, "elapsed_ms": 4466982.1}, "puku-cli__session-window-debug": {"requests": 144, "errors": 0, "cost_usd": 0.307676, "input_tokens": 132757, "output_tokens": 460852, "cache_read_tokens": 3750254, "cache_write_tokens": 0, "elapsed_ms": 2513029.1}, "puku-cli__shadow-relay": {"requests": 444, "errors": 32, "cost_usd": 0.617847, "input_tokens": 523029, "output_tokens": 784387, "cache_read_tokens": 22920312, "cache_write_tokens": 0, "elapsed_ms": 3119075.8}, "puku-cli__sound-change-cascade": {"requests": 487, "errors": 15, "cost_usd": 0.552361, "input_tokens": 744887, "output_tokens": 609979, "cache_read_tokens": 24880074, "cache_write_tokens": 0, "elapsed_ms": 3410063.2}, "puku-cli__wal-recovery-ordering": {"requests": 67, "errors": 0, "cost_usd": 0.052507, "input_tokens": 82152, "output_tokens": 59840, "cache_read_tokens": 1426592, "cache_write_tokens": 0, "elapsed_ms": 337114.5}}}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  6.4G  8.5G  43% /
+/dev/vdb         20G   18G  2.4G  88% /data

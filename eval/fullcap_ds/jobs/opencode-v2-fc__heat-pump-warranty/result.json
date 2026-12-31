@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "id": "99fa9cf6-9241-4f56-9734-640fcc4d81ee",
+    "started_at": "2026-12-27T06:19:20.958708",
+    "updated_at": "2026-12-27T06:42:32.878646",
+    "finished_at": "2026-12-27T06:42:32.878646",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "opencode-v2__deepseek-v4p1-flash-1214__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "heat-pump-warranty__4FgWnJP"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 11020008,
+        "n_cache_tokens": 10705714,
+        "n_output_tokens": 202200,
+        "cost_usd": 0.20058124199999994
+    }
+}

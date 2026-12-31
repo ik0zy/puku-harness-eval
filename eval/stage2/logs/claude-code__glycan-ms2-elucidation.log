@@ -1,0 +1,24 @@
+>>> LAUNCH: claude-code__glycan-ms2-elucidation (06:38:50Z)
+  1/1 Mean: 0.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:38:34 0:00:00
+adhoc • claude-code • deepseek-v4p1-flash-1214
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 0.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 0.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 38m 34s
+Results written to 
+/data/home/puku-eval/jobs/claude-code__glycan-ms2-elucidation/result.json
+Inspect results by running `harbor view /data/home/puku-eval/jobs`
+Share results by running `harbor upload 
+/data/home/puku-eval/jobs/claude-code__glycan-ms2-elucidation`
+
+>>> EXIT 0: claude-code__glycan-ms2-elucidation (07:17:28Z)

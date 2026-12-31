@@ -1,0 +1,10 @@
+>>> TASK CONFIG: sound-change-cascade (cpus=2 host=4 eff_agent_to=3600s ver_to=300s mult=0.125 conc=4 oracle_to=2100s harness_to=5400s)
+>>> DONE: puku-cli__sound-change-cascade (rc=0)
+=== TASK sound-change-cascade SUMMARY (16:21:16Z) ===
+  puku-cli__sound-change-cascade: reward=0.0 errors=1 completed=1 exc=AgentTimeoutError
+=== PROXY STATS ===
+{'total_usd': 1.417536, 'max_total_usd': 58.0, 'remaining_usd': 56.582464, 'total_requests': 1066, 'error_requests': 19, 'blocked_budget': 0}
+=== DISK BEFORE PRUNE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  8.9G  5.9G  61% /
+/dev/vdb         20G   16G  3.7G  82% /data

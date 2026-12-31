@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "id": "bb8c6afb-770c-43a9-a69b-95d362eb9f84",
+    "started_at": "2026-12-25T04:06:20.299632",
+    "updated_at": "2026-12-25T04:24:22.819449",
+    "finished_at": "2026-12-25T04:24:22.819449",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "pi__deepseek-v4p1-flash-1214__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "kv-live-surgery__MyGw3HZ"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 3168164,
+        "n_cache_tokens": 2762424,
+        "n_output_tokens": 187612,
+        "cost_usd": null
+    }
+}

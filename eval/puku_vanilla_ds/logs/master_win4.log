@@ -1,0 +1,69 @@
+=== PUKU VANILLA DS START PROXY=172.17.0.1:18787 CONC=1 MULT=0.125 TASKS=25 (2026-12-28T08:51:04Z) ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  5.2G  9.7G  35% /
+/dev/vdb         20G  8.2G   12G  42% /data
+{"ok": true, "target_model": "deepseek-v4p1-flash-1214", "total_usd": 2.937842, "max_total_usd": 8.66}
+>>> SKIP (already complete): puku-cli-vanilla__freight-dispatch-shift
+>>> SKIP (already complete): puku-cli-vanilla__photonic-waveguide-routing
+>>> SKIP (already complete): puku-cli-vanilla__retro-console-soc
+>>> SKIP (already complete): puku-cli-vanilla__music-harmony
+>>> SKIP (already complete): puku-cli-vanilla__rs-archive-clone
+>>> SKIP (already complete): puku-cli-vanilla__batched-eval-parity
+>>> SKIP (already complete): puku-cli-vanilla__bun-sourcemap-leak
+>>> SKIP (already complete): puku-cli-vanilla__cargo-flight-dispatch
+>>> SKIP (already complete): puku-cli-vanilla__embedding-drift-monitor
+>>> SKIP (already complete): puku-cli-vanilla__fin-saccr-rwa
+>>> SKIP (already complete): puku-cli-vanilla__foodstuff-beta-activity
+>>> SKIP (already complete): puku-cli-vanilla__glycan-ms2-elucidation
+>>> SKIP (already complete): puku-cli-vanilla__heat-pump-warranty
+
+########################################################
+### PUKU VANILLA DS TASK: interleaved-vigenere (2026-12-28T08:51:05Z)
+########################################################
+>>> DONE: puku-cli-vanilla__interleaved-vigenere (rc=0)
+  puku-cli-vanilla__interleaved-vigenere: reward=1.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 3.307547, 'max_total_usd': 8.66, 'remaining_usd': 5.352453, 'inference_requests': 2230, 'count_tokens_requests': 18, 'error_requests': 43, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  5.2G  9.7G  35% /
+/dev/vdb         20G  8.2G   12G  42% /data
+
+########################################################
+### PUKU VANILLA DS TASK: kv-live-surgery (2026-12-28T09:27:13Z)
+########################################################
+>>> DONE: puku-cli-vanilla__kv-live-surgery (rc=0)
+  puku-cli-vanilla__kv-live-surgery: reward=0.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 3.493032, 'max_total_usd': 8.66, 'remaining_usd': 5.166968, 'inference_requests': 2383, 'count_tokens_requests': 18, 'error_requests': 49, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  5.2G  9.7G  35% /
+/dev/vdb         20G  8.2G   12G  42% /data
+
+########################################################
+### PUKU VANILLA DS TASK: mp-checkpoint-consolidation (2026-12-28T09:43:34Z)
+########################################################
+>>> DONE: puku-cli-vanilla__mp-checkpoint-consolidation (rc=0)
+  puku-cli-vanilla__mp-checkpoint-consolidation: reward=1.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 3.558128, 'max_total_usd': 8.66, 'remaining_usd': 5.101872, 'inference_requests': 2434, 'count_tokens_requests': 19, 'error_requests': 49, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  5.2G  9.7G  35% /
+/dev/vdb         20G  8.3G   12G  43% /data
+
+########################################################
+### PUKU VANILLA DS TASK: mvcc-lsm-compaction (2026-12-28T09:53:41Z)
+########################################################
+>>> DONE: puku-cli-vanilla__mvcc-lsm-compaction (rc=0)
+  puku-cli-vanilla__mvcc-lsm-compaction: reward=0.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 3.571719, 'max_total_usd': 8.66, 'remaining_usd': 5.088281, 'inference_requests': 2447, 'count_tokens_requests': 19, 'error_requests': 49, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  5.2G  9.7G  35% /
+/dev/vdb         20G  8.3G   12G  43% /data
+
+########################################################
+### PUKU VANILLA DS TASK: ontology-kg-querying (2026-12-28T10:02:14Z)
+########################################################
+>>> DONE: puku-cli-vanilla__ontology-kg-querying (rc=0)
+  puku-cli-vanilla__ontology-kg-querying: reward=0.0 errors=0 completed=1 exc=None
+>>> PROXY: {'total_usd': 3.738169, 'max_total_usd': 8.66, 'remaining_usd': 4.921831, 'inference_requests': 2566, 'count_tokens_requests': 22, 'error_requests': 49, 'blocked_budget': 0}
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        16G  5.2G  9.7G  35% /
+/dev/vdb         20G  8.4G   12G  43% /data
+=== WINDOW BOUNDARY REACHED (now=1798452777 >= stop=1798452364) at 2026-12-28T10:12:57Z ===

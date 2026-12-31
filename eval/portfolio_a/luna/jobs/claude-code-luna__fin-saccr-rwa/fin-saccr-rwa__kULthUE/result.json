@@ -1,0 +1,148 @@
+{
+    "schema_version": 1,
+    "id": "b0824b87-b939-4d6b-b34e-0f6d8170c30f",
+    "task_name": "terminal-bench/fin-saccr-rwa",
+    "trial_name": "fin-saccr-rwa__kULthUE",
+    "trial_uri": "file:///data/home/puku-eval/jobs_portfolio_a_luna/claude-code-luna__fin-saccr-rwa/fin-saccr-rwa__kULthUE",
+    "task_id": {
+        "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/fin-saccr-rwa"
+    },
+    "source": null,
+    "task_checksum": "fecdc930afd53798f170a9f385e0fc7dab0be381ffdcc7c25714676ab9812990",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "/data/home/puku-eval/terminal-bench-4.1/tasks/fin-saccr-rwa",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "fin-saccr-rwa__kULthUE",
+        "trials_dir": "/data/home/puku-eval/jobs_portfolio_a_luna/claude-code-luna__fin-saccr-rwa",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": 0.125,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "claude-code",
+            "import_path": null,
+            "model_name": "anthropic/gpt-6-luna",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "version": "2.1.358",
+                "disable_web_search": true,
+                "base_url": "http://172.17.0.1:18788/run/claude-code-luna__fin-saccr-rwa",
+                "reasoning_effort": "max"
+            },
+            "env": {
+                "ANTHROPIC_API_KEY": "dumm****oxy",
+                "CLAUDE_CODE_DISABLE_UNKNOWN_MODEL_WINDOW_ENFORCEMENT": "1"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "2f297e74-a1eb-4b8a-8cdf-ea13772a3c22",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "claude-code",
+        "version": "2.1.358",
+        "model_info": {
+            "name": "gpt-6-luna",
+            "provider": "anthropic"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 3197071,
+        "n_cache_tokens": 3066765,
+        "n_output_tokens": 110994,
+        "cost_usd": null,
+        "model_usage": {
+            "gpt-6-luna": {
+                "n_input_tokens": 3197071,
+                "n_cache_tokens": 3066765,
+                "n_output_tokens": 110994,
+                "cost_usd": null
+            }
+        },
+        "rollout_details": null,
+        "metadata": {
+            "cost_source": "unknown"
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-12-25T18:04:44.421573Z",
+    "finished_at": "2026-12-25T18:19:03.205421Z",
+    "environment_setup": {
+        "started_at": "2026-12-25T18:04:44.448707Z",
+        "finished_at": "2026-12-25T18:04:51.183183Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-25T18:04:51.183267Z",
+        "finished_at": "2026-12-25T18:05:48.643405Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-25T18:05:48.643757Z",
+        "finished_at": "2026-12-25T18:18:27.726944Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-25T18:18:41.174561Z",
+        "finished_at": "2026-12-25T18:19:03.205401Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}
